@@ -1,5 +1,50 @@
 [
   {
+    "id": "log-1795171830210-2p7g",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-20T10:50:30.210Z"
+  },
+  {
+    "id": "log-1795171828343-xrxs",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-20T10:50:28.343Z"
+  },
+  {
+    "id": "log-1795171795208-gei2",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-20T10:49:55.208Z"
+  },
+  {
+    "id": "log-1795171789358-u3bd",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-20T10:49:49.358Z"
+  },
+  {
+    "id": "log-1795171427749-pp1n",
+    "action": "CREATE_PAGE",
+    "entity": "CMSPage",
+    "entityId": "page-1795171427730",
+    "details": "Created CMS page try this one",
+    "user": "Admin User",
+    "timestamp": "2026-11-20T10:43:47.749Z"
+  },
+  {
     "id": "log-1",
     "action": "UPDATE_BRANDING",
     "entity": "BrandingSettings",

@@ -60,12 +60,13 @@ export function CompareProvider({ children }: { children: React.ReactNode }) {
   };
 
   const isInCompare = (productId: string) => {
+    if (!mounted) return false;
     return compareList.some(p => p.id === productId);
   };
 
   return (
     <CompareContext.Provider value={{
-      compareList,
+      compareList: mounted ? compareList : [],
       addToCompare,
       removeFromCompare,
       clearCompare,
@@ -83,3 +84,4 @@ export function useCompare() {
   }
   return context;
 }
+

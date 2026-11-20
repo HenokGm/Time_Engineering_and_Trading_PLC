@@ -29,3 +29,4 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: err.message || 'Failed to submit inquiry' }, { status: 400 });
   }
 }
+

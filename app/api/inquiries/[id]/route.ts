@@ -16,3 +16,4 @@ export async function PUT(
     return NextResponse.json({ error: err.message || 'Failed to update inquiry' }, { status: 400 });
   }
 }
+

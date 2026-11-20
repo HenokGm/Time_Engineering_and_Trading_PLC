@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Product, ProductVariant, BrandingSettings } from '@/lib/types';
 import { useRFQ } from '@/context/rfq-context';
@@ -63,7 +63,12 @@ export function ProductDetailClient({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [copiedLink, setCopiedLink] = useState(false);
 
-  const inCompare = isInCompare(product.id);
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const inCompare = mounted ? isInCompare(product.id) : false;
 
   const currentPrice = selectedVariant ? selectedVariant.price : product.pricing.basePrice;
   const currentSKU = selectedVariant ? selectedVariant.sku : product.sku;
@@ -614,3 +619,4 @@ export function ProductDetailClient({
     </div>
   );
 }
+

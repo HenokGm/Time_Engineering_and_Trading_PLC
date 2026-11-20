@@ -1,0 +1,121 @@
+[
+  {
+    "id": "cat-magnet-wire",
+    "name": "Magnet & Winding Wire",
+    "slug": "magnet-winding-wire",
+    "description": "High-thermal class enameled copper and aluminum magnet wires for electric motors, transformers, relays, and coils.",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+    "icon": "Zap",
+    "parentId": null,
+    "order": 1,
+    "featured": true,
+    "displayMode": "grid",
+    "seo": {
+      "metaTitle": "Enameled Magnet & Motor Winding Copper Wire | VoltPulse",
+      "metaDescription": "Class 180C, 200C, and 220C enameled copper magnet wire spools and drums. IEC 60317 & NEMA MW 35 compliant.",
+      "keywords": [
+        "magnet wire",
+        "enameled copper wire",
+        "motor winding wire",
+        "Class H wire",
+        "copper coil"
+      ]
+    }
+  },
+  {
+    "id": "cat-submersible-wire",
+    "name": "Submersible Motor Wire",
+    "slug": "submersible-motor-wire",
+    "description": "Water-impermeable insulated winding wire engineered specifically for deep-well submersible pump motors.",
+    "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80",
+    "icon": "Droplets",
+    "parentId": "cat-magnet-wire",
+    "order": 2,
+    "featured": true,
+    "displayMode": "table",
+    "seo": {
+      "metaTitle": "Submersible Pump Motor Winding Wire | VoltPulse",
+      "metaDescription": "Polypropylene and polyamide dual insulated winding wires for submersible pumps and motors."
+    }
+  },
+  {
+    "id": "cat-power-cables",
+    "name": "Power & Industrial Cables",
+    "slug": "power-industrial-cables",
+    "description": "Low-voltage and medium-voltage armored XLPE power cables, trailing cables, and rubber flexible cables.",
+    "image": "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=800&q=80",
+    "icon": "Cable",
+    "parentId": null,
+    "order": 3,
+    "featured": true,
+    "displayMode": "detailed",
+    "seo": {
+      "metaTitle": "Low & Medium Voltage XLPE Armored Power Cables",
+      "metaDescription": "Heavy-duty 0.6/1kV and 11kV steel wire armored multi-core copper power cables for industrial plants."
+    }
+  },
+  {
+    "id": "cat-transformers",
+    "name": "Transformers & Substations",
+    "slug": "transformers-substations",
+    "description": "Oil-immersed step-down power transformers, cast resin dry-type transformers, and pad-mounted substations.",
+    "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+    "icon": "Layers",
+    "parentId": null,
+    "order": 4,
+    "featured": true,
+    "displayMode": "grid",
+    "seo": {
+      "metaTitle": "Industrial Distribution & Dry-Type Transformers",
+      "metaDescription": "100kVA to 5000kVA step-down distribution transformers for factories and electrical substations."
+    }
+  },
+  {
+    "id": "cat-electric-motors",
+    "name": "Electric Motors & Drives",
+    "slug": "electric-motors-drives",
+    "description": "High-efficiency IE3 and IE4 three-phase induction squirrel cage motors, explosion-proof motors, and VFDs.",
+    "image": "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80",
+    "icon": "Cpu",
+    "parentId": null,
+    "order": 5,
+    "featured": true,
+    "displayMode": "grid",
+    "seo": {
+      "metaTitle": "Three-Phase Induction Motors IE3 / IE4 | VoltPulse",
+      "metaDescription": "Cast iron heavy duty electric induction motors from 0.75kW up to 315kW."
+    }
+  },
+  {
+    "id": "cat-switchgear",
+    "name": "Switchgear & Distribution Panels",
+    "slug": "switchgear-distribution",
+    "description": "Air Circuit Breakers (ACB), Molded Case Breakers (MCCB), copper busbars, and motor control centers (MCC).",
+    "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80",
+    "icon": "ShieldAlert",
+    "parentId": null,
+    "order": 6,
+    "featured": true,
+    "displayMode": "table",
+    "seo": {
+      "metaTitle": "Industrial Switchgear & Low Voltage Air Circuit Breakers",
+      "metaDescription": "630A to 4000A ACBs, MCCBs, and custom copper busbar systems for power distribution."
+    }
+  },
+  {
+    "id": "cat-tools-instruments",
+    "name": "Testing Instruments & Winding Tools",
+    "slug": "testing-tools",
+    "description": "Digital insulation resistance testers, winding resistance meters, automatic coil winders, and pullers.",
+    "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80",
+    "icon": "Wrench",
+    "parentId": null,
+    "order": 7,
+    "featured": false,
+    "displayMode": "grid",
+    "seo": {
+      "metaTitle": "High-Voltage Insulation Megohmmeters & Coil Winding Equipment",
+      "metaDescription": "Precision electrical workshop diagnostic instruments, automated stator coil winding machines."
+    }
+  }
+]

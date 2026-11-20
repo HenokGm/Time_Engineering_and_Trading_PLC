@@ -1,0 +1,129 @@
+[
+  {
+    "id": "m-home",
+    "menuLocation": "header",
+    "label": "Home",
+    "url": "/",
+    "order": 1
+  },
+  {
+    "id": "m-products",
+    "menuLocation": "header",
+    "label": "Products",
+    "url": "/products",
+    "order": 2,
+    "badge": "Catalog"
+  },
+  {
+    "id": "m-categories",
+    "menuLocation": "header",
+    "label": "Categories",
+    "url": "/categories",
+    "order": 3
+  },
+  {
+    "id": "m-services",
+    "menuLocation": "header",
+    "label": "Services",
+    "url": "/services",
+    "order": 4
+  },
+  {
+    "id": "m-projects",
+    "menuLocation": "header",
+    "label": "Projects",
+    "url": "/projects",
+    "order": 5
+  },
+  {
+    "id": "m-blog",
+    "menuLocation": "header",
+    "label": "Technical Resources",
+    "url": "/blog",
+    "order": 6
+  },
+  {
+    "id": "m-about",
+    "menuLocation": "header",
+    "label": "About Us",
+    "url": "/about",
+    "order": 7
+  },
+  {
+    "id": "m-contact",
+    "menuLocation": "header",
+    "label": "Contact Us",
+    "url": "/contact",
+    "order": 8
+  },
+  {
+    "id": "f-products",
+    "menuLocation": "footer",
+    "label": "All Products",
+    "url": "/products",
+    "order": 1
+  },
+  {
+    "id": "f-magnet",
+    "menuLocation": "footer",
+    "label": "Magnet & Winding Wire",
+    "url": "/products?category=cat-magnet-wire",
+    "order": 2
+  },
+  {
+    "id": "f-cables",
+    "menuLocation": "footer",
+    "label": "Power & Armored Cables",
+    "url": "/products?category=cat-power-cables",
+    "order": 3
+  },
+  {
+    "id": "f-transformers",
+    "menuLocation": "footer",
+    "label": "Distribution Transformers",
+    "url": "/products?category=cat-transformers",
+    "order": 4
+  },
+  {
+    "id": "f-motors",
+    "menuLocation": "footer",
+    "label": "IE3 / IE4 Induction Motors",
+    "url": "/products?category=cat-electric-motors",
+    "order": 5
+  },
+  {
+    "id": "f-switchgear",
+    "menuLocation": "footer",
+    "label": "Switchgear & Air Breakers",
+    "url": "/products?category=cat-switchgear",
+    "order": 6
+  },
+  {
+    "id": "f-rfq",
+    "menuLocation": "footer",
+    "label": "Request for Quote (RFQ)",
+    "url": "/rfq",
+    "order": 7
+  },
+  {
+    "id": "f-faq",
+    "menuLocation": "footer",
+    "label": "FAQ & Support",
+    "url": "/faq",
+    "order": 8
+  },
+  {
+    "id": "f-privacy",
+    "menuLocation": "footer",
+    "label": "Privacy Policy",
+    "url": "/pages/privacy-policy",
+    "order": 9
+  },
+  {
+    "id": "f-terms",
+    "menuLocation": "footer",
+    "label": "Terms of Sale",
+    "url": "/pages/terms",
+    "order": 10
+  }
+]

@@ -112,8 +112,8 @@ export function RFQProvider({ children }: { children: React.ReactNode }) {
     setItems([]);
   };
 
-  const totalItems = items.reduce((acc, curr) => acc + curr.quantity, 0);
-  const estimatedTotal = items.reduce((acc, curr) => acc + (curr.unitPrice * curr.quantity), 0);
+  const totalItems = mounted ? items.reduce((acc, curr) => acc + curr.quantity, 0) : 0;
+  const estimatedTotal = mounted ? items.reduce((acc, curr) => acc + (curr.unitPrice * curr.quantity), 0) : 0;
 
   return (
     <RFQContext.Provider value={{
@@ -140,3 +140,4 @@ export function useRFQ() {
   }
   return context;
 }
+

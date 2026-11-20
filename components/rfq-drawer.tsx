@@ -188,3 +188,4 @@ export function RFQDrawer({ currencySymbol = "$" }: { currencySymbol?: string })
     </div>
   );
 }
+

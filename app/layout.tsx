@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { getSettings, getMenuItems } from "@/lib/db";
-import { ThemeStyleInjector } from "@/lib/theme-provider";
+import { ThemeRealtimeSync } from "@/lib/theme-provider";
 import { LanguageProvider } from "@/context/language-context";
 import { RFQProvider } from "@/context/rfq-context";
 import { CompareProvider } from "@/context/compare-context";
-import { Header } from "@/components/header";
-import { Footer } from "@/components/footer";
-import { RFQDrawer } from "@/components/rfq-drawer";
+import { AppShell } from "@/components/app-shell";
 
 export const dynamic = "force-dynamic";
 
@@ -39,25 +37,36 @@ export default function RootLayout({
   const headerMenu = getMenuItems("header");
 
   return (
-    <html lang={settings.defaultLanguage || "en"}>
+    <html lang={settings.defaultLanguage || "en"} suppressHydrationWarning>
       <head>
-        <ThemeStyleInjector settings={settings} />
+        <style
+          dangerouslySetInnerHTML={{
+            __html: `
+              :root {
+                --color-primary: ${settings.primaryColor};
+                --color-primary-hover: ${settings.primaryHover};
+                --color-secondary: ${settings.secondaryColor};
+                --color-accent: ${settings.accentColor};
+                --color-background: ${settings.backgroundColor};
+                --color-surface: ${settings.surfaceColor};
+                --color-text-primary: ${settings.textPrimary};
+                --color-text-secondary: ${settings.textSecondary};
+                --border-radius: ${settings.borderRadius}px;
+                --font-heading: ${settings.fontHeading};
+                --font-body: ${settings.fontBody};
+              }
+            `,
+          }}
+        />
       </head>
-      <body className="min-h-screen flex flex-col bg-background text-text-primary antialiased font-sans">
+      <body className="min-h-screen flex flex-col bg-background text-text-primary antialiased font-sans" suppressHydrationWarning>
+        <ThemeRealtimeSync settings={settings} />
         <LanguageProvider>
           <CompareProvider>
             <RFQProvider>
-              {settings.maintenanceMode && (
-                <div className="bg-amber-500 text-slate-950 font-bold py-2.5 px-4 text-center text-xs shadow-sm">
-                  ⚠️ <strong>Notice:</strong> {settings.maintenanceMessage}
-                </div>
-              )}
-              <Header settings={settings} menuItems={headerMenu} />
-              <main className="flex-1">
+              <AppShell settings={settings} headerMenu={headerMenu}>
                 {children}
-              </main>
-              <Footer settings={settings} />
-              <RFQDrawer currencySymbol={settings.currencySymbol} />
+              </AppShell>
             </RFQProvider>
           </CompareProvider>
         </LanguageProvider>

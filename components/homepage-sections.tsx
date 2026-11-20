@@ -708,3 +708,4 @@ function NewsletterSection({ section }: { section: HomePageSection }) {
     </section>
   );
 }
+

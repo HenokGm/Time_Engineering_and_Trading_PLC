@@ -5,3 +5,4 @@ export async function GET() {
   const logs = getActivityLogs(100);
   return NextResponse.json(logs);
 }
+

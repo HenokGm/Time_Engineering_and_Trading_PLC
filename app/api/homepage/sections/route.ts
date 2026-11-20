@@ -21,3 +21,4 @@ export async function PUT(request: Request) {
     return NextResponse.json({ error: err.message || 'Failed to update sections' }, { status: 400 });
   }
 }
+

@@ -182,7 +182,7 @@ export function Footer({ settings }: FooterProps) {
         {/* Bottom Legal & Tax Bar */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div>
-            © {currentYear} {settings.companyName}. All rights reserved. 
+            <span suppressHydrationWarning>© {currentYear}</span> {settings.companyName}. All rights reserved. 
             {settings.taxInclusive 
               ? ` Prices include applicable VAT/sales taxes (${settings.taxRate}%).` 
               : ` Applicable industrial taxes (${settings.taxRate}%) calculated at quote invoice.`}
@@ -199,3 +199,4 @@ export function Footer({ settings }: FooterProps) {
     </footer>
   );
 }
+

@@ -29,8 +29,13 @@ export function ProductCard({ product, styleOverride, currencySymbol = "$" }: Pr
   const { addToRFQ } = useRFQ();
   const { addToCompare, removeFromCompare, isInCompare } = useCompare();
 
+  const [mounted, setMounted] = React.useState(false);
+  React.useEffect(() => {
+    setMounted(true);
+  }, []);
+
   const activeStyle = styleOverride || product.cardStyle || 'detailed';
-  const inCompare = isInCompare(product.id);
+  const inCompare = mounted ? isInCompare(product.id) : false;
 
   const handleCompareToggle = (e: React.MouseEvent) => {
     e.preventDefault();
@@ -368,3 +373,4 @@ export function ProductCard({ product, styleOverride, currencySymbol = "$" }: Pr
     </div>
   );
 }
+

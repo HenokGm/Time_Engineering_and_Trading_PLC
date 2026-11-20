@@ -1,0 +1,69 @@
+[
+  {
+    "id": "inq-101",
+    "type": "rfq",
+    "customerName": "Robert Sterling",
+    "email": "r.sterling@pacificmotorworks.com",
+    "phone": "+1 (415) 890-2341",
+    "company": "Pacific Heavy Motor Works Inc.",
+    "message": "Urgent quote needed for annual scheduled rewinds. Please quote on 200 spools of 18 AWG and 150 spools of 20 AWG Class H Dual-coat magnet wire.",
+    "status": "new",
+    "items": [
+      {
+        "productId": "prod-dualcoat-magnet-wire",
+        "productName": "Class H 180°C Dual-Coat Enameled Copper Magnet Wire",
+        "sku": "VP-MW-180-CU",
+        "quantity": 200,
+        "selectedVariant": "18 AWG (1.024 mm) - 20kg Spool",
+        "notes": "Deliver in 4 phased quarterly drops."
+      },
+      {
+        "productId": "prod-digital-megohmmeter-5kv",
+        "productName": "VoltPulse 5kV Industrial Digital Insulation Resistance Tester",
+        "sku": "VP-MEG-5KV-STD",
+        "quantity": 2,
+        "selectedVariant": "NIST Calibration Certified"
+      }
+    ],
+    "createdAt": "2026-03-08T09:30:00Z",
+    "updatedAt": "2026-03-08T09:30:00Z",
+    "assignedTo": "usr-sales-rep",
+    "adminNotes": "Client is an authorized Siemens motor warranty repair facility. High priority RFQ."
+  },
+  {
+    "id": "inq-102",
+    "type": "product_inquiry",
+    "customerName": "Carlos Mendez",
+    "email": "cmendez@electrogen.mx",
+    "phone": "+52 55 4123 9980",
+    "company": "ElectroGen Utilities Mexico",
+    "message": "Can you confirm if your 1000 kVA cast resin transformer is equipped with PT100 temperature sensors on all 3 phases and neutral? We need the drawing with terminal dimensions.",
+    "status": "reviewed",
+    "items": [
+      {
+        "productId": "prod-dry-type-transformer-1000kva",
+        "productName": "1000 kVA 11kV/415V Cast Resin Dry-Type Distribution Transformer",
+        "sku": "VP-XFMR-1000",
+        "quantity": 1
+      }
+    ],
+    "createdAt": "2026-03-07T14:15:00Z",
+    "updatedAt": "2026-03-07T16:00:00Z",
+    "assignedTo": "usr-sales-rep",
+    "adminNotes": "Sent datasheet and dimensional drawing via email."
+  },
+  {
+    "id": "inq-103",
+    "type": "contact",
+    "customerName": "Anita Sharma",
+    "email": "asharma@gulfpowertech.ae",
+    "phone": "+971 4 883 4901",
+    "company": "Gulf Powertech Contracting LLC",
+    "message": "We are interested in becoming an authorized distributor for VoltPulse enameled copper wires and low-voltage air circuit breakers in the UAE and Saudi Arabia.",
+    "status": "quoted",
+    "createdAt": "2026-03-05T11:20:00Z",
+    "updatedAt": "2026-03-06T10:00:00Z",
+    "assignedTo": "usr-super-admin",
+    "adminNotes": "Scheduled introductory video conference with international sales director."
+  }
+]

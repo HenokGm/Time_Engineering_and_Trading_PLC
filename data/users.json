@@ -1,0 +1,30 @@
+[
+  {
+    "id": "usr-super-admin",
+    "name": "Alexander Wright",
+    "email": "admin@voltpulse.com",
+    "role": "super_admin",
+    "avatar": "/images/avatars/admin.jpg"
+  },
+  {
+    "id": "usr-prod-admin",
+    "name": "Sarah Jenkins",
+    "email": "products@voltpulse.com",
+    "role": "product_admin",
+    "avatar": "/images/avatars/sarah.jpg"
+  },
+  {
+    "id": "usr-content-admin",
+    "name": "David Chen",
+    "email": "content@voltpulse.com",
+    "role": "content_admin",
+    "avatar": "/images/avatars/david.jpg"
+  },
+  {
+    "id": "usr-sales-rep",
+    "name": "Michael Vance",
+    "email": "sales@voltpulse.com",
+    "role": "sales_viewer",
+    "avatar": "/images/avatars/michael.jpg"
+  }
+]

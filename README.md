@@ -192,3 +192,4 @@ npm start
 2. Select any incoming inquiry from the list to view the customer coordinates and their requested bill of materials.
 3. Update the status workflow (*New* → *Reviewed* → *Quoted* → *Converted*).
 4. Assign a sales engineer and record internal notes.
+

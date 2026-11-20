@@ -3,8 +3,9 @@
 import React, { useEffect } from 'react';
 import { BrandingSettings } from '@/lib/types';
 
-export function ThemeStyleInjector({ settings }: { settings: BrandingSettings }) {
+export function ThemeRealtimeSync({ settings }: { settings: BrandingSettings }) {
   useEffect(() => {
+    if (typeof document === 'undefined') return;
     const root = document.documentElement;
     root.style.setProperty('--color-primary', settings.primaryColor);
     root.style.setProperty('--color-primary-hover', settings.primaryHover);
@@ -15,25 +16,9 @@ export function ThemeStyleInjector({ settings }: { settings: BrandingSettings })
     root.style.setProperty('--color-text-primary', settings.textPrimary);
     root.style.setProperty('--color-text-secondary', settings.textSecondary);
     root.style.setProperty('--border-radius', `${settings.borderRadius}px`);
+    root.style.setProperty('--font-heading', settings.fontHeading);
+    root.style.setProperty('--font-body', settings.fontBody);
   }, [settings]);
 
-  return (
-    <style dangerouslySetInnerHTML={{
-      __html: `
-        :root {
-          --color-primary: ${settings.primaryColor};
-          --color-primary-hover: ${settings.primaryHover};
-          --color-secondary: ${settings.secondaryColor};
-          --color-accent: ${settings.accentColor};
-          --color-background: ${settings.backgroundColor};
-          --color-surface: ${settings.surfaceColor};
-          --color-text-primary: ${settings.textPrimary};
-          --color-text-secondary: ${settings.textSecondary};
-          --border-radius: ${settings.borderRadius}px;
-          --font-heading: ${settings.fontHeading};
-          --font-body: ${settings.fontBody};
-        }
-      `
-    }} />
-  );
+  return null;
 }

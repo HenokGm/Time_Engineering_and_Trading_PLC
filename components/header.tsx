@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { BrandingSettings, MenuItem } from '@/lib/types';
@@ -35,9 +35,14 @@ export function Header({ settings, menuItems = [] }: HeaderProps) {
   const { compareList } = useCompare();
   const { language, setLanguage, t } = useLanguage();
   
+  const [mounted, setMounted] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   const navLinks = menuItems.length > 0 ? menuItems : [
     { id: '1', menuLocation: 'header' as const, label: 'Home', url: '/', order: 1 },
@@ -202,7 +207,7 @@ export function Header({ settings, menuItems = [] }: HeaderProps) {
           </button>
 
           {/* Compare Button */}
-          {compareList.length > 0 && (
+          {mounted && compareList.length > 0 && (
             <Link
               href="/compare"
               className="p-2 rounded-xl bg-sky-50 text-sky-700 border border-sky-200 hover:bg-sky-100 transition-colors flex items-center gap-1.5 text-xs font-semibold"
@@ -224,7 +229,7 @@ export function Header({ settings, menuItems = [] }: HeaderProps) {
             <FileCheck className="w-4 h-4" />
             <span className="hidden sm:inline">RFQ Schedule</span>
             <span className="w-5 h-5 rounded-full bg-white text-sky-700 text-xs flex items-center justify-center font-extrabold shadow-sm">
-              {totalItems}
+              {mounted ? totalItems : 0}
             </span>
           </button>
 
@@ -301,7 +306,7 @@ export function Header({ settings, menuItems = [] }: HeaderProps) {
               className="w-full py-2.5 px-4 rounded-xl bg-sky-600 text-white font-bold text-xs flex items-center justify-center gap-2"
             >
               <FileCheck className="w-4 h-4" />
-              <span>Submit Formal RFQ Quote ({totalItems})</span>
+              <span>Submit Formal RFQ Quote ({mounted ? totalItems : 0})</span>
             </Link>
 
             <Link
@@ -318,3 +323,4 @@ export function Header({ settings, menuItems = [] }: HeaderProps) {
     </header>
   );
 }
+

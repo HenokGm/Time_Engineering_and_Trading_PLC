@@ -1,0 +1,72 @@
+[
+  {
+    "id": "page-about",
+    "title": "About VoltPulse Electrical Industries",
+    "slug": "about",
+    "metaTitle": "About Us | VoltPulse Industrial Electrical Manufacturing",
+    "metaDescription": "Over 30 years manufacturing high-temperature magnet wire, power cables, and industrial transformers.",
+    "content": "<h2>Powering Modern Industry Since 1994</h2>\n<p>VoltPulse Electrical Industries is an international manufacturer and supplier of electrical conductors, magnetic winding wire, power cables, transformers, and industrial switchgear.</p>\n<p>From our state-of-the-art wire drawing and enameled coating plants to our heavy electrical testing laboratories, we deliver uncompromising product quality to motor rewinders, transformer builders, utility grids, and industrial EPC contractors.</p>\n<h3>Our Production Capabilities</h3>\n<ul>\n  <li>Continuous oxygen-free copper rod casting and multi-wire drawing lines.</li>\n  <li>Computer-controlled horizontal and vertical enameled wire coating towers.</li>\n  <li>Triple-extrusion lines for MV/HV cross-linked polyethylene (XLPE) power cables.</li>\n  <li>Vacuum casting chambers for resin-encapsulated dry-type transformers up to 35kV.</li>\n</ul>",
+    "status": "published",
+    "publishedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "id": "page-services",
+    "title": "Engineering & Technical Services",
+    "slug": "services",
+    "metaTitle": "Electrical Engineering Services & Custom Winding | VoltPulse",
+    "metaDescription": "Custom motor winding consultation, transformer oil testing, and turnkey cable cutting schedules.",
+    "content": "<h2>Specialized Electrical Engineering Support</h2>\n<p>Beyond our standard catalog, VoltPulse provides specialized technical services to assist electrical contractors and maintenance departments.</p>\n<h3>1. Custom Stator Coil Winding & Prototyping</h3>\n<p>We wind custom stator coils and transformer windings for specialized prototypes, marine propulsion motors, and high-frequency induction furnaces.</p>\n<h3>2. Cable Cutting, Pulling Eye Fitting & Drum Schedules</h3>\n<p>We cut LV/MV cables to your exact pull schedule, fit factory-sealed pulling eyes, and deliver sequentially numbered drums directly to your trench site.</p>\n<h3>3. High-Voltage Diagnostic Insulation Testing</h3>\n<p>Our field engineering team provides on-site Partial Discharge (PD), Tan Delta (dielectric loss angle), and 5kV/10kV insulation resistance testing for installed assets.</p>",
+    "status": "published",
+    "publishedAt": "2026-01-20T10:00:00Z"
+  },
+  {
+    "id": "page-projects",
+    "title": "Featured Projects & Case Studies",
+    "slug": "projects",
+    "metaTitle": "Projects & Case Studies | VoltPulse Electrical Installations",
+    "metaDescription": "Explore our recent electrical supply projects across municipal water pumping, data centers, and heavy steel plants.",
+    "content": "<h2>Proven Performance in Mission-Critical Facilities</h2>\n<p>VoltPulse products are installed in demanding industrial applications around the globe.</p>\n<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6 my-8\">\n  <div class=\"border p-4 rounded-lg bg-white shadow-sm\">\n    <h4 class=\"font-bold text-lg text-primary\">Metro Deep Well Water Supply Project</h4>\n    <p class=\"text-sm text-gray-600\">Supplied 120,000 meters of double-insulated polypropylene submersible pump winding wire for 45 deep-well municipal water supply pumps operating at depths up to 380 meters.</p>\n  </div>\n  <div class=\"border p-4 rounded-lg bg-white shadow-sm\">\n    <h4 class=\"font-bold text-lg text-primary\">Hyperscale Cloud Data Center Power Feed</h4>\n    <p class=\"text-sm text-gray-600\">Manufactured sixteen (16) 2500 kVA cast resin dry-type transformers and 18,000 meters of 4x185mm² XLPE armored cable with zero-defect commissioning.</p>\n  </div>\n</div>",
+    "status": "published",
+    "publishedAt": "2026-02-01T10:00:00Z"
+  },
+  {
+    "id": "page-faq",
+    "title": "Frequently Asked Questions (FAQ)",
+    "slug": "faq",
+    "metaTitle": "Frequently Asked Questions | VoltPulse Electrical Equipment",
+    "metaDescription": "Answers to common questions regarding magnet wire gauges, minimum orders, shipping, and technical certifications.",
+    "content": "<h2>Frequently Asked Questions</h2>\n<h3>What is the difference between Class H and Class C enameled wire?</h3>\n<p>Class H wire is rated for 180°C continuous operation and is standard for industrial AC induction motors and general dry transformers. Class C is rated for 200°C or 220°C continuous duty and is selected for high-heat hermetic refrigeration compressors, traction motors, and aerospace coils.</p>\n\n<h3>Do you cut power cables to custom lengths?</h3>\n<p>Yes. Any order over 50 meters can be custom cut and reeled onto wooden or steel-reinforced drums according to your site pulling schedule.</p>\n\n<h3>How quickly can you provide an RFQ quotation?</h3>\n<p>For standard wire spools, cables, and motors, our engineering sales team issues formal PDF quotes within 2 business hours. For custom 11kV/33kV transformers, quotes are provided within 24 hours.</p>\n\n<h3>What test certificates accompany shipments?</h3>\n<p>All consignments include our Mill Test Certificate (MTC) detailing copper purity, diameter tolerance, elongation, and breakdown voltage. Third-party type test reports (IEC / KEMA / UL) are available upon request.</p>",
+    "status": "published",
+    "publishedAt": "2026-02-10T10:00:00Z"
+  },
+  {
+    "id": "page-privacy",
+    "title": "Privacy Policy & Data Security",
+    "slug": "privacy-policy",
+    "metaTitle": "Privacy Policy | VoltPulse Electrical Industries",
+    "metaDescription": "Our commitment to corporate customer privacy, quote confidentiality, and data handling.",
+    "content": "<h2>Privacy Policy</h2>\n<p>VoltPulse respects the confidentiality of all corporate client information, project schematics, bills of materials (BOM), and commercial proposals submitted through this portal.</p>\n<p>We do not sell, rent, or distribute client contact details. Technical specifications and project inquiries are used strictly to provide quotations and execute orders.</p>",
+    "status": "published",
+    "publishedAt": "2026-01-01T10:00:00Z"
+  },
+  {
+    "id": "page-terms",
+    "title": "Terms of Sale & Industrial Warranty",
+    "slug": "terms",
+    "metaTitle": "Terms of Sale & Warranty | VoltPulse Electrical",
+    "metaDescription": "Commercial terms, delivery conditions, copper price indexation clauses, and product warranties.",
+    "content": "<h2>Terms of Sale</h2>\n<p>All electrical equipment sold by VoltPulse is covered by our standard 24-month industrial replacement warranty against manufacturing defects in copper metallurgy, enamel adherence, or dielectric insulation breakdown under rated operating parameters.</p>",
+    "status": "published",
+    "publishedAt": "2026-01-01T10:00:00Z"
+  },
+  {
+    "id": "page-1795171427730",
+    "title": "try this one",
+    "slug": "this",
+    "content": "what is on your mind is that to buy a new product from us",
+    "metaTitle": "",
+    "metaDescription": "",
+    "status": "published",
+    "publishedAt": "2026-11-20T10:43:47.730Z"
+  }
+]

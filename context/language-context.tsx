@@ -115,7 +115,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   return (
     <LanguageContext.Provider value={{ language, setLanguage, t, isRTL }}>
-      <div dir={isRTL ? 'rtl' : 'ltr'}>
+      <div dir={isRTL ? 'rtl' : 'ltr'} className="flex flex-col min-h-screen flex-1">
         {children}
       </div>
     </LanguageContext.Provider>
@@ -129,3 +129,4 @@ export function useLanguage() {
   }
   return context;
 }
+
