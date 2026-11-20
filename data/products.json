@@ -1,0 +1,1038 @@
+[
+  {
+    "id": "prod-dualcoat-magnet-wire",
+    "name": "Class H 180°C Dual-Coat Enameled Copper Magnet Wire",
+    "sku": "VP-MW-180-CU",
+    "slug": "class-h-180c-dual-coat-enameled-copper-magnet-wire",
+    "shortDescription": "Modified polyester base-coat with polyamide-imide top-coat for high-speed motor winding and heavy-duty transformers.",
+    "longDescription": "<h3>Engineered for High-Stress Electromagnetic Windings</h3>\n<p>The VoltPulse Class H (180°C) Dual-Coated Enameled Copper Wire is manufactured with 99.99% oxygen-free electrolytic grade copper (Cu-ETP/OFE). It features a two-tier insulation jacket consisting of a modified THEIC polyester/polyesterimide base coat bonded to an ultra-tough Polyamide-imide (PAI) outer enamel.</p>\n<h4>Key Operational Highlights:</h4>\n<ul>\n  <li><strong>Exceptional Heat Shock Resistance:</strong> Resists crazing and cracking during high-temperature baking and varnishing up to 200°C.</li>\n  <li><strong>High Dielectric Breakdown:</strong> Breakdown voltage exceeds 8.5 kV at room temperature, conforming with IEC 60317-13.</li>\n  <li><strong>Superior Windability:</strong> Ultra-low surface friction coefficient (0.04-0.06) prevents scuffing in automated multi-axis CNC high-speed winding machines.</li>\n  <li><strong>Refrigerant & Solvent Resistant:</strong> Chemically inert against modern synthetic ester oils and standard transformer cooling oils.</li>\n</ul>",
+    "images": [
+      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "categoryId": "cat-magnet-wire",
+    "categoryName": "Magnet & Winding Wire",
+    "secondaryCategoryIds": [
+      "cat-electric-motors",
+      "cat-transformers"
+    ],
+    "tags": [
+      "copper wire",
+      "magnet wire",
+      "enameled wire",
+      "Class H",
+      "IEC 60317-13",
+      "NEMA MW 35-C"
+    ],
+    "brand": "VoltPulse CopperTech",
+    "attributes": {
+      "Conductor Material": "Electrolytic Grade Copper (Cu ≥ 99.99%)",
+      "Insulation Type": "THEIC Polyester Base + Polyamide-imide Overcoat",
+      "Thermal Class": "Class H (180°C continuous / 200°C peak)",
+      "Standards Compliance": "IEC 60317-13, NEMA MW 35-C, JIS C3202",
+      "Breakdown Voltage": "> 8,500 Volts (Grade 2)",
+      "Elongation at Break": "> 34%",
+      "Available Gauges": "14 AWG to 34 AWG (0.16mm to 2.00mm)",
+      "Packaging Standard": "PT-25, DIN 250, DIN 355 Spools & 150kg Drums"
+    },
+    "variants": [
+      {
+        "id": "v-18awg",
+        "name": "18 AWG (1.024 mm) - 20kg Spool",
+        "sku": "VP-MW-18AWG-20K",
+        "price": 245,
+        "stock": 150,
+        "attributes": {
+          "Wire Gauge": "18 AWG (1.02 mm)",
+          "Spool Weight": "20 kg"
+        }
+      },
+      {
+        "id": "v-20awg",
+        "name": "20 AWG (0.812 mm) - 20kg Spool",
+        "sku": "VP-MW-20AWG-20K",
+        "price": 252,
+        "stock": 120,
+        "attributes": {
+          "Wire Gauge": "20 AWG (0.81 mm)",
+          "Spool Weight": "20 kg"
+        }
+      },
+      {
+        "id": "v-22awg",
+        "name": "22 AWG (0.644 mm) - 15kg Spool",
+        "sku": "VP-MW-22AWG-15K",
+        "price": 198,
+        "stock": 95,
+        "attributes": {
+          "Wire Gauge": "22 AWG (0.64 mm)",
+          "Spool Weight": "15 kg"
+        }
+      },
+      {
+        "id": "v-24awg",
+        "name": "24 AWG (0.511 mm) - 10kg Spool",
+        "sku": "VP-MW-24AWG-10K",
+        "price": 139,
+        "stock": 80,
+        "attributes": {
+          "Wire Gauge": "24 AWG (0.51 mm)",
+          "Spool Weight": "10 kg"
+        }
+      }
+    ],
+    "pricing": {
+      "basePrice": 245,
+      "pricePerUnit": "per spool (20kg)",
+      "tierPricing": [
+        {
+          "minQty": 1,
+          "price": 245
+        },
+        {
+          "minQty": 5,
+          "price": 230
+        },
+        {
+          "minQty": 20,
+          "price": 215
+        },
+        {
+          "minQty": 50,
+          "price": 198
+        }
+      ],
+      "moq": 1
+    },
+    "stock": 445,
+    "leadTime": "Immediate Dispatch (Same Day for in-stock spools)",
+    "isRfqOnly": false,
+    "relatedProductIds": [
+      "prod-submersible-pump-wire",
+      "prod-precision-coil-winder",
+      "prod-digital-megohmmeter-5kv"
+    ],
+    "documents": [
+      {
+        "title": "Technical Datasheet - Class H Enameled Copper Wire.pdf",
+        "fileUrl": "/docs/datasheet-class-h-wire.pdf",
+        "size": "1.4 MB",
+        "type": "PDF"
+      },
+      {
+        "title": "RoHS & REACH Material Compliance Certificate.pdf",
+        "fileUrl": "/docs/rohs-reach-certificate.pdf",
+        "size": "640 KB",
+        "type": "PDF"
+      },
+      {
+        "title": "Wire Gauge AWG to mm Conversion Chart.pdf",
+        "fileUrl": "/docs/awg-to-metric-chart.pdf",
+        "size": "820 KB",
+        "type": "PDF"
+      }
+    ],
+    "seo": {
+      "metaTitle": "Class H 180°C Enameled Copper Magnet Wire (18-24 AWG) | VoltPulse",
+      "metaDescription": "Dual-coated polyester/polyamide-imide enameled copper winding wire for electric motors and transformers. Bulk spools in stock.",
+      "keywords": [
+        "magnet wire",
+        "enameled copper wire",
+        "18 awg copper wire",
+        "class h winding wire"
+      ]
+    },
+    "status": "published",
+    "badge": "Best Seller",
+    "showPrice": true,
+    "cardStyle": "detailed",
+    "featured": true
+  },
+  {
+    "id": "prod-submersible-pump-wire",
+    "name": "Submersible Motor Polypropylene Winding Wire (Water-Proof)",
+    "sku": "VP-SUB-PP-100",
+    "slug": "submersible-motor-polypropylene-winding-wire",
+    "shortDescription": "Solid copper conductor with dual-layer extruded Polypropylene (PP) and Polyamide (Nylon) protective sheath for underwater deep-well motors.",
+    "longDescription": "<h3>Formulated Specifically for Wet Stator Submersible Well Pumps</h3>\n<p>Unlike standard enameled magnet wire, submersible motor winding wire is permanently submerged in water inside wet-winding electric pump stators. VoltPulse submersible winding wire uses electrolytic solid copper conductor coated with an inner high-dielectric polypropylene jacket and an outer abrasion-resistant polyamide nylon skin.</p>\n<h4>Technical Highlights:</h4>\n<ul>\n  <li>Continuous operation in hydrostatic water pressures exceeding 4.0 MPa (40 bar).</li>\n  <li>Insulation resistance in room temperature water > 10,000 MΩ·km.</li>\n  <li>Resistant to sandy, saline, and slightly acidic deep groundwater conditions.</li>\n</ul>",
+    "images": [
+      "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "categoryId": "cat-submersible-wire",
+    "categoryName": "Submersible Motor Wire",
+    "secondaryCategoryIds": [
+      "cat-magnet-wire"
+    ],
+    "tags": [
+      "submersible wire",
+      "pump winding",
+      "polypropylene wire",
+      "deep well wire",
+      "nylon sheath"
+    ],
+    "brand": "VoltPulse HydroShield",
+    "attributes": {
+      "Conductor Type": "Single Solid Soft Drawn Bare Copper (99.95%)",
+      "Primary Insulation": "Special Grade Extruded Polypropylene (PP)",
+      "Jacketing Overcoat": "Mechanically Tough Polyamide (Nylon 6/6)",
+      "Working Temperature": "-40°C to +90°C in water immersion",
+      "Test Voltage in Water": "3,000V AC for 5 minutes without breakdown",
+      "Water Pressure Rating": "Up to 50 kg/cm² (500 meters immersion)",
+      "Wire Diameters": "0.8 mm up to 3.0 mm"
+    },
+    "variants": [
+      {
+        "id": "v-sub-10mm",
+        "name": "1.0 mm Conductor - 1,000m Drum",
+        "sku": "VP-SUB-10MM-1K",
+        "price": 310,
+        "stock": 45,
+        "attributes": {
+          "Conductor OD": "1.0 mm",
+          "Length": "1000 meters"
+        }
+      },
+      {
+        "id": "v-sub-14mm",
+        "name": "1.4 mm Conductor - 1,000m Drum",
+        "sku": "VP-SUB-14MM-1K",
+        "price": 540,
+        "stock": 38,
+        "attributes": {
+          "Conductor OD": "1.4 mm",
+          "Length": "1000 meters"
+        }
+      },
+      {
+        "id": "v-sub-18mm",
+        "name": "1.8 mm Conductor - 500m Drum",
+        "sku": "VP-SUB-18MM-500",
+        "price": 475,
+        "stock": 26,
+        "attributes": {
+          "Conductor OD": "1.8 mm",
+          "Length": "500 meters"
+        }
+      }
+    ],
+    "pricing": {
+      "basePrice": 310,
+      "pricePerUnit": "per drum (1,000m)",
+      "tierPricing": [
+        {
+          "minQty": 1,
+          "price": 310
+        },
+        {
+          "minQty": 5,
+          "price": 290
+        },
+        {
+          "minQty": 10,
+          "price": 275
+        }
+      ],
+      "moq": 1
+    },
+    "stock": 109,
+    "leadTime": "1-2 Business Days",
+    "isRfqOnly": false,
+    "relatedProductIds": [
+      "prod-dualcoat-magnet-wire",
+      "prod-digital-megohmmeter-5kv"
+    ],
+    "documents": [
+      {
+        "title": "Submersible Pump Winding Wire Specification.pdf",
+        "fileUrl": "/docs/submersible-wire-spec.pdf",
+        "size": "1.1 MB",
+        "type": "PDF"
+      }
+    ],
+    "seo": {
+      "metaTitle": "Submersible Pump Motor Winding Wire (PP/Nylon) | VoltPulse",
+      "metaDescription": "Dual layer water-proof submersible motor winding wire for deep-well bore pumps. 1.0mm - 2.5mm diameters in stock."
+    },
+    "status": "published",
+    "badge": "Specialized",
+    "showPrice": true,
+    "cardStyle": "detailed",
+    "featured": true
+  },
+  {
+    "id": "prod-xlpe-armored-cable-4core",
+    "name": "0.6/1kV 4-Core Copper XLPE SWA Armored Industrial Power Cable",
+    "sku": "VP-CBL-XLPE-4C",
+    "slug": "0-6-1kv-4-core-copper-xlpe-swa-armored-industrial-power-cable",
+    "shortDescription": "Multi-strand class 2 plain annealed copper, cross-linked polyethylene (XLPE) insulation, extruded PVC bedding, Steel Wire Armor (SWA), and PVC outer sheath.",
+    "longDescription": "<h3>Heavy-Duty Mains Power Distribution for Industrial Plants</h3>\n<p>VoltPulse 0.6/1kV XLPE/SWA/PVC armored power cables are engineered for harsh industrial installations, direct underground burial, cable duct networks, and power station feeds.</p>\n<h4>Construction Details:</h4>\n<ul>\n  <li><strong>Conductors:</strong> High-conductivity stranded circular or shaped plain annealed copper (Class 2, BS EN 60228).</li>\n  <li><strong>Insulation:</strong> Cross-Linked Polyethylene (XLPE) rated for 90°C continuous maximum conductor temperature and 250°C short-circuit thermal limit.</li>\n  <li><strong>Bedding & Armor:</strong> Extruded PVC bedding wrapped with galvanized high-tensile Steel Wire Armor (SWA) providing superior mechanical crushing protection.</li>\n  <li><strong>Outer Sheath:</strong> UV-stabilized, flame-retardant Black PVC compliant with IEC 60332-1-2.</li>\n</ul>",
+    "images": [
+      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "categoryId": "cat-power-cables",
+    "categoryName": "Power & Industrial Cables",
+    "secondaryCategoryIds": [
+      "cat-switchgear"
+    ],
+    "tags": [
+      "power cable",
+      "XLPE cable",
+      "armored cable",
+      "SWA cable",
+      "4 core cable",
+      "BS 5467",
+      "IEC 60502-1"
+    ],
+    "brand": "VoltPulse PowerLine",
+    "attributes": {
+      "Voltage Rating": "0.6/1.0 kV (U0/U)",
+      "Standard Compliance": "BS 5467, IEC 60502-1, BS EN 60228",
+      "Core Configuration": "4 Cores (Brown, Black, Grey, Blue / Yellow-Green)",
+      "Armor Type": "Galvanized Steel Wire Armor (SWA)",
+      "Maximum Conductor Temp": "90°C Normal / 250°C Short-Circuit",
+      "Flame Retardancy": "IEC 60332-1-2 Single Cable Flame Propagation",
+      "Min Bending Radius": "8 x Cable Overall Diameter"
+    },
+    "variants": [
+      {
+        "id": "v-4x25",
+        "name": "4 x 25 mm² - Cut to Length (per Meter)",
+        "sku": "VP-4X25-M",
+        "price": 18.5,
+        "stock": 2400,
+        "attributes": {
+          "Conductor Size": "4 x 25 mm²",
+          "Current Rating": "127 A"
+        }
+      },
+      {
+        "id": "v-4x50",
+        "name": "4 x 50 mm² - Cut to Length (per Meter)",
+        "sku": "VP-4X50-M",
+        "price": 34.2,
+        "stock": 1850,
+        "attributes": {
+          "Conductor Size": "4 x 50 mm²",
+          "Current Rating": "192 A"
+        }
+      },
+      {
+        "id": "v-4x95",
+        "name": "4 x 95 mm² - Cut to Length (per Meter)",
+        "sku": "VP-4X95-M",
+        "price": 62.8,
+        "stock": 1200,
+        "attributes": {
+          "Conductor Size": "4 x 95 mm²",
+          "Current Rating": "298 A"
+        }
+      },
+      {
+        "id": "v-4x185",
+        "name": "4 x 185 mm² - Cut to Length (per Meter)",
+        "sku": "VP-4X185-M",
+        "price": 119.5,
+        "stock": 800,
+        "attributes": {
+          "Conductor Size": "4 x 185 mm²",
+          "Current Rating": "441 A"
+        }
+      }
+    ],
+    "pricing": {
+      "basePrice": 18.5,
+      "pricePerUnit": "per meter",
+      "tierPricing": [
+        {
+          "minQty": 50,
+          "price": 18.5
+        },
+        {
+          "minQty": 200,
+          "price": 17.2
+        },
+        {
+          "minQty": 500,
+          "price": 15.9
+        },
+        {
+          "minQty": 1000,
+          "price": 14.8
+        }
+      ],
+      "moq": 50
+    },
+    "stock": 6250,
+    "leadTime": "Cut and reeled in 24 hours. Custom drum shipment ready in 3 days.",
+    "isRfqOnly": false,
+    "relatedProductIds": [
+      "prod-switchgear-acb-3200a",
+      "prod-dry-type-transformer-1000kva",
+      "prod-copper-busbar-etp"
+    ],
+    "documents": [
+      {
+        "title": "BS 5467 4-Core XLPE SWA Cable Catalog.pdf",
+        "fileUrl": "/docs/xlpe-swa-cable-datasheet.pdf",
+        "size": "2.3 MB",
+        "type": "PDF"
+      },
+      {
+        "title": "Cable Current-Carrying Capacities & Voltage Drop Table.pdf",
+        "fileUrl": "/docs/cable-current-ratings.pdf",
+        "size": "910 KB",
+        "type": "PDF"
+      }
+    ],
+    "seo": {
+      "metaTitle": "4-Core Copper XLPE SWA Armored Power Cable 0.6/1kV | VoltPulse",
+      "metaDescription": "Factory direct BS 5467 & IEC 60502-1 armored copper power cables. Cut to length from 25mm2 to 185mm2."
+    },
+    "status": "published",
+    "badge": "Hot",
+    "showPrice": true,
+    "cardStyle": "detailed",
+    "featured": true
+  },
+  {
+    "id": "prod-dry-type-transformer-1000kva",
+    "sku": "VP-XFMR-1000",
+    "name": "1000 kVA 11kV/415V Cast Resin Dry-Type Distribution Transformer",
+    "slug": "1000-kva-11kv-415v-cast-resin-dry-type-transformer",
+    "shortDescription": "Non-flammable, self-extinguishing vacuum cast coil dry-type step-down transformer for indoor industrial substations, commercial towers, and data centers.",
+    "longDescription": "<h3>High Safety & Zero Maintenance Substation Power Transformation</h3>\n<p>The VoltPulse 1000 kVA Cast Resin Dry-Type Transformer eliminates fire and oil leak risks inherent in traditional fluid-filled transformers. Cast under vacuum with high-grade epoxy resin and quartz powder filler, the high-voltage coils are permanently hermetic and impervious to moisture and atmospheric corrosion.</p>\n<h4>Engineering Attributes:</h4>\n<ul>\n  <li><strong>Core Construction:</strong> Grain-oriented silicon electrical steel laminations step-lap stacked for ultra-low no-load core losses.</li>\n  <li><strong>HV Windings:</strong> Vacuum cast epoxy with Class F (155°C) thermal endurance.</li>\n  <li><strong>LV Windings:</strong> High-purity electrolytic copper foil wound with pre-preg insulation for maximum short-circuit dynamic withstand capability.</li>\n  <li><strong>Protection & Accessories:</strong> PT100 temperature sensors embedded in every phase, microcomputer temperature controller, and IP21/IP31 protective steel enclosure.</li>\n</ul>",
+    "images": [
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "categoryId": "cat-transformers",
+    "categoryName": "Transformers & Substations",
+    "secondaryCategoryIds": [
+      "cat-switchgear"
+    ],
+    "tags": [
+      "transformer",
+      "1000 kVA",
+      "dry-type transformer",
+      "cast resin",
+      "11kV transformer",
+      "substation"
+    ],
+    "brand": "VoltPulse PowerGrid",
+    "attributes": {
+      "Rated Capacity": "1000 kVA (AN) / 1300 kVA (AF with forced fans)",
+      "High Voltage (Primary)": "11,000 Volts (11 kV) ±2x2.5% Off-circuit tapping",
+      "Low Voltage (Secondary)": "415 / 240 Volts (3 Phase 4 Wire)",
+      "Vector Group": "Dyn11",
+      "Cooling Method": "AN (Natural Air) / AF (Forced Air optional)",
+      "Insulation Class": "Class F (Temperature Rise 100K)",
+      "Standards": "IEC 60076-11, IEEE C57.12.01, EN 50588-1 (EcoDesign Tier 2)",
+      "Enclosure Protection": "IP21 Indoor Steel Casing with Interlocked Doors"
+    },
+    "variants": [
+      {
+        "id": "v-trans-1000-ip20",
+        "name": "1000 kVA IP20 Standard Enclosure",
+        "sku": "VP-XFMR-1000-IP20",
+        "price": 28500,
+        "stock": 4,
+        "attributes": {
+          "Enclosure": "IP20 Indoor",
+          "Cooling": "AN Natural Air"
+        }
+      },
+      {
+        "id": "v-trans-1000-ip31",
+        "name": "1000 kVA IP31 Weatherproof with Forced Cooling Fans",
+        "sku": "VP-XFMR-1000-IP31-AF",
+        "price": 32400,
+        "stock": 2,
+        "attributes": {
+          "Enclosure": "IP31 Enhanced",
+          "Cooling": "AF Forced Cooling Fans (+30% capacity)"
+        }
+      }
+    ],
+    "pricing": {
+      "basePrice": 28500,
+      "pricePerUnit": "per unit",
+      "tierPricing": [
+        {
+          "minQty": 1,
+          "price": 28500
+        },
+        {
+          "minQty": 3,
+          "price": 26900
+        }
+      ],
+      "moq": 1
+    },
+    "stock": 6,
+    "leadTime": "In-stock units ship in 5 business days. Custom primary voltages: 4-6 weeks.",
+    "isRfqOnly": true,
+    "relatedProductIds": [
+      "prod-switchgear-acb-3200a",
+      "prod-xlpe-armored-cable-4core",
+      "prod-copper-busbar-etp"
+    ],
+    "documents": [
+      {
+        "title": "1000kVA Cast Resin Transformer Dimension Drawing & Schematics.pdf",
+        "fileUrl": "/docs/1000kva-transformer-drawing.pdf",
+        "size": "3.8 MB",
+        "type": "PDF"
+      },
+      {
+        "title": "IEC 60076 Type Test Certification Report.pdf",
+        "fileUrl": "/docs/transformer-type-test.pdf",
+        "size": "4.5 MB",
+        "type": "PDF"
+      }
+    ],
+    "seo": {
+      "metaTitle": "1000 kVA 11kV/415V Cast Resin Dry-Type Transformer | VoltPulse",
+      "metaDescription": "EcoDesign Tier 2 compliant 1000kVA cast resin dry-type distribution transformers with PT100 temperature monitoring."
+    },
+    "status": "published",
+    "badge": "Custom",
+    "showPrice": true,
+    "cardStyle": "detailed",
+    "featured": true
+  },
+  {
+    "id": "prod-ie4-induction-motor-55kw",
+    "sku": "VP-MOT-55KW",
+    "name": "IE4 Super Premium Efficiency 55kW (75HP) Three-Phase Induction Motor",
+    "slug": "ie4-super-premium-efficiency-55kw-three-phase-induction-motor",
+    "shortDescription": "Cast iron heavy-duty squirrel cage 4-pole AC motor, 1480 RPM, IP55, Class H insulation, designed for severe continuous industrial duty.",
+    "longDescription": "<h3>Maximum Energy Savings for Pumps, Compressors, Fans & Mills</h3>\n<p>VoltPulse IE4 Super-Premium efficiency motors are engineered to meet and exceed strict international MEPS standards. By minimizing rotor I²R losses through precision-slotted magnetic core laminations and high-purity copper windings, these motors deliver over 96.0% efficiency, drastically lowering lifetime operating energy bills.</p>\n<h4>Key Features:</h4>\n<ul>\n  <li>Heavy rugged grey cast-iron frame with reinforced structural ribbed cooling fins.</li>\n  <li>SKF or NSK grease-lubricated high-load bearings with relubrication nipples.</li>\n  <li>Dual insulated Class H winding wires with vacuum pressure impregnation (VPI) for long VFD duty life.</li>\n  <li>PTC thermistors embedded in windings for comprehensive thermal protection.</li>\n</ul>",
+    "images": [
+      "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "categoryId": "cat-electric-motors",
+    "categoryName": "Electric Motors & Drives",
+    "secondaryCategoryIds": [
+      "cat-magnet-wire"
+    ],
+    "tags": [
+      "electric motor",
+      "induction motor",
+      "55kW motor",
+      "IE4 motor",
+      "75HP motor",
+      "squirrel cage",
+      "cast iron"
+    ],
+    "brand": "VoltPulse MotorWorks",
+    "attributes": {
+      "Rated Power": "55 kW / 75 HP",
+      "Rated Speed": "1480 RPM (4 Poles / 50 Hz) or 1780 RPM (60 Hz)",
+      "Supply Voltage": "400V / 690V Star-Delta (Δ/Y)",
+      "Efficiency Class": "IE4 Super Premium (96.2% at full load)",
+      "Frame Size": "250M Cast Iron",
+      "Mounting Options": "B3 Foot Mount / B5 Flange Mount / B35 Foot-Flange",
+      "Ingress Protection": "IP55 Standard (IP56 / IP65 available)",
+      "Insulation Class": "Class H (Temperature rise Class B 80K)"
+    },
+    "variants": [
+      {
+        "id": "v-mot-b3",
+        "name": "55kW B3 (Foot Mounted)",
+        "sku": "VP-MOT-55KW-B3",
+        "price": 4650,
+        "stock": 12,
+        "attributes": {
+          "Mounting": "B3 Foot Mounted"
+        }
+      },
+      {
+        "id": "v-mot-b5",
+        "name": "55kW B5 (Flange Mounted)",
+        "sku": "VP-MOT-55KW-B5",
+        "price": 4820,
+        "stock": 8,
+        "attributes": {
+          "Mounting": "B5 Flange Mounted"
+        }
+      },
+      {
+        "id": "v-mot-b35",
+        "name": "55kW B35 (Foot & Flange)",
+        "sku": "VP-MOT-55KW-B35",
+        "price": 4980,
+        "stock": 6,
+        "attributes": {
+          "Mounting": "B35 Foot & Flange"
+        }
+      }
+    ],
+    "pricing": {
+      "basePrice": 4650,
+      "pricePerUnit": "per motor",
+      "tierPricing": [
+        {
+          "minQty": 1,
+          "price": 4650
+        },
+        {
+          "minQty": 3,
+          "price": 4380
+        },
+        {
+          "minQty": 10,
+          "price": 4100
+        }
+      ],
+      "moq": 1
+    },
+    "stock": 26,
+    "leadTime": "Ready for crated transport in 48 hours.",
+    "isRfqOnly": false,
+    "relatedProductIds": [
+      "prod-switchgear-acb-3200a",
+      "prod-dualcoat-magnet-wire",
+      "prod-precision-coil-winder"
+    ],
+    "documents": [
+      {
+        "title": "VoltPulse IE4 55kW Motor Dimensions & Torque Curves.pdf",
+        "fileUrl": "/docs/ie4-55kw-motor-spec.pdf",
+        "size": "1.9 MB",
+        "type": "PDF"
+      },
+      {
+        "title": "Motor Installation, Maintenance & Lubrication Manual.pdf",
+        "fileUrl": "/docs/motor-maintenance-manual.pdf",
+        "size": "3.1 MB",
+        "type": "PDF"
+      }
+    ],
+    "seo": {
+      "metaTitle": "55 kW (75 HP) IE4 Super Premium Induction Motor | VoltPulse",
+      "metaDescription": "High-efficiency 55kW 4-pole cast iron squirrel cage electric motor. In-stock with B3 and B35 mounts."
+    },
+    "status": "published",
+    "badge": "New",
+    "showPrice": true,
+    "cardStyle": "detailed",
+    "featured": true
+  },
+  {
+    "id": "prod-switchgear-acb-3200a",
+    "sku": "VP-ACB-3200",
+    "name": "3200A 4-Pole 65kA Fixed / Drawout Air Circuit Breaker (ACB)",
+    "slug": "3200a-4-pole-65ka-air-circuit-breaker-acb",
+    "shortDescription": "Intelligent low-voltage power circuit breaker equipped with full-color micro-controller protection unit, RS-485 Modbus, and motorized spring charge.",
+    "longDescription": "<h3>Next-Generation Circuit Protection for Main Low Voltage Switchboards</h3>\n<p>The VoltPulse 3200A Air Circuit Breaker provides mission-critical protection against overloads, short-circuits, ground faults, and phase imbalance in industrial substations, marine distribution, and commercial master switchgear.</p>\n<h4>Key Capabilities:</h4>\n<ul>\n  <li>65kA rated ultimate short-circuit breaking capacity (Icu = Ics = 100% rated).</li>\n  <li>Equipped with VP-Touch electronic trip unit with real-time waveform capture, harmonic measurement, and Modbus RTU telemetry.</li>\n  <li>Rapid arc chute design with integrated magnetic blowout coils for arc quenching in under 20ms.</li>\n  <li>Interlocked safety shutters prevent contact with live busbars when breaker is racked out.</li>\n</ul>",
+    "images": [
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "categoryId": "cat-switchgear",
+    "categoryName": "Switchgear & Distribution Panels",
+    "secondaryCategoryIds": [
+      "cat-power-cables",
+      "cat-transformers"
+    ],
+    "tags": [
+      "air circuit breaker",
+      "ACB",
+      "3200A",
+      "switchgear",
+      "circuit breaker",
+      "IEC 60947-2",
+      "drawout breaker"
+    ],
+    "brand": "VoltPulse PowerGuard",
+    "attributes": {
+      "Rated Current (In)": "3200 Amperes",
+      "Number of Poles": "4-Pole (100% rated Neutral)",
+      "Breaking Capacity (Icu)": "65 kA @ 415V AC (Ics = 100% Icu)",
+      "Rated Voltage (Ue)": "Up to 690V AC 50/60Hz",
+      "Installation Type": "Draw-out with Cradle / Fixed Version",
+      "Trip Unit Type": "Multifunction Microprocessor with Graphic LCD",
+      "Communication": "Modbus RTU over RS-485 / Profibus optional",
+      "Standards": "IEC 60947-2, EN 60947-2, GB/T 14048.2"
+    },
+    "variants": [
+      {
+        "id": "v-acb-fixed",
+        "name": "3200A 4P Fixed Type ACB",
+        "sku": "VP-ACB-3200-FIX",
+        "price": 6200,
+        "stock": 7,
+        "attributes": {
+          "Mounting": "Fixed Front Connection"
+        }
+      },
+      {
+        "id": "v-acb-drawout",
+        "name": "3200A 4P Drawout Type with Cradle & Motor Mechanism",
+        "sku": "VP-ACB-3200-DW",
+        "price": 8150,
+        "stock": 5,
+        "attributes": {
+          "Mounting": "Drawout with Racking Chassis"
+        }
+      }
+    ],
+    "pricing": {
+      "basePrice": 6200,
+      "pricePerUnit": "per unit",
+      "tierPricing": [
+        {
+          "minQty": 1,
+          "price": 6200
+        },
+        {
+          "minQty": 3,
+          "price": 5850
+        },
+        {
+          "minQty": 6,
+          "price": 5490
+        }
+      ],
+      "moq": 1
+    },
+    "stock": 12,
+    "leadTime": "Shipped in 3 business days.",
+    "isRfqOnly": false,
+    "relatedProductIds": [
+      "prod-copper-busbar-etp",
+      "prod-dry-type-transformer-1000kva",
+      "prod-xlpe-armored-cable-4core"
+    ],
+    "documents": [
+      {
+        "title": "VoltPulse ACB 3200A Technical User Manual.pdf",
+        "fileUrl": "/docs/acb-3200a-manual.pdf",
+        "size": "4.2 MB",
+        "type": "PDF"
+      },
+      {
+        "title": "Secondary Wiring & Modbus Register Map.pdf",
+        "fileUrl": "/docs/acb-modbus-map.pdf",
+        "size": "1.2 MB",
+        "type": "PDF"
+      }
+    ],
+    "seo": {
+      "metaTitle": "3200A 4-Pole 65kA Air Circuit Breaker (ACB) | VoltPulse",
+      "metaDescription": "Industrial 3200A 4P drawout and fixed air circuit breakers with LCD micro-trip unit and Modbus connectivity."
+    },
+    "status": "published",
+    "badge": "Hot",
+    "showPrice": true,
+    "cardStyle": "table",
+    "featured": true
+  },
+  {
+    "id": "prod-copper-busbar-etp",
+    "sku": "VP-BB-ETP",
+    "name": "Electrolytic Tough Pitch (ETP) Solid Copper Busbar (99.9% Cu)",
+    "slug": "electrolytic-tough-pitch-copper-busbar-flat-bars",
+    "shortDescription": "High electrical conductivity flat copper bars with round edge, bare or tin-plated for switchboard distribution and transformer links.",
+    "longDescription": "<h3>Optimal Current Transfer for Industrial Switchboards & Substation Links</h3>\n<p>VoltPulse C11000 ETP Copper Busbars deliver high electrical conductivity (≥ 100% IACS) and low thermal resistance. Available with smooth extruded edges or optional electrolytic tin plating (5-10 microns) to prevent surface oxidation in humid or corrosive environments.</p>",
+    "images": [
+      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "categoryId": "cat-switchgear",
+    "categoryName": "Switchgear & Distribution Panels",
+    "secondaryCategoryIds": [
+      "cat-transformers"
+    ],
+    "tags": [
+      "copper busbar",
+      "ETP copper",
+      "tin plated busbar",
+      "switchboard busbar",
+      "C11000",
+      "ASTM B187"
+    ],
+    "brand": "VoltPulse CopperTech",
+    "attributes": {
+      "Copper Purity": "≥ 99.90% ETP Copper (UNS C11000)",
+      "Conductivity": "≥ 100% IACS",
+      "Standard Length": "4.0 or 6.0 Meters (Custom cutting available)",
+      "Surface Finish": "Bare Bright Extruded / Electro-tin Plated",
+      "Standards": "ASTM B187, DIN 43671, BS EN 13601",
+      "Edge Profile": "Full Rounded Edge (Radius = 0.5 x thickness)"
+    },
+    "variants": [
+      {
+        "id": "v-bb-50x5",
+        "name": "50 mm x 5 mm (Bare, 4m bar)",
+        "sku": "VP-BB-50X5-4M",
+        "price": 86,
+        "stock": 180,
+        "attributes": {
+          "Dimension": "50 x 5 mm",
+          "Current Rating": "630 A"
+        }
+      },
+      {
+        "id": "v-bb-80x10",
+        "name": "80 mm x 10 mm (Bare, 4m bar)",
+        "sku": "VP-BB-80X10-4M",
+        "price": 275,
+        "stock": 110,
+        "attributes": {
+          "Dimension": "80 x 10 mm",
+          "Current Rating": "1600 A"
+        }
+      },
+      {
+        "id": "v-bb-100x10-tin",
+        "name": "100 mm x 10 mm (Tin-Plated, 4m bar)",
+        "sku": "VP-BB-100X10-TIN-4M",
+        "price": 360,
+        "stock": 75,
+        "attributes": {
+          "Dimension": "100 x 10 mm",
+          "Finish": "Tin Plated",
+          "Current Rating": "2100 A"
+        }
+      }
+    ],
+    "pricing": {
+      "basePrice": 86,
+      "pricePerUnit": "per 4m length",
+      "tierPricing": [
+        {
+          "minQty": 1,
+          "price": 86
+        },
+        {
+          "minQty": 10,
+          "price": 81
+        },
+        {
+          "minQty": 50,
+          "price": 76.5
+        }
+      ],
+      "moq": 1
+    },
+    "stock": 365,
+    "leadTime": "Immediate dispatch from regional warehouse.",
+    "isRfqOnly": false,
+    "relatedProductIds": [
+      "prod-switchgear-acb-3200a",
+      "prod-xlpe-armored-cable-4core"
+    ],
+    "documents": [
+      {
+        "title": "DIN 43671 Copper Busbar Current Capacity Calculation Table.pdf",
+        "fileUrl": "/docs/busbar-capacity-table.pdf",
+        "size": "850 KB",
+        "type": "PDF"
+      }
+    ],
+    "seo": {
+      "metaTitle": "ETP Copper Busbars 99.9% Cu (Bare & Tin Plated) | VoltPulse",
+      "metaDescription": "High conductivity ETP copper busbars for switchgear and power transformers. Fast delivery in standard lengths and custom cuts."
+    },
+    "status": "published",
+    "badge": "",
+    "showPrice": true,
+    "cardStyle": "table",
+    "featured": false
+  },
+  {
+    "id": "prod-digital-megohmmeter-5kv",
+    "sku": "VP-MEG-5KV",
+    "name": "VoltPulse 5kV Industrial Digital Insulation Resistance Tester (Megohmmeter)",
+    "slug": "voltpulse-5kv-industrial-digital-insulation-resistance-tester",
+    "shortDescription": "High-voltage diagnostic insulation tester up to 5000V with Polarization Index (PI), Dielectric Absorption Ratio (DAR), and USB test data export.",
+    "longDescription": "<h3>Accurate Diagnostics for Large Motor Stators, Transformers & High-Voltage Cables</h3>\n<p>Periodic insulation resistance testing prevents catastrophic electrical fires and unexpected machinery breakdowns. The VoltPulse 5kV Digital Megohmmeter is designed for tough field use in substations, generating plants, and heavy motor repair shops.</p>\n<h4>Measurement Capabilities:</h4>\n<ul>\n  <li>Selectable test voltages: 500V, 1000V, 2500V, 5000V DC.</li>\n  <li>Insulation resistance measuring span: 0.01 MΩ up to 5,000 GΩ (5 TΩ).</li>\n  <li>Automated calculation of Polarization Index (PI) and Dielectric Absorption Ratio (DAR).</li>\n  <li>High noise immunity with up to 4mA short-circuit charging current for fast stabilization on high-capacitance cables.</li>\n</ul>",
+    "images": [
+      "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "categoryId": "cat-tools-instruments",
+    "categoryName": "Testing Instruments & Winding Tools",
+    "secondaryCategoryIds": [
+      "cat-electric-motors",
+      "cat-magnet-wire"
+    ],
+    "tags": [
+      "megohmmeter",
+      "insulation tester",
+      "5kV tester",
+      "diagnostic tool",
+      "winding tester"
+    ],
+    "brand": "VoltPulse Instruments",
+    "attributes": {
+      "Test Voltages": "500V, 1000V, 2500V, 5000V DC (±5%)",
+      "Measurement Range": "0.01 MΩ to 5,000 GΩ (5 TΩ)",
+      "Short Circuit Current": "4.0 mA maximum for rapid charging",
+      "Auto Calculations": "PI (Polarization Index), DAR, DD (Dielectric Discharge)",
+      "Safety Category": "CAT IV 600V / CAT III 1000V compliant with IEC 61010-1",
+      "Power Source": "Rechargeable Lithium-ion battery (8 hours continuous test)"
+    },
+    "variants": [
+      {
+        "id": "v-meg-std",
+        "name": "Standard 5kV Kit with Heavy Duty Test Leads & Hard Case",
+        "sku": "VP-MEG-5KV-STD",
+        "price": 1890,
+        "stock": 15,
+        "attributes": {
+          "Package": "Standard Hard Case"
+        }
+      },
+      {
+        "id": "v-meg-cal",
+        "name": "5kV Kit with NIST Traceable Calibration Certificate",
+        "sku": "VP-MEG-5KV-NIST",
+        "price": 2150,
+        "stock": 8,
+        "attributes": {
+          "Package": "NIST Calibration Certified"
+        }
+      }
+    ],
+    "pricing": {
+      "basePrice": 1890,
+      "pricePerUnit": "per test instrument kit",
+      "tierPricing": [
+        {
+          "minQty": 1,
+          "price": 1890
+        },
+        {
+          "minQty": 3,
+          "price": 1750
+        }
+      ],
+      "moq": 1
+    },
+    "stock": 23,
+    "leadTime": "Ships in 24 hours.",
+    "isRfqOnly": false,
+    "relatedProductIds": [
+      "prod-dualcoat-magnet-wire",
+      "prod-submersible-pump-wire",
+      "prod-ie4-induction-motor-55kw"
+    ],
+    "documents": [
+      {
+        "title": "VoltPulse 5kV Insulation Tester Operating Manual.pdf",
+        "fileUrl": "/docs/megohmmeter-5kv-manual.pdf",
+        "size": "2.8 MB",
+        "type": "PDF"
+      }
+    ],
+    "seo": {
+      "metaTitle": "5kV Digital High-Voltage Megohmmeter Insulation Tester | VoltPulse",
+      "metaDescription": "Accurate PI/DAR automated diagnostic 5kV insulation resistance tester for motors and power transformers."
+    },
+    "status": "published",
+    "badge": "New",
+    "showPrice": true,
+    "cardStyle": "detailed",
+    "featured": true
+  },
+  {
+    "id": "prod-precision-coil-winder",
+    "sku": "VP-WIND-CNC4S",
+    "name": "CNC 4-Spindle Automatic Stator & Transformer Coil Winding Machine",
+    "slug": "cnc-4-spindle-automatic-stator-transformer-coil-winding-machine",
+    "shortDescription": "Programmable high-speed multi-axis winding machine with closed-loop tension controllers and 10-inch color touchscreen interface.",
+    "longDescription": "<h3>Automated Mass Production for Motor Stators, Solenoids & Power Coils</h3>\n<p>The VoltPulse CNC-4S Coil Winder delivers unmatched coil layering precision, eliminating wire crossovers and irregular wire packing. Program up to 999 winding sequence steps with variable pitch control, automatic fly-wire routing, and pneumatic wire cutting.</p>",
+    "images": [
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "categoryId": "cat-tools-instruments",
+    "categoryName": "Testing Instruments & Winding Tools",
+    "secondaryCategoryIds": [
+      "cat-magnet-wire"
+    ],
+    "tags": [
+      "coil winder",
+      "CNC winding machine",
+      "stator winder",
+      "transformer winding",
+      "motor repair tools"
+    ],
+    "brand": "VoltPulse Automation",
+    "attributes": {
+      "Number of Spindles": "4 Synchronized High-Torque Spindles",
+      "Wire Diameter Range": "0.08 mm to 1.60 mm (14 AWG - 40 AWG)",
+      "Maximum Spindle Speed": "6,000 RPM (Servo Driven)",
+      "Traverse Axis Pitch": "0.001 mm to 9.999 mm precision step",
+      "Controller": "Industrial PLC with 10-inch Full-Color Touchscreen",
+      "Power Supply": "220V AC 50/60Hz Single Phase (1.5 kW)"
+    },
+    "variants": [
+      {
+        "id": "v-winder-4s",
+        "name": "CNC 4-Spindle Base Machine",
+        "sku": "VP-CNC-WIND-4S",
+        "price": 11400,
+        "stock": 3,
+        "attributes": {
+          "Spindles": "4 Spindles"
+        }
+      },
+      {
+        "id": "v-winder-4s-auto",
+        "name": "CNC 4-Spindle with Auto-Tension & Wire Cutter",
+        "sku": "VP-CNC-WIND-4S-ATC",
+        "price": 13800,
+        "stock": 2,
+        "attributes": {
+          "Spindles": "4 Spindles + Pneumatic Cutters"
+        }
+      }
+    ],
+    "pricing": {
+      "basePrice": 11400,
+      "pricePerUnit": "per machine",
+      "tierPricing": [
+        {
+          "minQty": 1,
+          "price": 11400
+        },
+        {
+          "minQty": 2,
+          "price": 10800
+        }
+      ],
+      "moq": 1
+    },
+    "stock": 5,
+    "leadTime": "Custom tooling package ready in 2 weeks.",
+    "isRfqOnly": true,
+    "relatedProductIds": [
+      "prod-dualcoat-magnet-wire",
+      "prod-digital-megohmmeter-5kv"
+    ],
+    "documents": [
+      {
+        "title": "CNC Multi-Spindle Coil Winding Machine Specs.pdf",
+        "fileUrl": "/docs/coil-winder-specs.pdf",
+        "size": "3.4 MB",
+        "type": "PDF"
+      }
+    ],
+    "seo": {
+      "metaTitle": "CNC 4-Spindle Automatic Coil Winding Machine | VoltPulse",
+      "metaDescription": "High-precision servo-driven programmable coil winder for transformers, solenoids, and motor stators."
+    },
+    "status": "published",
+    "badge": "Specialized",
+    "showPrice": true,
+    "cardStyle": "detailed",
+    "featured": false
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "companyName": "VoltPulse Electrical Industries",
+  "tagline": "Industrial Grade Magnet Wire, Power Distribution & Heavy Electrical Machinery",
+  "logoPrimary": "/images/logo.svg",
+  "logoSecondary": "/images/logo-white.svg",
+  "favicon": "/favicon.ico",
+  "primaryColor": "#0284c7",
+  "primaryHover": "#0369a1",
+  "secondaryColor": "#0f172a",
+  "accentColor": "#f59e0b",
+  "backgroundColor": "#f8fafc",
+  "surfaceColor": "#ffffff",
+  "textPrimary": "#0f172a",
+  "textSecondary": "#475569",
+  "fontHeading": "Inter, sans-serif",
+  "fontBody": "Inter, sans-serif",
+  "borderRadius": 8,
+  "buttonStyle": "filled",
+  "headerStyle": "sticky",
+  "footerStyle": "mega",
+  "socialLinks": [
+    {
+      "platform": "LinkedIn",
+      "url": "https://linkedin.com/company/voltpulse",
+      "icon": "Linkedin"
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://youtube.com/@voltpulse-industrial",
+      "icon": "Youtube"
+    },
+    {
+      "platform": "Twitter",
+      "url": "https://twitter.com/voltpulse_elec",
+      "icon": "Twitter"
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://facebook.com/voltpulseelectrical",
+      "icon": "Facebook"
+    }
+  ],
+  "contactInfo": {
+    "phone": "+1 (800) 555-8658",
+    "email": "industrial-sales@voltpulse-electrical.com",
+    "whatsapp": "+18005558658",
+    "address": "450 Industrial Parkway, Power District, Tech City, TX 75001, USA",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107380.0!2d-96.8!3d32.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzLCsDQ4JzAwLjAiTiA5NsKwNDgnMDAuMCJX!5e0!3m2!1sen!2sus!4v1600000000000"
+  },
+  "businessHours": "Monday - Friday: 08:00 AM - 06:00 PM CST (24/7 RFQ Response)",
+  "currency": "USD",
+  "currencySymbol": "$",
+  "taxRate": 8.25,
+  "taxInclusive": false,
+  "defaultLanguage": "en",
+  "maintenanceMode": false,
+  "maintenanceMessage": "VoltPulse Electrical portal is undergoing scheduled industrial database maintenance. Please contact emergency sales desk via WhatsApp."
+}

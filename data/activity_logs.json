@@ -1,0 +1,28 @@
+[
+  {
+    "id": "log-1",
+    "action": "UPDATE_BRANDING",
+    "entity": "BrandingSettings",
+    "details": "Updated primary brand color to Electric Blue and configured corporate contact information.",
+    "user": "Alexander Wright (Super Admin)",
+    "timestamp": "2026-03-08T08:00:00Z"
+  },
+  {
+    "id": "log-2",
+    "action": "CREATE_PRODUCT",
+    "entity": "Product",
+    "entityId": "prod-dualcoat-magnet-wire",
+    "details": "Added Class H 180°C Enameled Copper Magnet Wire with 4 gauge variants.",
+    "user": "Sarah Jenkins (Product Admin)",
+    "timestamp": "2026-03-08T08:15:00Z"
+  },
+  {
+    "id": "log-3",
+    "action": "RECEIVE_RFQ",
+    "entity": "Inquiry",
+    "entityId": "inq-101",
+    "details": "New RFQ received from Pacific Heavy Motor Works Inc. for 200 spools.",
+    "user": "System Event",
+    "timestamp": "2026-03-08T09:30:00Z"
+  }
+]

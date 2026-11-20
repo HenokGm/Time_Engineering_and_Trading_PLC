@@ -1,0 +1,258 @@
+[
+  {
+    "id": "sec-hero",
+    "type": "hero",
+    "title": "Hero Banner Slider",
+    "enabled": true,
+    "order": 1,
+    "layoutVariant": "split",
+    "config": {
+      "autoplay": true,
+      "interval": 6000,
+      "slides": [
+        {
+          "tag": "Industrial Grade Magnet Wire",
+          "heading": "Class H 180°C Enameled Copper Wire For High-Stress Motor Windings",
+          "description": "Dual-coat modified polyester base with polyamide-imide top-coat. Conforming with IEC 60317-13 and NEMA MW 35-C standards.",
+          "ctaPrimaryText": "Explore Magnet Wire",
+          "ctaPrimaryLink": "/products?category=cat-magnet-wire",
+          "ctaSecondaryText": "Request Custom RFQ",
+          "ctaSecondaryLink": "/rfq",
+          "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
+          "stats": "99.99% Pure Copper • IEC Certified • 14-34 AWG"
+        },
+        {
+          "tag": "Power Distribution",
+          "heading": "Medium Voltage XLPE Armored Cables & Substation Transformers",
+          "description": "Heavy-duty power cables up to 33kV and cast resin dry-type distribution transformers engineered for maximum electrical reliability.",
+          "ctaPrimaryText": "View Power Equipment",
+          "ctaPrimaryLink": "/products?category=cat-power-cables",
+          "ctaSecondaryText": "Download Technical Catalog",
+          "ctaSecondaryLink": "/about",
+          "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+          "stats": "Up to 5000 kVA • SWA Armored • Tested to 90°C"
+        },
+        {
+          "tag": "Motor Works & Drives",
+          "heading": "IE4 Super Premium Induction Motors & Intelligent Switchgear",
+          "description": "Cut industrial energy consumption with high-efficiency 3-phase squirrel cage induction motors and microprocessor-protected ACBs.",
+          "ctaPrimaryText": "Browse Electric Motors",
+          "ctaPrimaryLink": "/products?category=cat-electric-motors",
+          "ctaSecondaryText": "Talk to an Engineer",
+          "ctaSecondaryLink": "/contact",
+          "image": "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80",
+          "stats": "0.75kW to 315kW • IP55 Cast Iron • In-Stock"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sec-trust-bar",
+    "type": "trust_bar",
+    "title": "Key Trust & Production Stats",
+    "enabled": true,
+    "order": 2,
+    "layoutVariant": "grid4",
+    "config": {
+      "stats": [
+        {
+          "label": "Years in Electrical Industry",
+          "value": "32+",
+          "icon": "Award",
+          "description": "Established 1994"
+        },
+        {
+          "label": "Standard Products in Stock",
+          "value": "4,500+",
+          "icon": "Boxes",
+          "description": "Ready to ship immediately"
+        },
+        {
+          "label": "Industrial Clients Worldwide",
+          "value": "1,850+",
+          "icon": "Globe",
+          "description": "Across 48 countries"
+        },
+        {
+          "label": "Engineering RFQ Response",
+          "value": "< 2 Hours",
+          "icon": "Clock",
+          "description": "Direct technical quotation"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sec-featured-categories",
+    "type": "featured_categories",
+    "title": "Browse By Core Product Categories",
+    "subtitle": "Complete industrial electrical infrastructure solutions from raw magnet wire to high-voltage substations",
+    "enabled": true,
+    "order": 3,
+    "layoutVariant": "grid",
+    "config": {
+      "showCount": true,
+      "limit": 6
+    }
+  },
+  {
+    "id": "sec-featured-products",
+    "type": "featured_products",
+    "title": "Featured Electrical Equipment & Bestsellers",
+    "subtitle": "High-demand enameled wire, heavy power cables, transformers, and diagnostic testing gear",
+    "enabled": true,
+    "order": 4,
+    "layoutVariant": "grid4",
+    "config": {
+      "mode": "featured",
+      "limit": 8,
+      "showPrice": true,
+      "showBadge": true
+    }
+  },
+  {
+    "id": "sec-why-choose-us",
+    "type": "why_choose_us",
+    "title": "Why Industrial Engineers Choose VoltPulse",
+    "subtitle": "Uncompromising metallurgy, strict dielectric testing, and complete batch traceability",
+    "enabled": true,
+    "order": 5,
+    "layoutVariant": "grid3",
+    "config": {
+      "items": [
+        {
+          "title": "99.99% Electrolytic Copper",
+          "description": "We use exclusively virgin Cu-ETP / OFE cathode copper to ensure guaranteed IACS conductivity exceeding 100% and lowest electrical losses.",
+          "icon": "ShieldCheck"
+        },
+        {
+          "title": "100% Spark & Dielectric Tested",
+          "description": "Every drum of magnet wire and length of power cable undergoes continuous high-voltage spark testing during extrusion and final QA inspection.",
+          "icon": "Zap"
+        },
+        {
+          "title": "Full Material Certification",
+          "description": "Mill test certificates, heat shock reports, and RoHS/REACH compliance documentation supplied with every single commercial consignment.",
+          "icon": "FileText"
+        },
+        {
+          "title": "Direct B2B Tiered Volume Pricing",
+          "description": "Transparent volume discounts for transformer manufacturers, motor rewinders, and switchboard panel builders.",
+          "icon": "TrendingDown"
+        },
+        {
+          "title": "Emergency 24/7 Breakdown Supply",
+          "description": "Dedicated rapid dispatch hotline for plant shutdowns, urgent motor rewinds, and unexpected utility cable failures.",
+          "icon": "PhoneCall"
+        },
+        {
+          "title": "Custom Slitting, Cutting & Reeling",
+          "description": "We cut power cables to exact client schedules and offer custom spool weights, eliminating on-site scrap and spool change downtime.",
+          "icon": "Scissors"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sec-category-showcase",
+    "type": "category_showcase",
+    "title": "Interactive Electrical Showcase",
+    "subtitle": "Filter through main electrical categories with instant technical preview",
+    "enabled": true,
+    "order": 6,
+    "layoutVariant": "tabs",
+    "config": {}
+  },
+  {
+    "id": "sec-promo-strip",
+    "type": "promo_strip",
+    "title": "Promotional Banner / Flash Allocation",
+    "enabled": true,
+    "order": 7,
+    "layoutVariant": "countdown",
+    "config": {
+      "badge": "Q4 Industrial Allocation",
+      "heading": "Special Contract Pricing on Class H 180°C Enameled Copper Wire Drums",
+      "subheading": "Lock in base copper market rates for annual motor rewinding and transformer production schedules. Valid until quota is reserved.",
+      "buttonText": "Request Allocation Quote",
+      "buttonLink": "/rfq",
+      "endDate": "2026-12-31T23:59:59Z",
+      "discountHighlight": "Save up to 18% on full container loads (FCL)"
+    }
+  },
+  {
+    "id": "sec-testimonials",
+    "type": "testimonials",
+    "title": "Trusted by Leading Motor Manufacturers & Utilities",
+    "subtitle": "See what chief electrical engineers and procurement managers say about VoltPulse reliability",
+    "enabled": true,
+    "order": 8,
+    "layoutVariant": "grid3",
+    "config": {
+      "testimonials": [
+        {
+          "name": "Marcus Vance",
+          "role": "Chief Engineer, Atlas Pump & Submersible Works",
+          "company": "Atlas Pumps International",
+          "content": "VoltPulse water-proof submersible motor wire has cut our warranty failure rate to virtually zero. The polypropylene insulation holds up flawlessly under deep-well hydrostatic pressures.",
+          "rating": 5
+        },
+        {
+          "name": "Elena Rostova",
+          "role": "Procurement Director, EnergoGrid Substations",
+          "company": "EnergoGrid Regional Utility",
+          "content": "Their 1000 kVA cast resin transformers passed all rigorous third-party dielectric type tests on first submission. Delivered 2 weeks ahead of our commissioning milestone.",
+          "rating": 5
+        },
+        {
+          "name": "David Chen",
+          "role": "Managing Director, Apex High-Speed Motor Rewinds",
+          "company": "Apex Rewinds & Machine Co.",
+          "content": "The low friction enamel on the Class H wire allows our automated CNC winders to run at full 6,000 RPM without any enamel flaking or pinhole defects. Superb consistency.",
+          "rating": 5
+        }
+      ]
+    }
+  },
+  {
+    "id": "sec-latest-blog",
+    "type": "latest_blog",
+    "title": "Technical Resources & Electrical Standards",
+    "subtitle": "Engineering whitepapers, wire gauge comparison formulas, and insulation standards guides",
+    "enabled": true,
+    "order": 9,
+    "layoutVariant": "grid3",
+    "config": {
+      "limit": 3
+    }
+  },
+  {
+    "id": "sec-cta-strip",
+    "type": "cta_strip",
+    "title": "Have Custom Electrical Specifications or Urgent RFQ?",
+    "subtitle": "Send your bill of materials (BOM) or cable schedule to our senior electrical engineers for a firm quote within 2 hours.",
+    "enabled": true,
+    "order": 10,
+    "layoutVariant": "banner",
+    "config": {
+      "primaryButtonText": "Submit Project RFQ",
+      "primaryButtonLink": "/rfq",
+      "secondaryButtonText": "Talk to an Engineer on WhatsApp",
+      "secondaryButtonLink": "https://wa.me/18005558658",
+      "phoneText": "+1 (800) 555-8658"
+    }
+  },
+  {
+    "id": "sec-newsletter",
+    "type": "newsletter",
+    "title": "Stay Ahead of Copper Market Trends & Standards",
+    "subtitle": "Subscribe to our monthly LME copper price digest and electrical engineering technical bulletin.",
+    "enabled": true,
+    "order": 11,
+    "layoutVariant": "centered",
+    "config": {
+      "placeholder": "Enter your corporate work email...",
+      "buttonText": "Subscribe to Bulletin"
+    }
+  }
+]
