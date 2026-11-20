@@ -85,13 +85,13 @@ export default function AdminHomepageBuilderPage() {
       {/* Top Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <span className="text-xs font-bold text-sky-400 uppercase tracking-wider block mb-1">
+          <span className="text-xs font-bold text-[#FA8D00] uppercase tracking-wider block mb-1">
             Section Architecture
           </span>
-          <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+          <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
             Homepage Modular Block Builder
           </h1>
-          <p className="text-xs text-slate-400 mt-1">
+          <p className="text-xs text-slate-500 mt-1">
             Drag, reorder, enable/disable, and edit titles for all homepage dynamic sections.
           </p>
         </div>
@@ -100,7 +100,7 @@ export default function AdminHomepageBuilderPage() {
           <Link
             href="/"
             target="_blank"
-            className="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold text-xs flex items-center gap-1.5 transition-colors"
+            className="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 border border-slate-200 font-semibold text-xs flex items-center gap-1.5 transition-colors"
           >
             <ExternalLink className="w-3.5 h-3.5" />
             <span>View Live Home</span>
@@ -108,11 +108,11 @@ export default function AdminHomepageBuilderPage() {
           <button
             onClick={handleSaveAll}
             disabled={saving}
-            className="px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs shadow-md shadow-sky-600/30 transition-all flex items-center gap-2"
+            className="px-5 py-2.5 rounded-xl bg-[#FA8D00] hover:bg-[#DD6800] text-white font-bold text-xs shadow-md shadow-orange-500/20 transition-all flex items-center gap-2"
           >
             {savedSuccess ? (
               <>
-                <Check className="w-4 h-4 text-emerald-300" />
+                <Check className="w-4 h-4 text-emerald-700" />
                 <span>Layout Saved!</span>
               </>
             ) : (
@@ -126,7 +126,7 @@ export default function AdminHomepageBuilderPage() {
       </div>
 
       {savedSuccess && (
-        <div className="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold flex items-center gap-2">
+        <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-400 text-xs font-bold flex items-center gap-2">
           <Check className="w-4 h-4" />
           <span>Homepage sections order and visibility updated in real-time.</span>
         </div>
@@ -142,8 +142,8 @@ export default function AdminHomepageBuilderPage() {
               key={section.id}
               className={`p-5 rounded-2xl border transition-all ${
                 section.enabled
-                  ? 'bg-slate-950 border-slate-800 hover:border-slate-700'
-                  : 'bg-slate-950/40 border-slate-900 opacity-60'
+                  ? 'bg-white border-slate-200 hover:border-slate-200'
+                  : 'bg-slate-50 border-slate-200 opacity-60'
               }`}
             >
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
@@ -152,7 +152,7 @@ export default function AdminHomepageBuilderPage() {
                     <button
                       onClick={() => moveSection(idx, 'up')}
                       disabled={idx === 0}
-                      className="p-1 hover:text-white disabled:opacity-30"
+                      className="p-1 hover:text-slate-900 disabled:opacity-30"
                       title="Move Up"
                     >
                       <ArrowUp className="w-4 h-4" />
@@ -160,26 +160,26 @@ export default function AdminHomepageBuilderPage() {
                     <button
                       onClick={() => moveSection(idx, 'down')}
                       disabled={idx === sections.length - 1}
-                      className="p-1 hover:text-white disabled:opacity-30"
+                      className="p-1 hover:text-slate-900 disabled:opacity-30"
                       title="Move Down"
                     >
                       <ArrowDown className="w-4 h-4" />
                     </button>
                   </div>
 
-                  <span className="w-7 h-7 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 font-mono text-xs flex items-center justify-center font-bold">
+                  <span className="w-7 h-7 rounded-lg bg-slate-50 border border-slate-200 text-slate-500 font-mono text-xs flex items-center justify-center font-bold">
                     {section.order}
                   </span>
 
                   <div>
                     <div className="flex items-center gap-2">
-                      <span className="font-mono text-[10px] text-sky-400 uppercase font-bold px-2 py-0.5 rounded bg-sky-500/10 border border-sky-500/20">
+                      <span className="font-mono text-[10px] text-[#FA8D00] uppercase font-bold px-2 py-0.5 rounded bg-orange-50 border border-orange-200">
                         {section.type}
                       </span>
-                      <h3 className="font-bold text-white text-sm">{section.title}</h3>
+                      <h3 className="font-bold text-slate-900 text-sm">{section.title}</h3>
                     </div>
                     {section.subtitle && (
-                      <p className="text-xs text-slate-400 mt-0.5">{section.subtitle}</p>
+                      <p className="text-xs text-slate-500 mt-0.5">{section.subtitle}</p>
                     )}
                   </div>
                 </div>
@@ -187,9 +187,9 @@ export default function AdminHomepageBuilderPage() {
                 <div className="flex items-center gap-2 self-end md:self-center">
                   <button
                     onClick={() => setEditingSectionId(editingSectionId === section.id ? null : section.id)}
-                    className="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 text-xs font-semibold border border-slate-800 flex items-center gap-1.5"
+                    className="px-3 py-1.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-semibold border border-slate-200 flex items-center gap-1.5"
                   >
-                    <Edit3 className="w-3.5 h-3.5 text-sky-400" />
+                    <Edit3 className="w-3.5 h-3.5 text-[#FA8D00]" />
                     <span>{editingSectionId === section.id ? 'Close' : 'Configure'}</span>
                   </button>
 
@@ -197,8 +197,8 @@ export default function AdminHomepageBuilderPage() {
                     onClick={() => toggleSection(section.id)}
                     className={`p-2 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-colors ${
                       section.enabled
-                        ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'
-                        : 'bg-slate-800 text-slate-500 border border-slate-700'
+                        ? 'bg-emerald-50 text-emerald-400 border border-emerald-200'
+                        : 'bg-slate-100 text-slate-500 border border-slate-200'
                     }`}
                     title={section.enabled ? "Disable this block" : "Enable this block"}
                   >
@@ -209,23 +209,23 @@ export default function AdminHomepageBuilderPage() {
 
               {/* Inline Editor Drawer */}
               {editingSectionId === section.id && (
-                <div className="mt-4 pt-4 border-t border-slate-800/80 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                <div className="mt-4 pt-4 border-t border-slate-200/80 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
                   <div>
-                    <label className="text-slate-400 font-bold block mb-1">Section Display Title</label>
+                    <label className="text-slate-500 font-bold block mb-1">Section Display Title</label>
                     <input
                       type="text"
                       value={section.title}
                       onChange={(e) => handleTitleChange(section.id, e.target.value)}
-                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-100 text-xs focus:outline-none focus:border-sky-500"
+                      className="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs focus:outline-none focus:border-[#FA8D00] focus:bg-white"
                     />
                   </div>
                   <div>
-                    <label className="text-slate-400 font-bold block mb-1">Subtitle / Engineering Description</label>
+                    <label className="text-slate-500 font-bold block mb-1">Subtitle / Engineering Description</label>
                     <input
                       type="text"
                       value={section.subtitle || ''}
                       onChange={(e) => handleSubtitleChange(section.id, e.target.value)}
-                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-100 text-xs focus:outline-none focus:border-sky-500"
+                      className="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs focus:outline-none focus:border-[#FA8D00] focus:bg-white"
                     />
                   </div>
                 </div>

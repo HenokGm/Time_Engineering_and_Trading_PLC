@@ -1,5 +1,23 @@
 [
   {
+    "id": "log-1795183268857-zm0s",
+    "action": "UPDATE_USER",
+    "entity": "User",
+    "entityId": "usr-super-admin",
+    "details": "Updated user Alexander Wright (super_admin)",
+    "user": "Alexander Wright",
+    "timestamp": "2026-11-20T14:01:08.857Z"
+  },
+  {
+    "id": "log-1795181844526-nnhs",
+    "action": "UPDATE_USER",
+    "entity": "User",
+    "entityId": "usr-super-admin",
+    "details": "Updated user Alexander Wright (super_admin)",
+    "user": "Alexander Wright",
+    "timestamp": "2026-11-20T13:37:24.526Z"
+  },
+  {
     "id": "log-1795176879351-q2j3",
     "action": "UPDATE_SETTINGS",
     "entity": "Settings",

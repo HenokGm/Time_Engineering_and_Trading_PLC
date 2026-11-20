@@ -156,20 +156,19 @@ export function Header({ settings, menuItems = [] }: HeaderProps) {
       <div className="max-w-7xl mx-auto px-4 py-3.5 flex items-center justify-between gap-4">
         {/* Brand Logo & Name */}
         <Link href="/" className="flex items-center gap-3 group flex-shrink-0">
-          <div className="w-10 h-10 rounded-2xl bg-[#001F58] flex items-center justify-center text-[#ECAA32] border border-[#ECAA32]/40 shadow-md group-hover:scale-105 transition-transform">
-            <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M12 22v-9" />
-              <path d="M12 13a5 5 0 0 0 5-5c0-4-5-6-5-6s-5 2-5 6a5 5 0 0 0 5 5z" fill="#ECAA32" fillOpacity="0.3" />
-              <path d="M7 16c-2 0-3-1-3-3 0-3 3-5 5-5" />
-              <path d="M17 16c2 0 3-1 3-3 0-3-3-5-5-5" />
-            </svg>
+          <div className="w-11 h-11 rounded-xl overflow-hidden flex items-center justify-center p-1 bg-white border border-slate-200 shadow-sm group-hover:scale-105 transition-transform">
+            <img 
+              src="/images/logo.png" 
+              alt={settings.companyName} 
+              className="w-full h-full object-contain"
+            />
           </div>
           <div>
-            <span className="text-lg sm:text-xl font-black text-[#001F58] tracking-tight leading-none block">
+            <span className="text-lg sm:text-xl font-black text-slate-900 tracking-tight leading-none block">
               {settings.companyName}
             </span>
-            <span className="text-[10px] text-slate-500 tracking-wider font-semibold uppercase block truncate max-w-[200px] sm:max-w-none">
-              Savings & Credit Cooperative
+            <span className="text-[10px] text-[#FA8D00] tracking-wider font-extrabold uppercase block truncate max-w-[200px] sm:max-w-none">
+              Engineering, Machinery & Trading
             </span>
           </div>
         </Link>

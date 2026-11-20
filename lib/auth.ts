@@ -66,3 +66,4 @@ export function verifySessionToken(token: string): { valid: boolean; payload?: S
     return { valid: false };
   }
 }
+

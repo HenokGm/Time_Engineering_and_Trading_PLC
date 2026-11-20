@@ -14,48 +14,48 @@ import {
 } from './types';
 
 export const initialBranding: BrandingSettings = {
-  companyName: "Fana Sacco",
-  tagline: "Where Savings Meet Opportunity - Empowering Financial Growth",
-  logoPrimary: "/images/logo.svg",
-  logoSecondary: "/images/logo-white.svg",
-  favicon: "/favicon.ico",
-  primaryColor: "#001F58",       // Deep Navy
-  primaryHover: "#00153D",       // Darker Navy Hover
-  secondaryColor: "#1E3A8A",     // Navy Blue
-  accentColor: "#ECAA32",        // Gold / Amber Accent
+  companyName: "Time Engineering and Trading PLC",
+  tagline: "Industrial Electrical Systems, Heavy Machinery & Engineering Trading Solutions",
+  logoPrimary: "/images/logo.png",
+  logoSecondary: "/images/logo.png",
+  favicon: "/images/logo.png",
+  primaryColor: "#FA8D00",       // Clock Gear Orange
+  primaryHover: "#DD6800",       // Darker Orange Hover
+  secondaryColor: "#1E293B",     // Industrial Slate Charcoal
+  accentColor: "#F59E0B",        // Warm Amber Gold Accent
   backgroundColor: "#FFFFFF",    // Pure White
   surfaceColor: "#FFFFFF",
-  textPrimary: "#001F58",        // Deep Navy Headings
-  textSecondary: "#475569",      // Charcoal / Slate body text
+  textPrimary: "#0F172A",        // Deep Charcoal Headings
+  textSecondary: "#475569",      // Slate body text
   fontHeading: "Inter, Poppins, sans-serif",
   fontBody: "Inter, sans-serif",
-  borderRadius: 16,              // 16px soft rounded corners
+  borderRadius: 12,              // 12px rounded corners
   buttonStyle: "filled",
   headerStyle: "sticky",
   footerStyle: "mega",
   socialLinks: [
-    { platform: "LinkedIn", url: "https://linkedin.com/company/fana-sacco", icon: "Linkedin" },
-    { platform: "Facebook", url: "https://facebook.com/fanasacco", icon: "Facebook" },
-    { platform: "Telegram", url: "https://t.me/fanasacco", icon: "Send" },
-    { platform: "Twitter", url: "https://twitter.com/fanasacco", icon: "Twitter" },
+    { platform: "LinkedIn", url: "https://linkedin.com/company/time-engineering-trading", icon: "Linkedin" },
+    { platform: "Facebook", url: "https://facebook.com/timeengineeringtrading", icon: "Facebook" },
+    { platform: "Telegram", url: "https://t.me/timeengineering", icon: "Send" },
+    { platform: "Twitter", url: "https://twitter.com/timeengineering", icon: "Twitter" },
   ],
   contactInfo: {
-    phone: "+251 11 662 5555",
-    email: "contact@fanasacco.com",
-    whatsapp: "+251911000000",
-    address: "Bole Sub-City, Africa Avenue, Mega Building, 5th Floor, Addis Ababa, Ethiopia",
-    mapEmbedUrl: "https://maps.google.com/maps?q=9.0084,38.7844&z=15&output=embed",
-    latitude: 9.0084,
-    longitude: 38.7844,
+    phone: "+251 114 424570",
+    email: "info@timeengineeringplc.com",
+    whatsapp: "+251911234567",
+    address: "Ethio-China Friendship Road, Meskel Flower Area, Commercial Center 3rd Floor, Addis Ababa, Ethiopia",
+    mapEmbedUrl: "https://www.openstreetmap.org/export/embed.html?bbox=38.7575%2C8.9922%2C38.7775%2C9.0122&layer=mapnik&marker=9.0022%2C38.7675",
+    latitude: 9.0022,
+    longitude: 38.7675,
   },
-  businessHours: "Monday - Friday: 08:00 AM - 05:00 PM | Saturday: 08:00 AM - 12:30 PM",
+  businessHours: "Monday - Friday: 08:00 AM - 05:30 PM | Saturday: 08:30 AM - 01:00 PM",
   currency: "ETB",
   currencySymbol: "Br",
   taxRate: 15.0,
   taxInclusive: false,
   defaultLanguage: "en",
   maintenanceMode: false,
-  maintenanceMessage: "Fana Sacco portal is undergoing scheduled maintenance.",
+  maintenanceMessage: "Time Engineering and Trading portal is undergoing scheduled maintenance.",
 };
 
 export const initialCategories: Category[] = [
@@ -1244,42 +1244,42 @@ export const initialUsers: User[] = [
 export const initialLocations: CompanyLocation[] = [
   {
     id: "loc-hq",
-    name: "Fana Sacco Corporate Headquarters & Main Branch",
+    name: "Time Engineering and Trading PLC - Corporate Headquarters",
     isHeadquarters: true,
-    address: "Bole Sub-City, Africa Avenue, Mega Building, 5th Floor",
+    address: "Ethio-China Friendship Road, Meskel Flower Area, Commercial Center 3rd Floor",
     city: "Addis Ababa",
     country: "Ethiopia",
-    latitude: 9.0084,
-    longitude: 38.7844,
-    phone: "+251 11 662 5555",
-    email: "hq@fanasacco.com",
-    workingHours: "Monday - Friday: 8:00 AM - 5:00 PM | Saturday: 8:00 AM - 12:30 PM",
+    latitude: 9.0022,
+    longitude: 38.7675,
+    phone: "+251 114 424570",
+    email: "info@timeengineeringplc.com",
+    workingHours: "Monday - Friday: 08:00 AM - 05:30 PM | Saturday: 08:30 AM - 01:00 PM",
   },
   {
-    id: "loc-megenagna",
-    name: "Megenagna Financial Center & SME Branch",
+    id: "loc-gofa-workshop",
+    name: "Time Engineering Heavy Equipment Workshop & Assembly Plant",
     isHeadquarters: false,
-    address: "Yeka Sub-City, Megenagna Square, Zefmesh Grand Mall, 2nd Floor",
+    address: "Gofa Mebrat Hayl Industrial Zone, Near NOC Fuel Station",
     city: "Addis Ababa",
     country: "Ethiopia",
-    latitude: 9.0205,
-    longitude: 38.8021,
-    phone: "+251 11 663 8899",
-    email: "megenagna@fanasacco.com",
-    workingHours: "Monday - Friday: 8:00 AM - 5:00 PM | Saturday: 8:00 AM - 1:00 PM",
+    latitude: 8.9782,
+    longitude: 38.7495,
+    phone: "+251 114 405880",
+    email: "workshop@timeengineeringplc.com",
+    workingHours: "Monday - Saturday: 08:00 AM - 06:00 PM",
   },
   {
-    id: "loc-piazza",
-    name: "Piazza Heritage Commercial Branch",
+    id: "loc-bole-showroom",
+    name: "Time Engineering Electrical & Spare Parts Showroom",
     isHeadquarters: false,
-    address: "Arada Sub-City, Cunningham Street, Commercial District",
+    address: "Bole Medhanialem Commercial Complex, Ground Floor",
     city: "Addis Ababa",
     country: "Ethiopia",
-    latitude: 9.0353,
-    longitude: 38.7523,
-    phone: "+251 11 155 7744",
-    email: "piazza@fanasacco.com",
-    workingHours: "Monday - Friday: 8:00 AM - 5:00 PM | Saturday: 8:00 AM - 12:30 PM",
+    latitude: 8.9984,
+    longitude: 38.7885,
+    phone: "+251 116 638899",
+    email: "sales@timeengineeringplc.com",
+    workingHours: "Monday - Saturday: 08:30 AM - 06:30 PM",
   },
 ];
 

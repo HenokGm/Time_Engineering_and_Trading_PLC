@@ -76,9 +76,9 @@ export function Footer({ settings }: FooterProps) {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 py-12 border-b border-slate-800">
           {/* Company Bio */}
           <div className="lg:col-span-2 space-y-4">
-            <Link href="/" className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-sky-600 flex items-center justify-center text-white shadow-md">
-                <Zap className="w-5 h-5 fill-amber-300 text-amber-300" />
+            <Link href="/" className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-xl overflow-hidden bg-white p-1 flex items-center justify-center shadow-md">
+                <img src="/images/logo.png" alt={settings.companyName} className="w-full h-full object-contain" />
               </div>
               <span className="text-lg font-black text-white tracking-tight">
                 {settings.companyName}

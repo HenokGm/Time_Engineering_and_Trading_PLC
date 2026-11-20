@@ -270,3 +270,4 @@ export function NewsClient({ posts }: NewsClientProps) {
     </div>
   );
 }
+

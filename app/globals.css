@@ -3,13 +3,13 @@
 @tailwind utilities;
 
 :root {
-  --color-primary: #0284c7;
-  --color-primary-hover: #0369a1;
-  --color-secondary: #0f172a;
-  --color-accent: #f59e0b;
-  --color-background: #f8fafc;
-  --color-surface: #ffffff;
-  --color-text-primary: #0f172a;
+  --color-primary: #FA8D00;
+  --color-primary-hover: #DD6800;
+  --color-secondary: #1E293B;
+  --color-accent: #F59E0B;
+  --color-background: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-text-primary: #0F172A;
   --color-text-secondary: #475569;
   --border-radius: 8px;
   --font-heading: 'Inter', sans-serif;

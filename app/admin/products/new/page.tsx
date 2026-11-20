@@ -10,13 +10,13 @@ export default function NewProductPage() {
   return (
     <div className="space-y-6">
       <div>
-        <span className="text-xs font-bold text-sky-400 uppercase tracking-wider block mb-1">
+        <span className="text-xs font-bold text-[#FA8D00] uppercase tracking-wider block mb-1">
           Catalog Creation
         </span>
-        <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+        <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
           Add New Electrical Product
         </h1>
-        <p className="text-xs text-slate-400 mt-1">
+        <p className="text-xs text-slate-500 mt-1">
           Define wire metallurgy, insulation class, dielectric tolerances, and gauge spool variants.
         </p>
       </div>

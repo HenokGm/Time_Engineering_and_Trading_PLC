@@ -143,40 +143,40 @@ export default function AdminUsersPage() {
   };
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 font-sans">
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <span className="text-xs font-bold text-[#ECAA32] uppercase tracking-wider block mb-1">
+          <span className="text-xs font-bold text-[#FA8D00] uppercase tracking-wider block mb-1">
             Access Governance & Security
           </span>
-          <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+          <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
             User Management & Role-Based Access Control (RBAC)
           </h1>
-          <p className="text-xs text-slate-400 mt-1">
+          <p className="text-xs text-slate-500 mt-1">
             Manage administrative credentials, assign roles, enforce password policies, and audit access permissions.
           </p>
         </div>
 
-        <div className="flex items-center gap-2 self-start sm:self-auto bg-slate-950 px-3.5 py-1.5 rounded-xl border border-slate-800 text-xs text-slate-300">
-          <Database className="w-4 h-4 text-emerald-400" />
+        <div className="flex items-center gap-2 self-start sm:self-auto bg-white px-3.5 py-1.5 rounded-xl border border-slate-200 text-xs text-slate-700 shadow-xs">
+          <Database className="w-4 h-4 text-emerald-600" />
           <span>Storage Engine: <strong>PostgreSQL / Atomic DB</strong></span>
         </div>
       </div>
 
       {actionSuccess && (
-        <div className="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs flex items-center gap-2">
-          <CheckCircle className="w-4 h-4" />
+        <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs flex items-center gap-2">
+          <CheckCircle className="w-4 h-4 text-emerald-600" />
           <span>{actionSuccess}</span>
         </div>
       )}
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
         {/* Users Table Left (8 cols) */}
-        <div className="lg:col-span-8 bg-slate-950 p-6 rounded-2xl border border-slate-800 space-y-4">
+        <div className="lg:col-span-8 bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
           <div className="flex items-center justify-between">
-            <h2 className="text-base font-bold text-white flex items-center gap-2">
-              <Users className="w-4 h-4 text-[#ECAA32]" />
+            <h2 className="text-base font-bold text-slate-900 flex items-center gap-2">
+              <Users className="w-4 h-4 text-[#FA8D00]" />
               <span>Authorized Team Members ({users.length})</span>
             </h2>
           </div>
@@ -184,7 +184,7 @@ export default function AdminUsersPage() {
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse text-xs">
               <thead>
-                <tr className="border-b border-slate-800 text-slate-400 uppercase tracking-wider text-[11px]">
+                <tr className="border-b border-slate-200 text-slate-500 bg-slate-50 uppercase tracking-wider text-[11px]">
                   <th className="py-2.5 px-3">Name & Status</th>
                   <th className="py-2.5 px-3">Email</th>
                   <th className="py-2.5 px-3">Role Privilege</th>
@@ -192,42 +192,42 @@ export default function AdminUsersPage() {
                   <th className="py-2.5 px-3 text-right">Actions</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-800/60">
+              <tbody className="divide-y divide-slate-100">
                 {users.map((u) => (
-                  <tr key={u.id} className="hover:bg-slate-900/50 transition-colors">
+                  <tr key={u.id} className="hover:bg-slate-50 transition-colors">
                     <td className="py-3 px-3">
-                      <div className="font-bold text-white flex items-center gap-2">
+                      <div className="font-bold text-slate-900 flex items-center gap-2">
                         <span>{u.name}</span>
                         {u.status === 'suspended' ? (
-                          <span className="px-1.5 py-0.2 rounded text-[9px] font-bold uppercase bg-rose-500/20 text-rose-400 border border-rose-500/30">
+                          <span className="px-1.5 py-0.5 rounded text-[9px] font-bold uppercase bg-rose-50 text-rose-600 border border-rose-200">
                             Suspended
                           </span>
                         ) : (
-                          <span className="px-1.5 py-0.2 rounded text-[9px] font-bold uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                          <span className="px-1.5 py-0.5 rounded text-[9px] font-bold uppercase bg-emerald-50 text-emerald-600 border border-emerald-200">
                             Active
                           </span>
                         )}
                       </div>
                     </td>
-                    <td className="py-3 px-3 text-slate-400 font-mono text-[11px]">{u.email}</td>
+                    <td className="py-3 px-3 text-slate-600 font-mono text-[11px]">{u.email}</td>
                     <td className="py-3 px-3">
                       <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold uppercase ${
-                        u.role === 'super_admin' ? 'bg-indigo-500/20 text-indigo-300 border border-indigo-500/30' :
-                        u.role === 'product_admin' ? 'bg-sky-500/20 text-sky-300 border border-sky-500/30' :
-                        u.role === 'content_admin' ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30' :
-                        'bg-amber-500/20 text-amber-300 border border-amber-500/30'
+                        u.role === 'super_admin' ? 'bg-indigo-50 text-indigo-700 border border-indigo-200' :
+                        u.role === 'product_admin' ? 'bg-sky-50 text-sky-700 border border-sky-200' :
+                        u.role === 'content_admin' ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' :
+                        'bg-orange-50 text-[#FA8D00] border border-orange-200'
                       }`}>
                         {u.role.replace('_', ' ')}
                       </span>
                     </td>
-                    <td className="py-3 px-3 text-slate-400 text-[11px]">
+                    <td className="py-3 px-3 text-slate-500 text-[11px]">
                       {u.lastLogin ? new Date(u.lastLogin).toLocaleDateString() : 'Never logged in'}
                     </td>
                     <td className="py-3 px-3 text-right">
                       <div className="flex items-center justify-end gap-1.5">
                         <button
                           onClick={() => handleOpenEdit(u)}
-                          className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300"
+                          className="p-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 transition"
                           title="Edit Permissions or Password"
                         >
                           <Edit className="w-3.5 h-3.5" />
@@ -235,10 +235,10 @@ export default function AdminUsersPage() {
                         {u.role !== 'super_admin' && (
                           <button
                             onClick={() => handleToggleStatus(u)}
-                            className={`p-1.5 rounded-lg ${
+                            className={`p-1.5 rounded-lg transition ${
                               u.status === 'suspended' 
-                                ? 'bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500/20' 
-                                : 'bg-amber-500/10 text-amber-400 hover:bg-amber-500/20'
+                                ? 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100 border border-emerald-200' 
+                                : 'bg-amber-50 text-amber-700 hover:bg-amber-100 border border-amber-200'
                             }`}
                             title={u.status === 'suspended' ? 'Re-activate User' : 'Suspend Access'}
                           >
@@ -248,7 +248,7 @@ export default function AdminUsersPage() {
                         {u.role !== 'super_admin' && (
                           <button
                             onClick={() => handleDelete(u.id)}
-                            className="p-1.5 rounded-lg bg-rose-500/10 hover:bg-rose-500/20 text-rose-400 transition-colors"
+                            className="p-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-600 border border-rose-200 transition-colors"
                             title="Delete User"
                           >
                             <Trash2 className="w-3.5 h-3.5" />
@@ -264,45 +264,45 @@ export default function AdminUsersPage() {
         </div>
 
         {/* Add User Right (4 cols) */}
-        <div className="lg:col-span-4 bg-slate-950 p-6 rounded-2xl border border-slate-800 space-y-4 h-fit">
-          <h2 className="text-base font-bold text-white flex items-center gap-2">
-            <Plus className="w-4 h-4 text-[#ECAA32]" />
+        <div className="lg:col-span-4 bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4 h-fit">
+          <h2 className="text-base font-bold text-slate-900 flex items-center gap-2">
+            <Plus className="w-4 h-4 text-[#FA8D00]" />
             <span>Create New User</span>
           </h2>
 
           <form onSubmit={handleCreate} className="space-y-4 text-xs">
             <div>
-              <label className="text-slate-300 font-bold block mb-1">Full Name *</label>
+              <label className="text-slate-700 font-bold block mb-1">Full Name *</label>
               <input
                 type="text"
                 required
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                placeholder="e.g. Birhanu Kebede"
-                className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-100 text-xs focus:outline-none focus:border-[#ECAA32]"
+                placeholder="e.g. Ermias Tsigabu"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs focus:outline-none focus:border-[#FA8D00] focus:bg-white"
               />
             </div>
 
             <div>
-              <label className="text-slate-300 font-bold block mb-1">Corporate Email Address *</label>
+              <label className="text-slate-700 font-bold block mb-1">Corporate Email Address *</label>
               <input
                 type="email"
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="birhanu@fanasacco.com"
-                className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-100 text-xs focus:outline-none focus:border-[#ECAA32]"
+                placeholder="ermias@timeengineeringplc.com"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs focus:outline-none focus:border-[#FA8D00] focus:bg-white"
               />
             </div>
 
             <div>
-              <label className="text-slate-300 font-bold block mb-1">Password</label>
+              <label className="text-slate-700 font-bold block mb-1">Password</label>
               <input
                 type="password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Leave blank for default (admin123)"
-                className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-100 text-xs focus:outline-none focus:border-[#ECAA32]"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs focus:outline-none focus:border-[#FA8D00] focus:bg-white"
               />
               <span className="text-[10px] text-slate-500 mt-1 block">
                 Default: <code>admin123</code>. System applies salted PBKDF2 SHA-512 hashing.
@@ -310,13 +310,13 @@ export default function AdminUsersPage() {
             </div>
 
             <div>
-              <label className="text-slate-300 font-bold block mb-1">Assigned Role Privilege *</label>
+              <label className="text-slate-700 font-bold block mb-1">Assigned Role Privilege *</label>
               <select
                 value={role}
                 onChange={(e) => setRole(e.target.value as UserRole)}
-                className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-100 text-xs focus:outline-none focus:border-[#ECAA32]"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs focus:outline-none focus:border-[#FA8D00] focus:bg-white"
               >
-                <option value="product_admin">Product Admin (Catalog & Pricing)</option>
+                <option value="product_admin">Product Admin (Catalog & Machinery)</option>
                 <option value="content_admin">Content Admin (Pages, News & Articles)</option>
                 <option value="sales_viewer">Sales Viewer (RFQs & Inquiries Only)</option>
                 <option value="super_admin">Super Admin (Full Root Permissions)</option>
@@ -325,7 +325,7 @@ export default function AdminUsersPage() {
 
             <button
               type="submit"
-              className="w-full py-3 rounded-xl bg-[#001F58] hover:bg-[#00153D] text-[#ECAA32] border border-[#ECAA32]/40 font-bold text-xs shadow-md transition-all flex items-center justify-center gap-1.5"
+              className="w-full py-3 rounded-xl bg-[#FA8D00] hover:bg-[#DD6800] text-white font-bold text-xs shadow-md transition-all flex items-center justify-center gap-1.5"
             >
               <Plus className="w-4 h-4" />
               <span>Create Account</span>
@@ -336,16 +336,16 @@ export default function AdminUsersPage() {
 
       {/* EDIT USER MODAL */}
       {editingUser && (
-        <div className="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-slate-900 border border-slate-800 max-w-md w-full rounded-3xl p-6 shadow-2xl space-y-5">
+        <div className="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-xs flex items-center justify-center p-4">
+          <div className="bg-white border border-slate-200 max-w-md w-full rounded-3xl p-6 shadow-2xl space-y-5">
             <div className="flex items-center justify-between">
               <div>
-                <h3 className="text-base font-bold text-white">Edit User: {editingUser.name}</h3>
-                <span className="text-xs text-slate-400">{editingUser.email}</span>
+                <h3 className="text-base font-bold text-slate-900">Edit User: {editingUser.name}</h3>
+                <span className="text-xs text-slate-500">{editingUser.email}</span>
               </div>
               <button
                 onClick={() => setEditingUser(null)}
-                className="text-slate-400 hover:text-white"
+                className="text-slate-400 hover:text-slate-700 font-bold text-sm"
               >
                 ✕
               </button>
@@ -353,11 +353,11 @@ export default function AdminUsersPage() {
 
             <form onSubmit={handleSaveEdit} className="space-y-4 text-xs">
               <div>
-                <label className="text-slate-300 font-bold block mb-1">Role Privilege</label>
+                <label className="text-slate-700 font-bold block mb-1">Role Privilege</label>
                 <select
                   value={editRole}
                   onChange={(e) => setEditRole(e.target.value as UserRole)}
-                  className="w-full p-2.5 bg-slate-950 border border-slate-800 rounded-xl text-white text-xs"
+                  className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-xs focus:outline-none focus:border-[#FA8D00]"
                 >
                   <option value="super_admin">Super Admin</option>
                   <option value="product_admin">Product Admin</option>
@@ -367,25 +367,25 @@ export default function AdminUsersPage() {
               </div>
 
               <div>
-                <label className="text-slate-300 font-bold block mb-1">Account Status</label>
+                <label className="text-slate-700 font-bold block mb-1">Account Status</label>
                 <select
                   value={editStatus}
                   onChange={(e) => setEditStatus(e.target.value as 'active' | 'suspended')}
-                  className="w-full p-2.5 bg-slate-950 border border-slate-800 rounded-xl text-white text-xs"
+                  className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-xs focus:outline-none focus:border-[#FA8D00]"
                 >
                   <option value="active">Active (Access Allowed)</option>
                   <option value="suspended">Suspended (Access Blocked)</option>
                 </select>
               </div>
 
-              <div className="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
-                <label className="text-amber-400 font-bold block">Reset Password</label>
+              <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+                <label className="text-slate-900 font-bold block">Reset Password</label>
                 <input
                   type="password"
                   value={newPassword}
                   onChange={(e) => setNewPassword(e.target.value)}
                   placeholder="Enter new password (optional)"
-                  className="w-full p-2 bg-slate-900 border border-slate-800 rounded-lg text-white text-xs"
+                  className="w-full p-2 bg-white border border-slate-200 rounded-lg text-slate-900 text-xs focus:outline-none focus:border-[#FA8D00]"
                 />
                 <span className="text-[10px] text-slate-500 block">
                   Leave blank if you do not want to change the existing password.
@@ -396,13 +396,13 @@ export default function AdminUsersPage() {
                 <button
                   type="button"
                   onClick={() => setEditingUser(null)}
-                  className="w-1/2 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs"
+                  className="w-1/2 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
-                  className="w-1/2 py-2.5 rounded-xl bg-[#001F58] text-[#ECAA32] border border-[#ECAA32]/40 font-bold text-xs"
+                  className="w-1/2 py-2.5 rounded-xl bg-[#FA8D00] hover:bg-[#DD6800] text-white font-bold text-xs shadow-sm"
                 >
                   Save Changes
                 </button>

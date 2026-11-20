@@ -46,27 +46,27 @@ export default function AdminMediaPage() {
   return (
     <div className="space-y-6">
       <div>
-        <span className="text-xs font-bold text-sky-400 uppercase tracking-wider block mb-1">
+        <span className="text-xs font-bold text-[#FA8D00] uppercase tracking-wider block mb-1">
           Asset Repository
         </span>
-        <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+        <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
           Media Library & Technical Imagery
         </h1>
-        <p className="text-xs text-slate-400 mt-1">
+        <p className="text-xs text-slate-500 mt-1">
           High-resolution photography of copper magnet wires, armored cables, switchgear, and motors.
         </p>
       </div>
 
       {/* Upload/Add Form */}
-      <div className="bg-slate-950 p-6 rounded-2xl border border-slate-800">
-        <h2 className="text-sm font-bold text-white mb-3">Add External Asset / Image Link</h2>
+      <div className="bg-white p-6 rounded-2xl border border-slate-200">
+        <h2 className="text-sm font-bold text-slate-900 mb-3">Add External Asset / Image Link</h2>
         <form onSubmit={handleAddMedia} className="flex flex-col sm:flex-row gap-3 text-xs">
           <input
             type="text"
             placeholder="Image Title / Subject"
             value={newTitle}
             onChange={(e) => setNewTitle(e.target.value)}
-            className="flex-1 px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-100 text-xs focus:outline-none focus:border-sky-500"
+            className="flex-1 px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs focus:outline-none focus:border-[#FA8D00] focus:bg-white"
           />
           <input
             type="text"
@@ -74,11 +74,11 @@ export default function AdminMediaPage() {
             placeholder="HTTPS Image URL..."
             value={newUrl}
             onChange={(e) => setNewUrl(e.target.value)}
-            className="flex-1 px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-100 text-xs focus:outline-none focus:border-sky-500"
+            className="flex-1 px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-xs focus:outline-none focus:border-[#FA8D00] focus:bg-white"
           />
           <button
             type="submit"
-            className="px-5 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs shadow-md transition-colors flex items-center justify-center gap-1.5"
+            className="px-5 py-2 rounded-xl bg-[#FA8D00] hover:bg-[#DD6800] text-white font-bold text-xs shadow-md transition-colors flex items-center justify-center gap-1.5"
           >
             <Plus className="w-4 h-4" />
             <span>Add Asset</span>
@@ -91,20 +91,20 @@ export default function AdminMediaPage() {
         {media.map((item) => (
           <div
             key={item.id}
-            className="bg-slate-950 rounded-2xl border border-slate-800 overflow-hidden group hover:border-slate-700 transition-all"
+            className="bg-white rounded-2xl border border-slate-200 overflow-hidden group hover:border-slate-200 transition-all"
           >
-            <div className="aspect-video relative bg-slate-900 overflow-hidden">
+            <div className="aspect-video relative bg-slate-50 overflow-hidden">
               <img src={item.url} alt={item.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-              <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded text-[10px] font-bold bg-slate-950/80 text-white backdrop-blur-sm">
+              <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded text-[10px] font-bold bg-white/80 text-slate-900 backdrop-blur-sm">
                 {item.category}
               </span>
             </div>
             <div className="p-4 space-y-2">
-              <h3 className="font-bold text-white text-xs line-clamp-1">{item.title}</h3>
-              <div className="flex items-center justify-between text-xs pt-2 border-t border-slate-800">
+              <h3 className="font-bold text-slate-900 text-xs line-clamp-1">{item.title}</h3>
+              <div className="flex items-center justify-between text-xs pt-2 border-t border-slate-200">
                 <button
                   onClick={() => copyUrl(item.id, item.url)}
-                  className="text-xs text-sky-400 hover:text-sky-300 font-semibold flex items-center gap-1"
+                  className="text-xs text-[#FA8D00] hover:text-[#DD6800] font-semibold flex items-center gap-1"
                 >
                   {copiedId === item.id ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
                   <span>{copiedId === item.id ? 'Copied URL!' : 'Copy URL'}</span>
@@ -113,7 +113,7 @@ export default function AdminMediaPage() {
                   href={item.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-slate-500 hover:text-white"
+                  className="text-slate-500 hover:text-slate-900"
                 >
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>

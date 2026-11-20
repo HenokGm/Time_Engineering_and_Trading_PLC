@@ -19,7 +19,7 @@ export default function AdminLocationsPage() {
   const [longitude, setLongitude] = useState('');
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
-  const [workingHours, setWorkingHours] = useState('Monday - Friday: 8:00 AM - 5:00 PM | Saturday: 8:00 AM - 12:30 PM');
+  const [workingHours, setWorkingHours] = useState('Monday - Friday: 08:00 AM - 05:30 PM | Saturday: 08:30 AM - 01:00 PM');
   const [isHeadquarters, setIsHeadquarters] = useState(false);
   const [saveSuccess, setSaveSuccess] = useState(false);
 
@@ -46,7 +46,7 @@ export default function AdminLocationsPage() {
     setLongitude('');
     setPhone('');
     setEmail('');
-    setWorkingHours('Monday - Friday: 8:00 AM - 5:00 PM | Saturday: 8:00 AM - 12:30 PM');
+    setWorkingHours('Monday - Friday: 08:00 AM - 05:30 PM | Saturday: 08:30 AM - 01:00 PM');
     setIsHeadquarters(false);
   };
 
@@ -120,41 +120,41 @@ export default function AdminLocationsPage() {
   };
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 text-slate-900 font-sans">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <span className="text-xs font-bold text-amber-400 uppercase tracking-wider block mb-1">
-            Physical Presence & Geolocation
+          <span className="text-xs font-bold text-[#FA8D00] uppercase tracking-wider block mb-1">
+            Physical Presence & Interactive Map
           </span>
-          <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+          <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
             Branch & Office Locations Management
           </h1>
-          <p className="text-xs text-slate-400 mt-1">
-            Add company headquarters and branch locations. Visitors can view exact spots on maps and get directions from their current location.
+          <p className="text-xs text-slate-500 mt-1">
+            Configure company branches and coordinates. Website visitors can view exact pins on maps and get directions.
           </p>
         </div>
       </div>
 
       {saveSuccess && (
-        <div className="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs flex items-center gap-2">
-          <CheckCircle className="w-4 h-4" />
+        <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs flex items-center gap-2">
+          <CheckCircle className="w-4 h-4 text-emerald-600" />
           <span>Location saved successfully!</span>
         </div>
       )}
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-        {/* Form Container (5 cols) */}
-        <div className="lg:col-span-5 bg-slate-950 p-6 rounded-2xl border border-slate-800 space-y-4 h-fit">
+        {/* Form Container (5 cols) - Light Mode */}
+        <div className="lg:col-span-5 bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4 h-fit">
           <div className="flex items-center justify-between">
-            <h2 className="text-base font-bold text-white flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-amber-400" />
+            <h2 className="text-base font-bold text-slate-900 flex items-center gap-2">
+              <MapPin className="w-4 h-4 text-[#FA8D00]" />
               <span>{editingId ? 'Edit Branch Location' : 'Add New Branch / Office'}</span>
             </h2>
             {editingId && (
               <button
                 type="button"
                 onClick={resetForm}
-                className="text-xs text-slate-400 hover:text-white underline"
+                className="text-xs text-slate-500 hover:text-slate-900 underline"
               >
                 Cancel
               </button>
@@ -163,80 +163,80 @@ export default function AdminLocationsPage() {
 
           <form onSubmit={handleSubmit} className="space-y-4 text-xs">
             <div>
-              <label className="block text-slate-300 font-semibold mb-1">Branch / Office Name *</label>
+              <label className="block text-slate-700 font-bold mb-1">Branch / Office Name *</label>
               <input
                 type="text"
                 required
                 value={name}
                 onChange={e => setName(e.target.value)}
-                placeholder="e.g. Fana Sacco Headquarters & Central Branch"
-                className="w-full p-2.5 bg-slate-900 border border-slate-800 rounded-xl text-white text-xs"
+                placeholder="e.g. Time Engineering and Trading PLC - HQ"
+                className="w-full p-2.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-xs focus:ring-1 focus:ring-[#FA8D00] focus:border-[#FA8D00]"
               />
             </div>
 
             <div>
-              <label className="block text-slate-300 font-semibold mb-1">Physical Address *</label>
+              <label className="block text-slate-700 font-bold mb-1">Physical Address *</label>
               <textarea
                 required
                 rows={2}
                 value={address}
                 onChange={e => setAddress(e.target.value)}
-                placeholder="e.g. Bole Sub-City, Africa Avenue, Mega Building, 5th Floor"
-                className="w-full p-2.5 bg-slate-900 border border-slate-800 rounded-xl text-white text-xs"
+                placeholder="e.g. Ethio-China Friendship Road, Meskel Flower Area"
+                className="w-full p-2.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-xs focus:ring-1 focus:ring-[#FA8D00] focus:border-[#FA8D00]"
               />
             </div>
 
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <label className="block text-slate-300 font-semibold mb-1">City</label>
+                <label className="block text-slate-700 font-bold mb-1">City</label>
                 <input
                   type="text"
                   value={city}
                   onChange={e => setCity(e.target.value)}
                   placeholder="Addis Ababa"
-                  className="w-full p-2.5 bg-slate-900 border border-slate-800 rounded-xl text-white text-xs"
+                  className="w-full p-2.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-xs"
                 />
               </div>
               <div>
-                <label className="block text-slate-300 font-semibold mb-1">Country</label>
+                <label className="block text-slate-700 font-bold mb-1">Country</label>
                 <input
                   type="text"
                   value={country}
                   onChange={e => setCountry(e.target.value)}
                   placeholder="Ethiopia"
-                  className="w-full p-2.5 bg-slate-900 border border-slate-800 rounded-xl text-white text-xs"
+                  className="w-full p-2.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-xs"
                 />
               </div>
             </div>
 
             {/* Coordinates */}
-            <div className="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-2">
-              <span className="text-[11px] font-bold text-amber-400 uppercase tracking-wider block">
-                GPS Coordinates (For Maps & Directions)
+            <div className="p-3.5 rounded-xl bg-orange-50/60 border border-orange-200 space-y-2">
+              <span className="text-[11px] font-bold text-[#FA8D00] uppercase tracking-wider block">
+                GPS Coordinates (For Live Map Pin & Directions)
               </span>
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-slate-400 text-[11px] mb-1">Latitude *</label>
+                  <label className="block text-slate-600 text-[11px] font-semibold mb-1">Latitude *</label>
                   <input
                     type="number"
                     step="any"
                     required
                     value={latitude}
                     onChange={e => setLatitude(e.target.value)}
-                    placeholder="9.0084"
-                    className="w-full p-2 bg-slate-950 border border-slate-800 rounded-lg text-white font-mono text-xs"
+                    placeholder="9.0022"
+                    className="w-full p-2 bg-white border border-slate-300 rounded-lg text-slate-900 font-mono text-xs focus:ring-1 focus:ring-[#FA8D00]"
                   />
                 </div>
                 <div>
-                  <label className="block text-slate-400 text-[11px] mb-1">Longitude *</label>
+                  <label className="block text-slate-600 text-[11px] font-semibold mb-1">Longitude *</label>
                   <input
                     type="number"
                     step="any"
                     required
                     value={longitude}
                     onChange={e => setLongitude(e.target.value)}
-                    placeholder="38.7844"
-                    className="w-full p-2 bg-slate-950 border border-slate-800 rounded-lg text-white font-mono text-xs"
+                    placeholder="38.7675"
+                    className="w-full p-2 bg-white border border-slate-300 rounded-lg text-slate-900 font-mono text-xs focus:ring-1 focus:ring-[#FA8D00]"
                   />
                 </div>
               </div>
@@ -244,35 +244,35 @@ export default function AdminLocationsPage() {
 
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <label className="block text-slate-300 font-semibold mb-1">Phone</label>
+                <label className="block text-slate-700 font-bold mb-1">Phone</label>
                 <input
                   type="text"
                   value={phone}
                   onChange={e => setPhone(e.target.value)}
-                  placeholder="+251 11 662 5555"
-                  className="w-full p-2.5 bg-slate-900 border border-slate-800 rounded-xl text-white text-xs"
+                  placeholder="+251 114 424570"
+                  className="w-full p-2.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-xs"
                 />
               </div>
               <div>
-                <label className="block text-slate-300 font-semibold mb-1">Email</label>
+                <label className="block text-slate-700 font-bold mb-1">Email</label>
                 <input
                   type="email"
                   value={email}
                   onChange={e => setEmail(e.target.value)}
-                  placeholder="branch@fanasacco.com"
-                  className="w-full p-2.5 bg-slate-900 border border-slate-800 rounded-xl text-white text-xs"
+                  placeholder="info@timeengineeringplc.com"
+                  className="w-full p-2.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-xs"
                 />
               </div>
             </div>
 
             <div>
-              <label className="block text-slate-300 font-semibold mb-1">Working Hours</label>
+              <label className="block text-slate-700 font-bold mb-1">Working Hours</label>
               <input
                 type="text"
                 value={workingHours}
                 onChange={e => setWorkingHours(e.target.value)}
-                placeholder="Mon - Fri: 8:00 AM - 5:00 PM"
-                className="w-full p-2.5 bg-slate-900 border border-slate-800 rounded-xl text-white text-xs"
+                placeholder="Mon - Fri: 8:00 AM - 5:30 PM"
+                className="w-full p-2.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-xs"
               />
             </div>
 
@@ -281,14 +281,14 @@ export default function AdminLocationsPage() {
                 type="checkbox"
                 checked={isHeadquarters}
                 onChange={e => setIsHeadquarters(e.target.checked)}
-                className="rounded border-slate-700 bg-slate-900 text-amber-500 focus:ring-amber-400"
+                className="rounded border-slate-300 text-[#FA8D00] focus:ring-[#FA8D00]"
               />
-              <span className="text-slate-300 font-semibold">Mark as Corporate Headquarters (Primary)</span>
+              <span className="text-slate-800 font-bold text-xs">Mark as Corporate Headquarters (Primary)</span>
             </label>
 
             <button
               type="submit"
-              className="w-full py-2.5 px-4 rounded-xl bg-[#001F58] hover:bg-[#00153D] text-[#ECAA32] border border-[#ECAA32]/40 font-bold text-xs shadow-md transition flex items-center justify-center gap-2"
+              className="w-full py-2.5 px-4 rounded-xl bg-[#FA8D00] hover:bg-[#DD6800] text-white font-bold text-xs shadow-md transition flex items-center justify-center gap-2"
             >
               <Plus className="w-4 h-4" />
               <span>{editingId ? 'Update Location' : 'Save Location'}</span>
@@ -296,14 +296,14 @@ export default function AdminLocationsPage() {
           </form>
         </div>
 
-        {/* Existing Locations Table (7 cols) */}
-        <div className="lg:col-span-7 bg-slate-950 p-6 rounded-2xl border border-slate-800 space-y-4">
+        {/* Existing Locations Table (7 cols) - Light Mode */}
+        <div className="lg:col-span-7 bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
           <div className="flex items-center justify-between">
-            <h2 className="text-base font-bold text-white">Configured Locations ({locations.length})</h2>
+            <h2 className="text-base font-bold text-slate-900">Configured Locations ({locations.length})</h2>
             <Link
               href="/contact"
               target="_blank"
-              className="text-xs text-amber-400 hover:underline inline-flex items-center gap-1"
+              className="text-xs text-[#FA8D00] font-bold hover:underline inline-flex items-center gap-1"
             >
               <span>Preview on Contact Us</span>
               <ExternalLink className="w-3.5 h-3.5" />
@@ -314,31 +314,31 @@ export default function AdminLocationsPage() {
             {locations.map(loc => (
               <div
                 key={loc.id}
-                className="p-4 rounded-xl bg-slate-900/60 border border-slate-800/80 hover:border-slate-700 transition space-y-2"
+                className="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-slate-300 transition space-y-2"
               >
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <div className="flex items-center gap-2">
-                      <span className="font-bold text-white text-sm">{loc.name}</span>
+                      <span className="font-bold text-slate-900 text-sm">{loc.name}</span>
                       {loc.isHeadquarters && (
-                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/20 text-amber-400 border border-amber-500/30">
+                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-orange-100 text-orange-800 border border-orange-200">
                           HQ
                         </span>
                       )}
                     </div>
-                    <div className="text-xs text-slate-400 mt-0.5">{loc.address}, {loc.city}</div>
+                    <div className="text-xs text-slate-600 mt-0.5">{loc.address}, {loc.city}</div>
                   </div>
                   <div className="flex items-center gap-1.5 flex-shrink-0">
                     <button
                       onClick={() => handleEdit(loc)}
-                      className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300"
+                      className="p-1.5 rounded-lg bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 shadow-2xs"
                       title="Edit"
                     >
                       <Edit2 className="w-3.5 h-3.5" />
                     </button>
                     <button
                       onClick={() => handleDelete(loc.id)}
-                      className="p-1.5 rounded-lg bg-rose-500/10 hover:bg-rose-500/20 text-rose-400"
+                      className="p-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-600 border border-rose-200"
                       title="Delete"
                     >
                       <Trash2 className="w-3.5 h-3.5" />
@@ -346,14 +346,14 @@ export default function AdminLocationsPage() {
                   </div>
                 </div>
 
-                <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-slate-400 pt-1 border-t border-slate-800/60 font-mono">
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-slate-600 pt-1 border-t border-slate-200/80 font-mono">
                   <span>GPS: {loc.latitude.toFixed(4)}, {loc.longitude.toFixed(4)}</span>
                   {loc.phone && <span>Tel: {loc.phone}</span>}
                   <a
                     href={`https://www.google.com/maps/search/?api=1&query=${loc.latitude},${loc.longitude}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sky-400 hover:underline flex items-center gap-1 font-sans font-medium"
+                    className="text-[#FA8D00] hover:underline flex items-center gap-1 font-sans font-bold"
                   >
                     <span>View Map</span>
                     <ExternalLink className="w-3 h-3" />

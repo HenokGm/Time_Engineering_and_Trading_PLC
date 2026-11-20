@@ -1,60 +1,60 @@
 {
-  "companyName": "Fana Sacco",
-  "tagline": "Where Savings Meet Opportunity - Empowering Financial Growth",
-  "logoPrimary": "/images/logo.svg",
-  "logoSecondary": "/images/logo-white.svg",
-  "favicon": "/favicon.ico",
-  "primaryColor": "#001F58",
-  "primaryHover": "#00153D",
-  "secondaryColor": "#1E3A8A",
-  "accentColor": "#ECAA32",
+  "companyName": "Time Engineering and Trading PLC",
+  "tagline": "Industrial Electrical Systems, Heavy Machinery & Engineering Trading Solutions",
+  "logoPrimary": "/images/logo.png",
+  "logoSecondary": "/images/logo.png",
+  "favicon": "/images/logo.png",
+  "primaryColor": "#FA8D00",
+  "primaryHover": "#DD6800",
+  "secondaryColor": "#1E293B",
+  "accentColor": "#F59E0B",
   "backgroundColor": "#FFFFFF",
   "surfaceColor": "#FFFFFF",
-  "textPrimary": "#001F58",
+  "textPrimary": "#0F172A",
   "textSecondary": "#475569",
   "fontHeading": "Inter, Poppins, sans-serif",
   "fontBody": "Inter, sans-serif",
-  "borderRadius": 16,
+  "borderRadius": 12,
   "buttonStyle": "filled",
   "headerStyle": "sticky",
   "footerStyle": "mega",
   "socialLinks": [
     {
       "platform": "LinkedIn",
-      "url": "https://linkedin.com/company/fana-sacco",
+      "url": "https://linkedin.com/company/time-engineering-trading",
       "icon": "Linkedin"
     },
     {
       "platform": "Facebook",
-      "url": "https://facebook.com/fanasacco",
+      "url": "https://facebook.com/timeengineeringtrading",
       "icon": "Facebook"
     },
     {
       "platform": "Telegram",
-      "url": "https://t.me/fanasacco",
+      "url": "https://t.me/timeengineering",
       "icon": "Send"
     },
     {
       "platform": "Twitter",
-      "url": "https://twitter.com/fanasacco",
+      "url": "https://twitter.com/timeengineering",
       "icon": "Twitter"
     }
   ],
   "contactInfo": {
-    "phone": "+251 11 662 5555",
-    "email": "contact@fanasacco.com",
-    "whatsapp": "+251911000000",
-    "address": "Bole Sub-City, Africa Avenue, Mega Building, 5th Floor, Addis Ababa, Ethiopia",
-    "mapEmbedUrl": "https://maps.google.com/maps?q=9.0084,38.7844&z=15&output=embed",
-    "latitude": 9.0084,
-    "longitude": 38.7844
+    "phone": "+251 114 424570",
+    "email": "info@timeengineeringplc.com",
+    "whatsapp": "+251911234567",
+    "address": "Ethio-China Friendship Road, Meskel Flower Area, Commercial Center, Addis Ababa, Ethiopia",
+    "mapEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=38.7575%2C8.9922%2C38.7775%2C9.0122&layer=mapnik&marker=9.0022%2C38.7675",
+    "latitude": 9.0022,
+    "longitude": 38.7675
   },
-  "businessHours": "Monday - Friday: 08:00 AM - 05:00 PM | Saturday: 08:00 AM - 12:30 PM",
+  "businessHours": "Monday - Friday: 08:00 AM - 05:30 PM | Saturday: 08:30 AM - 01:00 PM",
   "currency": "ETB",
   "currencySymbol": "Br",
   "taxRate": 15.0,
   "taxInclusive": false,
   "defaultLanguage": "en",
   "maintenanceMode": false,
-  "maintenanceMessage": "Fana Sacco portal is undergoing scheduled maintenance."
+  "maintenanceMessage": "Time Engineering and Trading portal is undergoing scheduled maintenance."
 }

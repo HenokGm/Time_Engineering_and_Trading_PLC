@@ -1,41 +1,41 @@
 [
   {
     "id": "loc-hq",
-    "name": "Fana Sacco Corporate Headquarters & Main Branch",
+    "name": "Time Engineering and Trading PLC - Corporate Headquarters",
     "isHeadquarters": true,
-    "address": "Bole Sub-City, Africa Avenue, Mega Building, 5th Floor",
+    "address": "Ethio-China Friendship Road, Meskel Flower Area, Commercial Center 3rd Floor",
     "city": "Addis Ababa",
     "country": "Ethiopia",
-    "latitude": 9.0084,
-    "longitude": 38.7844,
-    "phone": "+251 11 662 5555",
-    "email": "hq@fanasacco.com",
-    "workingHours": "Monday - Friday: 8:00 AM - 5:00 PM | Saturday: 8:00 AM - 12:30 PM"
+    "latitude": 9.0022,
+    "longitude": 38.7675,
+    "phone": "+251 114 424570",
+    "email": "info@timeengineeringplc.com",
+    "workingHours": "Monday - Friday: 08:00 AM - 05:30 PM | Saturday: 08:30 AM - 01:00 PM"
   },
   {
-    "id": "loc-megenagna",
-    "name": "Megenagna Financial Center & SME Branch",
+    "id": "loc-gofa-workshop",
+    "name": "Time Engineering Heavy Equipment Workshop & Assembly Plant",
     "isHeadquarters": false,
-    "address": "Yeka Sub-City, Megenagna Square, Zefmesh Grand Mall, 2nd Floor",
+    "address": "Gofa Mebrat Hayl Industrial Zone, Near NOC Fuel Station",
     "city": "Addis Ababa",
     "country": "Ethiopia",
-    "latitude": 9.0205,
-    "longitude": 38.8021,
-    "phone": "+251 11 663 8899",
-    "email": "megenagna@fanasacco.com",
-    "workingHours": "Monday - Friday: 8:00 AM - 5:00 PM | Saturday: 8:00 AM - 1:00 PM"
+    "latitude": 8.9782,
+    "longitude": 38.7495,
+    "phone": "+251 114 405880",
+    "email": "workshop@timeengineeringplc.com",
+    "workingHours": "Monday - Saturday: 08:00 AM - 06:00 PM"
   },
   {
-    "id": "loc-piazza",
-    "name": "Piazza Heritage Commercial Branch",
+    "id": "loc-bole-showroom",
+    "name": "Time Engineering Electrical & Spare Parts Showroom",
     "isHeadquarters": false,
-    "address": "Arada Sub-City, Cunningham Street, Commercial District",
+    "address": "Bole Medhanialem Commercial Complex, Ground Floor",
     "city": "Addis Ababa",
     "country": "Ethiopia",
-    "latitude": 9.0353,
-    "longitude": 38.7523,
-    "phone": "+251 11 155 7744",
-    "email": "piazza@fanasacco.com",
-    "workingHours": "Monday - Friday: 8:00 AM - 5:00 PM | Saturday: 8:00 AM - 12:30 PM"
+    "latitude": 8.9984,
+    "longitude": 38.7885,
+    "phone": "+251 116 638899",
+    "email": "sales@timeengineeringplc.com",
+    "workingHours": "Monday - Saturday: 08:30 AM - 06:30 PM"
   }
 ]
