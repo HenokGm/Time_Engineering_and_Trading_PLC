@@ -2,29 +2,45 @@
   {
     "id": "usr-super-admin",
     "name": "Alexander Wright",
-    "email": "admin@voltpulse.com",
+    "email": "admin@fanasacco.com",
     "role": "super_admin",
-    "avatar": "/images/avatars/admin.jpg"
+    "avatar": "/images/avatars/admin.jpg",
+    "salt": "9f4145216a8edaa755871b65d447de23",
+    "passwordHash": "e7d6ad946975f38acbbfd8eb6bc39a5999d2340ce6aaa3bce91a5182c968e90c4e7324f507defd4b6d35029cc9a3158ce3c7d4a15a3544c249060d6f670beb98",
+    "status": "active",
+    "createdAt": "2026-01-01T00:00:00Z"
   },
   {
     "id": "usr-prod-admin",
     "name": "Sarah Jenkins",
-    "email": "products@voltpulse.com",
+    "email": "manager@fanasacco.com",
     "role": "product_admin",
-    "avatar": "/images/avatars/sarah.jpg"
+    "avatar": "/images/avatars/sarah.jpg",
+    "salt": "1b490ac1d097289f04d66dccc784ee0c",
+    "passwordHash": "2b5da26e3b3370305a38421359f3030b791a5f7d556e60d34c95c4da3cdb3fde6b902756cf37c53a5d5c09b254b88dae945b944bf442347e53a0da779cf211bb",
+    "status": "active",
+    "createdAt": "2026-01-05T00:00:00Z"
   },
   {
     "id": "usr-content-admin",
     "name": "David Chen",
-    "email": "content@voltpulse.com",
+    "email": "editor@fanasacco.com",
     "role": "content_admin",
-    "avatar": "/images/avatars/david.jpg"
+    "avatar": "/images/avatars/david.jpg",
+    "salt": "e75183828ce485c01590dac4c7ee8d76",
+    "passwordHash": "00ec235a96e04bcdc32ee2bab4c275099630fb5de3dc09fde06ae18d287190b593ac21e1f062104586d1d64557e16f75350a106efbebbe6cc8dfd8fbb095cad5",
+    "status": "active",
+    "createdAt": "2026-01-10T00:00:00Z"
   },
   {
     "id": "usr-sales-rep",
     "name": "Michael Vance",
-    "email": "sales@voltpulse.com",
+    "email": "sales@fanasacco.com",
     "role": "sales_viewer",
-    "avatar": "/images/avatars/michael.jpg"
+    "avatar": "/images/avatars/michael.jpg",
+    "salt": "2b35f2f52e2f2c41234a039b4a250f4a",
+    "passwordHash": "00cf5e75c397f3f942d43dcd5adb814dd46a8f19ccfa2d1039020aa4562096ae16d53f8610f007b9e8ec4a6d5a94638b1b9ab4fc9c09a8d6db34a85d75470960",
+    "status": "active",
+    "createdAt": "2026-01-15T00:00:00Z"
   }
 ]

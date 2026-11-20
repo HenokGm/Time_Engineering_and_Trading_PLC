@@ -234,6 +234,11 @@ export function ProductCard({ product, styleOverride, currencySymbol = "$" }: Pr
         
         {/* Badges */}
         <div className="absolute top-3 left-3 flex flex-col gap-1.5">
+          {product.isNewArrival && (
+            <span className="px-2.5 py-0.5 rounded-md text-[11px] font-black uppercase shadow-sm bg-[#ECAA32] text-[#001F58]">
+              ✨ New Arrival
+            </span>
+          )}
           {product.badge && (
             <span className={`px-2.5 py-0.5 rounded-md text-xs font-bold shadow-sm ${
               product.badge === 'Best Seller' 

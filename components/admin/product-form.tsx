@@ -76,6 +76,7 @@ export function ProductForm({ initialProduct, categories }: ProductFormProps) {
   const [showPrice, setShowPrice] = useState<boolean>(initialProduct?.showPrice ?? true);
   const [isRfqOnly, setIsRfqOnly] = useState<boolean>(initialProduct?.isRfqOnly ?? false);
   const [featured, setFeatured] = useState<boolean>(initialProduct?.featured ?? true);
+  const [isNewArrival, setIsNewArrival] = useState<boolean>(initialProduct?.isNewArrival ?? false);
 
   // SEO
   const [metaTitle, setMetaTitle] = useState(initialProduct?.seo.metaTitle || '');
@@ -153,6 +154,7 @@ export function ProductForm({ initialProduct, categories }: ProductFormProps) {
       showPrice,
       isRfqOnly,
       featured,
+      isNewArrival,
       documents: initialProduct?.documents || [
         { title: `Technical Datasheet - ${name}.pdf`, fileUrl: '/docs/spec.pdf', size: '1.4 MB', type: 'PDF' }
       ],
@@ -538,6 +540,18 @@ export function ProductForm({ initialProduct, categories }: ProductFormProps) {
                 className="w-4 h-4 rounded text-sky-600 bg-slate-900 border-slate-700"
               />
               <span>Display Price Publicly</span>
+            </label>
+          </div>
+
+          <div className="space-y-1 flex items-center pt-5">
+            <label className="flex items-center gap-2 cursor-pointer text-slate-300">
+              <input
+                type="checkbox"
+                checked={isNewArrival}
+                onChange={(e) => setIsNewArrival(e.target.checked)}
+                className="w-4 h-4 rounded text-amber-500 bg-slate-900 border-slate-700"
+              />
+              <span className="text-amber-400 font-bold">✨ Feature in New Arrivals Shelf</span>
             </label>
           </div>
         </div>

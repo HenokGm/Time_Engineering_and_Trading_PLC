@@ -147,7 +147,8 @@
     "badge": "Best Seller",
     "showPrice": true,
     "cardStyle": "detailed",
-    "featured": true
+    "featured": true,
+    "isNewArrival": true
   },
   {
     "id": "prod-submersible-pump-wire",
@@ -259,7 +260,8 @@
     "badge": "Specialized",
     "showPrice": true,
     "cardStyle": "detailed",
-    "featured": true
+    "featured": true,
+    "isNewArrival": true
   },
   {
     "id": "prod-xlpe-armored-cable-4core",
@@ -620,7 +622,8 @@
     "badge": "New",
     "showPrice": true,
     "cardStyle": "detailed",
-    "featured": true
+    "featured": true,
+    "isNewArrival": true
   },
   {
     "id": "prod-switchgear-acb-3200a",
@@ -939,7 +942,8 @@
     "badge": "New",
     "showPrice": true,
     "cardStyle": "detailed",
-    "featured": true
+    "featured": true,
+    "isNewArrival": true
   },
   {
     "id": "prod-precision-coil-winder",

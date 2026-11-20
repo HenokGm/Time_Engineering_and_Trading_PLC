@@ -32,7 +32,10 @@ import {
   ShieldAlert, 
   Wrench, 
   Droplets, 
-  Send 
+  Send,
+  Sparkles,
+  Bell,
+  Pin
 } from 'lucide-react';
 
 interface HomePageSectionsProps {
@@ -67,6 +70,8 @@ export function HomePageRenderer({
             return <FeaturedCategoriesSection key={section.id} section={section} categories={categories} />;
           case 'featured_products':
             return <FeaturedProductsSection key={section.id} section={section} products={products} settings={settings} />;
+          case 'new_arrivals':
+            return <NewArrivalsSection key={section.id} section={section} products={products} settings={settings} />;
           case 'why_choose_us':
             return <WhyChooseUsSection key={section.id} section={section} />;
           case 'category_showcase':
@@ -75,6 +80,8 @@ export function HomePageRenderer({
             return <PromoStripSection key={section.id} section={section} />;
           case 'testimonials':
             return <TestimonialsSection key={section.id} section={section} />;
+          case 'news_announcements':
+            return <NewsAnnouncementsSection key={section.id} section={section} posts={posts} />;
           case 'latest_blog':
             return <LatestBlogSection key={section.id} section={section} posts={posts} />;
           case 'cta_strip':
@@ -704,6 +711,161 @@ function NewsletterSection({ section }: { section: HomePageSection }) {
             </button>
           </form>
         )}
+      </div>
+    </section>
+  );
+}
+
+/* 12. New Arrivals Section */
+function NewArrivalsSection({
+  section,
+  products,
+  settings,
+}: {
+  section: HomePageSection;
+  products: Product[];
+  settings: BrandingSettings;
+}) {
+  const newArrivals = products.filter(p => p.isNewArrival || p.badge === 'New');
+  const displayProducts = newArrivals.length > 0 ? newArrivals.slice(0, 4) : products.slice(0, 4);
+
+  return (
+    <section className="py-16 md:py-24 bg-[#FDF7EB]/60 border-y border-amber-100">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+          <div>
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#ECAA32] text-[#001F58] text-[11px] font-black uppercase tracking-wider mb-2.5 shadow-xs">
+              <Sparkles className="w-3.5 h-3.5 fill-[#001F58]" />
+              <span>New Arrivals 2026</span>
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-black text-[#001F58] tracking-tight">
+              {section.title || 'New Arrivals & Innovations'}
+            </h2>
+            {section.subtitle && (
+              <p className="text-slate-600 text-sm mt-2 max-w-2xl">
+                {section.subtitle}
+              </p>
+            )}
+          </div>
+          <Link
+            href="/products?filter=new"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-[#001F58] text-[#ECAA32] border border-[#ECAA32]/40 font-bold text-xs shadow-md hover:bg-[#00153D] transition"
+          >
+            <span>View All New Arrivals</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {displayProducts.map((prod) => (
+            <ProductCard
+              key={prod.id}
+              product={prod}
+              currencySymbol={settings.currencySymbol}
+              styleOverride="detailed"
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* 13. News & Announcements Section */
+function NewsAnnouncementsSection({
+  section,
+  posts,
+}: {
+  section: HomePageSection;
+  posts: BlogPost[];
+}) {
+  const announcements = posts.filter(p => p.isAnnouncement || p.isPinned);
+  const displayPosts = announcements.length > 0 ? announcements.slice(0, 3) : posts.slice(0, 3);
+
+  return (
+    <section className="py-16 md:py-24 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+          <div>
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#E7F4FC] text-[#001F58] border border-sky-200 text-[11px] font-bold uppercase tracking-wider mb-2.5">
+              <Bell className="w-3.5 h-3.5 text-[#ECAA32]" />
+              <span>Official Communications</span>
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-black text-[#001F58] tracking-tight">
+              {section.title || 'News & Announcements'}
+            </h2>
+            {section.subtitle && (
+              <p className="text-slate-600 text-sm mt-2 max-w-2xl">
+                {section.subtitle}
+              </p>
+            )}
+          </div>
+          <Link
+            href="/news"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-[#001F58] text-[#ECAA32] border border-[#ECAA32]/40 font-bold text-xs shadow-md hover:bg-[#00153D] transition"
+          >
+            <span>All Press & Disclosures</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {displayPosts.map((post) => (
+            <article
+              key={post.id}
+              className="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group"
+            >
+              <div>
+                <div className="aspect-[16/10] overflow-hidden bg-slate-100 relative">
+                  <img
+                    src={post.coverImage}
+                    alt={post.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  {post.isPinned ? (
+                    <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-black uppercase bg-[#ECAA32] text-[#001F58] shadow-sm flex items-center gap-1">
+                      <Pin className="w-3 h-3 fill-[#001F58]" />
+                      <span>Important Notice</span>
+                    </span>
+                  ) : post.isAnnouncement ? (
+                    <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-black uppercase bg-[#001F58] text-[#ECAA32] border border-[#ECAA32]/40 shadow-sm">
+                      Announcement
+                    </span>
+                  ) : null}
+                </div>
+
+                <div className="p-6 space-y-3">
+                  <div className="flex items-center gap-2.5 text-[11px] text-slate-500 font-medium">
+                    <span>{new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}</span>
+                    <span>•</span>
+                    <span>{post.readTime}</span>
+                  </div>
+
+                  <h3 className="text-base font-bold text-[#001F58] group-hover:text-amber-600 transition-colors line-clamp-2">
+                    {post.title}
+                  </h3>
+
+                  <p className="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+                    {post.excerpt}
+                  </p>
+                </div>
+              </div>
+
+              <div className="p-6 pt-0 flex items-center justify-between border-t border-slate-100 mt-4">
+                <span className="text-[11px] font-semibold text-slate-400">
+                  {post.category}
+                </span>
+                <Link
+                  href="/news"
+                  className="text-xs font-bold text-[#001F58] group-hover:text-[#ECAA32] flex items-center gap-1 transition-colors"
+                >
+                  <span>Read Notice</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   );

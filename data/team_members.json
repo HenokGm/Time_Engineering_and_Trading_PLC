@@ -1,0 +1,57 @@
+[
+  {
+    "id": "team-ceo-gyteom",
+    "name": "Gyteom Tesfay",
+    "role": "CEO",
+    "isTopLeader": true,
+    "image": "/images/team/ceo.jpg",
+    "quote": "We prioritize financial wellness, providing tools and resources to support consistent saving habits and financial literacy. With user-friendly account management and attentive customer support, our savings accounts are crafted to empower you with confidence in your financial journey. In addition, we offer tailored services to meet unique financial needs, from managing daily expenses to achieving major milestones, ensuring our members' financial well-being remains a top priority.",
+    "bio": "Pioneering financial inclusion and sustainable member wealth generation across Ethiopia for over two decades.",
+    "order": 1,
+    "email": "ceo@fanasacco.com",
+    "phone": "+251 11 662 5550",
+    "website": "https://fanasacco.com",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": "team-ermias",
+    "name": "Ermias Tsigabu",
+    "role: ": "CEO & CO-FOUNDER",
+    "role": "CEO & CO-FOUNDER",
+    "isTopLeader": false,
+    "image": "/images/team/ermias.jpg",
+    "bio": "Leading strategic financial initiatives and digital cooperative transformation across all regional branches.",
+    "order": 2,
+    "email": "ermias@fanasacco.com",
+    "phone": "+251 91 100 0001",
+    "website": "https://fanasacco.com",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": "team-birhane",
+    "name": "Birhane Araya",
+    "role": "CTO & CO-FOUNDER",
+    "isTopLeader: ": false,
+    "isTopLeader": false,
+    "image": "/images/team/birhane.jpg",
+    "bio": "Architecting secure, compliant core cooperative banking platforms and seamless mobile member experiences.",
+    "order": 3,
+    "email": "birhane@fanasacco.com",
+    "phone": "+251 91 100 0002",
+    "website": "https://fanasacco.com",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": "team-efrem",
+    "name": "Efrem Guesh",
+    "role": "VP OF MARKETING",
+    "isTopLeader": false,
+    "image": "/images/team/efrem.jpg",
+    "bio": "Driving community outreach, financial literacy programs, and sustainable member growth nationwide.",
+    "order": 4,
+    "email": "efrem@fanasacco.com",
+    "phone": "+251 91 100 0003",
+    "website": "https://fanasacco.com",
+    "linkedin": "https://linkedin.com"
+  }
+]

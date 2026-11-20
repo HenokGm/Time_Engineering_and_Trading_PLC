@@ -44,6 +44,7 @@ export function ProductListingClient({
   const [viewMode, setViewMode] = useState<'detailed' | 'classic' | 'table' | 'compact'>(initialView);
   const [sortBy, setSortBy] = useState<string>(initialSort);
   const [onlyInStock, setOnlyInStock] = useState<boolean>(false);
+  const [onlyNewArrivals, setOnlyNewArrivals] = useState<boolean>(false);
   const [mobileFilterOpen, setMobileFilterOpen] = useState<boolean>(false);
 
   // Extract unique brands from all products
@@ -65,6 +66,10 @@ export function ProductListingClient({
 
     if (onlyInStock) {
       list = list.filter(p => p.stock > 0);
+    }
+
+    if (onlyNewArrivals) {
+      list = list.filter(p => p.isNewArrival || p.badge === 'New');
     }
 
     if (searchQuery.trim()) {
@@ -95,16 +100,17 @@ export function ProductListingClient({
     }
 
     return list;
-  }, [allProducts, selectedCategory, selectedBrand, onlyInStock, searchQuery, sortBy]);
+  }, [allProducts, selectedCategory, selectedBrand, onlyInStock, onlyNewArrivals, searchQuery, sortBy]);
 
   const clearAllFilters = () => {
     setSelectedCategory('');
     setSelectedBrand('');
     setSearchQuery('');
     setOnlyInStock(false);
+    setOnlyNewArrivals(false);
   };
 
-  const hasActiveFilters = !!(selectedCategory || selectedBrand || searchQuery || onlyInStock);
+  const hasActiveFilters = !!(selectedCategory || selectedBrand || searchQuery || onlyInStock || onlyNewArrivals);
 
   return (
     <div className="bg-slate-50 min-h-screen py-10">
@@ -163,6 +169,18 @@ export function ProductListingClient({
             >
               <SlidersHorizontal className="w-3.5 h-3.5" />
               <span>Filters ({hasActiveFilters ? 'Active' : 'All'})</span>
+            </button>
+
+            {/* Quick New Arrivals Toggle */}
+            <button
+              onClick={() => setOnlyNewArrivals(!onlyNewArrivals)}
+              className={`px-3 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${
+                onlyNewArrivals
+                  ? 'bg-[#001F58] text-[#ECAA32] border border-[#ECAA32]/40 shadow-xs'
+                  : 'bg-white border border-gray-200 text-gray-700 hover:bg-gray-50'
+              }`}
+            >
+              <span>✨ New Arrivals</span>
             </button>
 
             {/* Sort Dropdown */}

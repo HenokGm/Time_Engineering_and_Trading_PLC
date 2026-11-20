@@ -14,6 +14,37 @@ export interface ContactInfo {
   whatsapp: string;
   address: string;
   mapEmbedUrl: string;
+  latitude?: number;
+  longitude?: number;
+}
+
+export interface CompanyLocation {
+  id: string;
+  name: string;
+  isHeadquarters: boolean;
+  address: string;
+  city: string;
+  country: string;
+  latitude: number;
+  longitude: number;
+  phone: string;
+  email: string;
+  workingHours: string;
+}
+
+export interface TeamMember {
+  id: string;
+  name: string;
+  role: string;
+  bio: string;
+  image: string;
+  quote?: string;
+  isTopLeader?: boolean;
+  order: number;
+  email?: string;
+  phone?: string;
+  website?: string;
+  linkedin?: string;
 }
 
 export interface BrandingSettings {
@@ -110,6 +141,7 @@ export interface Product {
   showPrice: boolean;
   cardStyle?: 'classic' | 'detailed' | 'compact' | 'table';
   featured?: boolean;
+  isNewArrival?: boolean;
 }
 
 export interface Category {
@@ -131,10 +163,12 @@ export type SectionType =
   | 'trust_bar' 
   | 'featured_categories' 
   | 'featured_products' 
+  | 'new_arrivals'
   | 'why_choose_us' 
   | 'category_showcase' 
   | 'promo_strip' 
   | 'testimonials' 
+  | 'news_announcements'
   | 'latest_blog' 
   | 'cta_strip' 
   | 'newsletter' 
@@ -206,6 +240,8 @@ export interface BlogPost {
   tags: string[];
   publishedAt: string;
   readTime: string;
+  isAnnouncement?: boolean;
+  isPinned?: boolean;
 }
 
 export interface MenuItem {
@@ -227,6 +263,11 @@ export interface User {
   email: string;
   role: UserRole;
   avatar?: string;
+  passwordHash?: string;
+  salt?: string;
+  status?: 'active' | 'suspended';
+  lastLogin?: string;
+  createdAt?: string;
 }
 
 export interface ActivityLog {

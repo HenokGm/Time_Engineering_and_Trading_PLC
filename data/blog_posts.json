@@ -1,5 +1,50 @@
 [
   {
+    "id": "post-announcement-dividend",
+    "title": "Annual General Assembly & Record 18.4% Member Dividend Allocation Notice",
+    "slug": "annual-general-assembly-dividend-allocation-notice-2026",
+    "excerpt": "Official convening notice for all registered cooperative members regarding the 2025/2026 surplus distribution and digital expansion roadmap.",
+    "content": "<p>The Board of Directors of Fana Sacco is pleased to cordially invite all esteemed members to our 2026 Annual General Assembly.</p><h3>Key Highlights & Agenda:</h3><ul><li><strong>Audited Financial Results:</strong> Total asset base exceeded 4.2 Billion ETB with 450,000+ active saving members.</li><li><strong>Dividend Declaration:</strong> Recommended 18.4% return on member equity share capital.</li><li><strong>Digital Banking Rollout:</strong> Official demonstration of our zero-fee mobile banking app and digital collateral verification.</li></ul><p>Members may participate in person at Millennium Hall or cast proxy votes through their verified mobile branch portal.</p>",
+    "coverImage": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1000&q=80",
+    "author": "Board of Directors",
+    "category": "Corporate Announcements",
+    "tags": ["General Assembly", "Dividend", "Annual Report", "Member Notice"],
+    "publishedAt": "2026-03-01T08:00:00Z",
+    "readTime": "3 min read",
+    "isAnnouncement": true,
+    "isPinned": true
+  },
+  {
+    "id": "post-fana-branches",
+    "title": "Expanding Financial Inclusion: 8 New Smart Branches Inaugurated Across Regional Hubs",
+    "slug": "expanding-financial-inclusion-8-new-smart-branches",
+    "excerpt": "Bringing personalized community financial advisory, SME equipment loans, and agricultural credit desks closer to over 100,000 rural and peri-urban entrepreneurs.",
+    "content": "<p>Fana Sacco continues its rapid expansion across Ethiopia, commissioning eight fully modern, solar-backed smart branches this month.</p><p>Each branch is equipped with instant biometrics, teller-less cash deposit machines, and specialized agribusiness financing advisors to support small-scale motor, solar pump, and equipment upgrades.</p>",
+    "coverImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
+    "author": "Corporate Communications",
+    "category": "Press Releases",
+    "tags": ["Branches", "Growth", "Community", "Financial Inclusion"],
+    "publishedAt": "2026-02-20T10:30:00Z",
+    "readTime": "4 min read",
+    "isAnnouncement": true,
+    "isPinned": false
+  },
+  {
+    "id": "post-mobile-app",
+    "title": "Introducing Fana Sacco Mobile Banking: Seamless Savings & Instant Micro-Credits",
+    "slug": "introducing-fana-sacco-mobile-banking-app",
+    "excerpt": "Members can now open high-yield term accounts, transfer funds, check loan schedules, and request equipment financing directly from Android and iOS.",
+    "content": "<p>Experience banking without boundaries. The all-new Fana Sacco mobile application is engineered to empower our members with frictionless financial management.</p><h3>Core App Capabilities:</h3><ul><li>Biometric fingerprint and FaceID quick login</li><li>Real-time automated interest accrual calculation</li><li>Instant utility payments and zero-fee cooperative-to-cooperative transfers</li><li>One-tap RFQ quotation for agricultural equipment and machinery financing</li></ul>",
+    "coverImage": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1000&q=80",
+    "author": "Digital Banking Taskforce",
+    "category": "Product Updates",
+    "tags": ["Mobile App", "FinTech", "Savings", "Digital"],
+    "publishedAt": "2026-02-10T12:00:00Z",
+    "readTime": "5 min read",
+    "isAnnouncement": true,
+    "isPinned": false
+  },
+  {
     "id": "post-awg-guide",
     "title": "Comprehensive AWG vs Metric (mm) Wire Gauge Guide for Motor Rewinding",
     "slug": "comprehensive-awg-vs-metric-wire-gauge-guide-motor-rewinding",
@@ -16,7 +61,9 @@
       "IEC standards"
     ],
     "publishedAt": "2026-02-15T09:00:00Z",
-    "readTime": "6 min read"
+    "readTime": "6 min read",
+    "isAnnouncement": false,
+    "isPinned": false
   },
   {
     "id": "post-class-h-insulation",
@@ -34,24 +81,8 @@
       "VFD motors"
     ],
     "publishedAt": "2026-02-28T14:30:00Z",
-    "readTime": "8 min read"
-  },
-  {
-    "id": "post-dry-type-vs-oil-transformers",
-    "title": "Cast Resin Dry-Type vs Oil-Immersed Transformers: Total Cost of Ownership",
-    "slug": "cast-resin-dry-type-vs-oil-immersed-transformers-cost-comparison",
-    "excerpt": "Analyzing civil engineering savings, fire barrier requirements, insurance premiums, and maintenance overhead between dry and oil-filled distribution substations.",
-    "content": "<p>When planning a modern industrial facility or commercial high-rise substation, selecting between oil-filled and cast resin dry-type transformers involves much more than just the initial capital purchase price.</p>\n<h3>Safety and Civil Work Savings</h3>\n<p>Cast resin dry-type transformers are self-extinguishing and contain no flammable oil. This eliminates the requirement for exterior concrete containment blast walls, oil collection sumps, and deluge water spray fire systems, saving up to 40% in civil substation construction costs.</p>",
-    "coverImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80",
-    "author": "Marcus Vance, Senior Electrical Consultant",
-    "category": "Substations",
-    "tags": [
-      "transformers",
-      "dry type",
-      "cast resin",
-      "substation design"
-    ],
-    "publishedAt": "2026-03-05T11:15:00Z",
-    "readTime": "7 min read"
+    "readTime": "8 min read",
+    "isAnnouncement": false,
+    "isPinned": false
   }
 ]

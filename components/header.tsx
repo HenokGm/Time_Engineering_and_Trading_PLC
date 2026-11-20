@@ -156,47 +156,60 @@ export function Header({ settings, menuItems = [] }: HeaderProps) {
       <div className="max-w-7xl mx-auto px-4 py-3.5 flex items-center justify-between gap-4">
         {/* Brand Logo & Name */}
         <Link href="/" className="flex items-center gap-3 group flex-shrink-0">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-600 to-indigo-600 flex items-center justify-center text-white shadow-md shadow-sky-600/20 group-hover:scale-105 transition-transform">
-            <Zap className="w-6 h-6 fill-amber-300 text-amber-300" />
+          <div className="w-10 h-10 rounded-2xl bg-[#001F58] flex items-center justify-center text-[#ECAA32] border border-[#ECAA32]/40 shadow-md group-hover:scale-105 transition-transform">
+            <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M12 22v-9" />
+              <path d="M12 13a5 5 0 0 0 5-5c0-4-5-6-5-6s-5 2-5 6a5 5 0 0 0 5 5z" fill="#ECAA32" fillOpacity="0.3" />
+              <path d="M7 16c-2 0-3-1-3-3 0-3 3-5 5-5" />
+              <path d="M17 16c2 0 3-1 3-3 0-3-3-5-5-5" />
+            </svg>
           </div>
           <div>
-            <span className="text-lg sm:text-xl font-black text-gray-900 tracking-tight leading-none block">
-              {settings.companyName.split(' ')[0]} <span className="text-sky-600">{settings.companyName.split(' ').slice(1).join(' ')}</span>
+            <span className="text-lg sm:text-xl font-black text-[#001F58] tracking-tight leading-none block">
+              {settings.companyName}
             </span>
-            <span className="text-[10px] text-gray-500 tracking-wider font-semibold uppercase block truncate max-w-[200px] sm:max-w-none">
-              Electrical Industries & conductors
+            <span className="text-[10px] text-slate-500 tracking-wider font-semibold uppercase block truncate max-w-[200px] sm:max-w-none">
+              Savings & Credit Cooperative
             </span>
           </div>
         </Link>
 
         {/* Desktop Nav Links */}
-        <nav className="hidden xl:flex items-center gap-6 text-sm font-medium text-gray-700">
+        <nav className="hidden xl:flex items-center gap-6 text-sm font-semibold text-slate-700">
           {navLinks.map((link) => {
             const isActive = pathname === link.url;
             return (
               <Link 
                 key={link.id} 
                 href={link.url}
-                className={`relative py-1 hover:text-sky-600 transition-colors flex items-center gap-1.5 ${
-                  isActive ? 'text-sky-600 font-bold' : ''
+                className={`relative py-1 hover:text-[#001F58] transition-colors flex items-center gap-1.5 ${
+                  isActive ? 'text-[#001F58] font-black' : ''
                 }`}
               >
                 <span>{link.label}</span>
                 {link.badge && (
-                  <span className="text-[10px] font-bold px-1.5 py-0.2 rounded-full bg-sky-100 text-sky-700">
+                  <span className="text-[10px] font-bold px-1.5 py-0.2 rounded-full bg-[#E7F4FC] text-[#001F58] border border-sky-200">
                     {link.badge}
                   </span>
                 )}
                 {isActive && (
-                  <span className="absolute bottom-0 inset-x-0 h-0.5 bg-sky-600 rounded-full" />
+                  <span className="absolute bottom-0 inset-x-0 h-0.5 bg-[#001F58] rounded-full" />
                 )}
               </Link>
             );
           })}
         </nav>
 
-        {/* Actions (Search, Compare, RFQ Cart, Mobile Menu) */}
+        {/* Actions (Download App, Search, Compare, RFQ Cart, Mobile Menu) */}
         <div className="flex items-center gap-2 sm:gap-3">
+          {/* Download Our App Button (Featured in Attached Image) */}
+          <Link
+            href="/pages/mobile-app"
+            className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white font-bold text-xs shadow-sm transition-all"
+          >
+            <span>Download Our App</span>
+          </Link>
+
           {/* Search Trigger */}
           <button 
             onClick={() => setSearchOpen(!searchOpen)}
@@ -224,11 +237,11 @@ export function Header({ settings, menuItems = [] }: HeaderProps) {
           {/* RFQ Inquiry Cart Button */}
           <button
             onClick={() => setRfqOpen(true)}
-            className="px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 active:bg-sky-800 text-white font-bold text-xs sm:text-sm flex items-center gap-2 shadow-sm transition-all"
+            className="px-3.5 py-2 rounded-xl bg-[#001F58] hover:bg-[#00153D] text-[#ECAA32] border border-[#ECAA32]/40 font-bold text-xs sm:text-sm flex items-center gap-2 shadow-sm transition-all"
           >
             <FileCheck className="w-4 h-4" />
             <span className="hidden sm:inline">RFQ Schedule</span>
-            <span className="w-5 h-5 rounded-full bg-white text-sky-700 text-xs flex items-center justify-center font-extrabold shadow-sm">
+            <span className="w-5 h-5 rounded-full bg-white text-[#001F58] text-xs flex items-center justify-center font-extrabold shadow-sm">
               {mounted ? totalItems : 0}
             </span>
           </button>

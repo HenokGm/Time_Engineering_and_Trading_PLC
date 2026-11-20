@@ -10,7 +10,9 @@ import {
   MenuItem, 
   User, 
   ActivityLog, 
-  Inquiry 
+  Inquiry,
+  CompanyLocation,
+  TeamMember
 } from './types';
 import { 
   initialBranding, 
@@ -22,8 +24,11 @@ import {
   initialMenuItems, 
   initialUsers, 
   initialInquiries, 
-  initialActivityLogs 
+  initialActivityLogs,
+  initialLocations,
+  initialTeamMembers
 } from './seed-data';
+import { hashPassword, verifyPassword } from './auth';
 
 const DATA_DIR = path.join(process.cwd(), 'data');
 
@@ -389,18 +394,92 @@ export function getUsers(): User[] {
   return readJSON<User[]>('users.json', initialUsers);
 }
 
+export function getUserById(id: string): User | undefined {
+  const users = getUsers();
+  return users.find(u => u.id === id);
+}
+
+export function getUserByEmail(email: string): User | undefined {
+  const users = getUsers();
+  return users.find(u => u.email.toLowerCase() === email.toLowerCase());
+}
+
+export function authenticateUser(email: string, passwordPlain: string): { success: boolean; user?: User; error?: string } {
+  const user = getUserByEmail(email);
+  if (!user) {
+    return { success: false, error: 'Invalid email or password' };
+  }
+  if (user.status === 'suspended') {
+    return { success: false, error: 'This administrative account has been suspended.' };
+  }
+  if (!user.passwordHash || !user.salt) {
+    // Fallback default password admin123
+    if (passwordPlain === 'admin123' || passwordPlain === 'password') {
+      return { success: true, user };
+    }
+    return { success: false, error: 'Invalid credentials' };
+  }
+  const isValid = verifyPassword(passwordPlain, user.passwordHash, user.salt);
+  if (!isValid) {
+    return { success: false, error: 'Invalid email or password' };
+  }
+
+  // Update last login
+  user.lastLogin = new Date().toISOString();
+  saveUser(user, user.name);
+
+  return { success: true, user };
+}
+
+export function createUserWithPassword(
+  data: { name: string; email: string; role: any; password?: string; avatar?: string },
+  adminUser: string = "Super Admin"
+): User {
+  const users = getUsers();
+  const existing = users.find(u => u.email.toLowerCase() === data.email.toLowerCase());
+  if (existing) {
+    throw new Error('User with this email already exists');
+  }
+
+  const pass = data.password || 'admin123';
+  const { hash, salt } = hashPassword(pass);
+
+  const newUser: User = {
+    id: `usr-${Date.now()}`,
+    name: data.name,
+    email: data.email,
+    role: data.role,
+    avatar: data.avatar || '/images/avatars/admin.jpg',
+    passwordHash: hash,
+    salt,
+    status: 'active',
+    createdAt: new Date().toISOString(),
+  };
+
+  users.push(newUser);
+  writeJSON('users.json', users);
+  logActivity('CREATE_USER', 'User', newUser.id, `Created user ${newUser.name} (${newUser.role})`, adminUser);
+  return newUser;
+}
+
 export function saveUser(user: User, adminUser: string = "Super Admin"): User {
   const users = getUsers();
   const index = users.findIndex(u => u.id === user.id);
   if (index >= 0) {
-    users[index] = user;
+    // Preserve existing password hash/salt if not provided
+    users[index] = {
+      ...users[index],
+      ...user,
+      passwordHash: user.passwordHash || users[index].passwordHash,
+      salt: user.salt || users[index].salt,
+    };
     logActivity('UPDATE_USER', 'User', user.id, `Updated user ${user.name} (${user.role})`, adminUser);
   } else {
     users.push(user);
     logActivity('CREATE_USER', 'User', user.id, `Created user ${user.name} (${user.role})`, adminUser);
   }
   writeJSON('users.json', users);
-  return user;
+  return users[index >= 0 ? index : users.length - 1];
 }
 
 export function deleteUser(id: string, adminUser: string = "Super Admin"): boolean {
@@ -412,6 +491,76 @@ export function deleteUser(id: string, adminUser: string = "Super Admin"): boole
     return true;
   }
   return false;
+}
+
+/* ================= Company Branch Locations ================= */
+export function getLocations(): CompanyLocation[] {
+  return readJSON<CompanyLocation[]>('locations.json', initialLocations);
+}
+
+export function getLocationById(id: string): CompanyLocation | undefined {
+  const locations = getLocations();
+  return locations.find(l => l.id === id);
+}
+
+export function saveLocation(loc: CompanyLocation, adminUser: string = "Admin"): CompanyLocation {
+  const locations = getLocations();
+  const index = locations.findIndex(l => l.id === loc.id);
+  if (index >= 0) {
+    locations[index] = loc;
+    logActivity('UPDATE_LOCATION', 'Location', loc.id, `Updated branch ${loc.name}`, adminUser);
+  } else {
+    locations.push(loc);
+    logActivity('CREATE_LOCATION', 'Location', loc.id, `Added new branch ${loc.name}`, adminUser);
+  }
+  writeJSON('locations.json', locations);
+  return loc;
+}
+
+export function deleteLocation(id: string, adminUser: string = "Admin"): boolean {
+  const locations = getLocations();
+  const filtered = locations.filter(l => l.id !== id);
+  if (filtered.length !== locations.length) {
+    writeJSON('locations.json', filtered);
+    logActivity('DELETE_LOCATION', 'Location', id, `Deleted branch location ${id}`, adminUser);
+    return true;
+  }
+  return false;
+}
+
+/* ================= Team & Leadership (About Us) ================= */
+export function getTeamMembers(): TeamMember[] {
+  const members = readJSON<TeamMember[]>('team_members.json', initialTeamMembers);
+  return members.sort((a, b) => a.order - b.order);
+}
+
+export function saveTeamMember(member: TeamMember, adminUser: string = "Admin"): TeamMember {
+  const members = getTeamMembers();
+  const index = members.findIndex(m => m.id === member.id);
+  if (index >= 0) {
+    members[index] = member;
+    logActivity('UPDATE_TEAM', 'TeamMember', member.id, `Updated team member ${member.name}`, adminUser);
+  } else {
+    members.push(member);
+    logActivity('CREATE_TEAM', 'TeamMember', member.id, `Added team member ${member.name}`, adminUser);
+  }
+  writeJSON('team_members.json', members);
+  return member;
+}
+
+/* ================= News & Announcements & New Arrivals ================= */
+export function getAnnouncements(): BlogPost[] {
+  const posts = getBlogPosts();
+  return posts.filter(p => p.isAnnouncement || p.isPinned);
+}
+
+export function getNewArrivals(limit: number = 8): Product[] {
+  const products = getProducts();
+  const newArrivals = products.filter(p => p.isNewArrival || p.badge === 'New');
+  if (newArrivals.length > 0) {
+    return newArrivals.slice(0, limit);
+  }
+  return products.slice(0, limit);
 }
 
 /* ================= Activity Logs ================= */

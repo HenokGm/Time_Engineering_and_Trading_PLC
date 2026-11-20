@@ -8,50 +8,54 @@ import {
   MenuItem, 
   User, 
   ActivityLog, 
-  Inquiry 
+  Inquiry,
+  CompanyLocation,
+  TeamMember
 } from './types';
 
 export const initialBranding: BrandingSettings = {
-  companyName: "VoltPulse Electrical Industries",
-  tagline: "Industrial Grade Magnet Wire, Power Distribution & Heavy Electrical Machinery",
+  companyName: "Fana Sacco",
+  tagline: "Where Savings Meet Opportunity - Empowering Financial Growth",
   logoPrimary: "/images/logo.svg",
   logoSecondary: "/images/logo-white.svg",
   favicon: "/favicon.ico",
-  primaryColor: "#0284c7",       // Industrial Cyan / Electric Blue
-  primaryHover: "#0369a1",
-  secondaryColor: "#0f172a",     // Deep Navy Slate
-  accentColor: "#f59e0b",        // High Voltage Amber
-  backgroundColor: "#f8fafc",    // Clean Slate 50
-  surfaceColor: "#ffffff",
-  textPrimary: "#0f172a",
-  textSecondary: "#475569",
-  fontHeading: "Inter, sans-serif",
+  primaryColor: "#001F58",       // Deep Navy
+  primaryHover: "#00153D",       // Darker Navy Hover
+  secondaryColor: "#1E3A8A",     // Navy Blue
+  accentColor: "#ECAA32",        // Gold / Amber Accent
+  backgroundColor: "#FFFFFF",    // Pure White
+  surfaceColor: "#FFFFFF",
+  textPrimary: "#001F58",        // Deep Navy Headings
+  textSecondary: "#475569",      // Charcoal / Slate body text
+  fontHeading: "Inter, Poppins, sans-serif",
   fontBody: "Inter, sans-serif",
-  borderRadius: 8,
+  borderRadius: 16,              // 16px soft rounded corners
   buttonStyle: "filled",
   headerStyle: "sticky",
   footerStyle: "mega",
   socialLinks: [
-    { platform: "LinkedIn", url: "https://linkedin.com/company/voltpulse", icon: "Linkedin" },
-    { platform: "YouTube", url: "https://youtube.com/@voltpulse-industrial", icon: "Youtube" },
-    { platform: "Twitter", url: "https://twitter.com/voltpulse_elec", icon: "Twitter" },
-    { platform: "Facebook", url: "https://facebook.com/voltpulseelectrical", icon: "Facebook" },
+    { platform: "LinkedIn", url: "https://linkedin.com/company/fana-sacco", icon: "Linkedin" },
+    { platform: "Facebook", url: "https://facebook.com/fanasacco", icon: "Facebook" },
+    { platform: "Telegram", url: "https://t.me/fanasacco", icon: "Send" },
+    { platform: "Twitter", url: "https://twitter.com/fanasacco", icon: "Twitter" },
   ],
   contactInfo: {
-    phone: "+1 (800) 555-8658",
-    email: "industrial-sales@voltpulse-electrical.com",
-    whatsapp: "+18005558658",
-    address: "450 Industrial Parkway, Power District, Tech City, TX 75001, USA",
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107380.0!2d-96.8!3d32.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzLCsDQ4JzAwLjAiTiA5NsKwNDgnMDAuMCJX!5e0!3m2!1sen!2sus!4v1600000000000",
+    phone: "+251 11 662 5555",
+    email: "contact@fanasacco.com",
+    whatsapp: "+251911000000",
+    address: "Bole Sub-City, Africa Avenue, Mega Building, 5th Floor, Addis Ababa, Ethiopia",
+    mapEmbedUrl: "https://maps.google.com/maps?q=9.0084,38.7844&z=15&output=embed",
+    latitude: 9.0084,
+    longitude: 38.7844,
   },
-  businessHours: "Monday - Friday: 08:00 AM - 06:00 PM CST (24/7 RFQ Response)",
-  currency: "USD",
-  currencySymbol: "$",
-  taxRate: 8.25,
+  businessHours: "Monday - Friday: 08:00 AM - 05:00 PM | Saturday: 08:00 AM - 12:30 PM",
+  currency: "ETB",
+  currencySymbol: "Br",
+  taxRate: 15.0,
   taxInclusive: false,
   defaultLanguage: "en",
   maintenanceMode: false,
-  maintenanceMessage: "VoltPulse Electrical portal is undergoing scheduled industrial database maintenance. Please contact emergency sales desk via WhatsApp.",
+  maintenanceMessage: "Fana Sacco portal is undergoing scheduled maintenance.",
 };
 
 export const initialCategories: Category[] = [
@@ -242,6 +246,7 @@ export const initialProducts: Product[] = [
     showPrice: true,
     cardStyle: "detailed",
     featured: true,
+    isNewArrival: true,
   },
   {
     id: "prod-submersible-pump-wire",
@@ -829,7 +834,7 @@ export const initialHomePageSections: HomePageSection[] = [
   {
     id: "sec-featured-products",
     type: "featured_products",
-    title: "Featured Electrical Equipment & Bestsellers",
+    title: "Featured Electrical Equipment & Solutions",
     subtitle: "High-demand enameled wire, heavy power cables, transformers, and diagnostic testing gear",
     enabled: true,
     order: 4,
@@ -839,6 +844,20 @@ export const initialHomePageSections: HomePageSection[] = [
       limit: 8,
       showPrice: true,
       showBadge: true,
+    },
+  },
+  {
+    id: "sec-new-arrivals",
+    type: "new_arrivals",
+    title: "New Arrivals & Product Innovations",
+    subtitle: "Discover our latest high-efficiency motor winding wires, energy-saving distribution transformers, and cooperative services",
+    enabled: true,
+    order: 5,
+    layoutVariant: "grid4",
+    config: {
+      limit: 4,
+      showBadge: true,
+      showQuickQuote: true,
     },
   },
   {
@@ -946,12 +965,25 @@ export const initialHomePageSections: HomePageSection[] = [
     },
   },
   {
-    id: "sec-latest-blog",
-    type: "latest_blog",
-    title: "Technical Resources & Electrical Standards",
-    subtitle: "Engineering whitepapers, wire gauge comparison formulas, and insulation standards guides",
+    id: "sec-news-announcements",
+    type: "news_announcements",
+    title: "News & Announcements",
+    subtitle: "Stay updated with important corporate milestones, general assembly notices, and financial growth reports",
     enabled: true,
     order: 9,
+    layoutVariant: "grid3",
+    config: {
+      limit: 3,
+      showPinnedBadge: true,
+    },
+  },
+  {
+    id: "sec-latest-blog",
+    type: "latest_blog",
+    title: "Technical Resources & Insights",
+    subtitle: "Engineering whitepapers, wire gauge comparison formulas, and financial literacy guides",
+    enabled: true,
+    order: 10,
     layoutVariant: "grid3",
     config: {
       limit: 3,
@@ -1146,32 +1178,165 @@ export const initialBlogPosts: BlogPost[] = [
 
 export const initialMenuItems: MenuItem[] = [
   { id: "m-home", menuLocation: "header", label: "Home", url: "/", order: 1 },
-  { id: "m-products", menuLocation: "header", label: "Products", url: "/products", order: 2, badge: "Catalog" },
-  { id: "m-categories", menuLocation: "header", label: "Categories", url: "/categories", order: 3 },
-  { id: "m-services", menuLocation: "header", label: "Services", url: "/services", order: 4 },
-  { id: "m-projects", menuLocation: "header", label: "Projects", url: "/projects", order: 5 },
-  { id: "m-blog", menuLocation: "header", label: "Technical Resources", url: "/blog", order: 6 },
-  { id: "m-about", menuLocation: "header", label: "About Us", url: "/about", order: 7 },
-  { id: "m-contact", menuLocation: "header", label: "Contact Us", url: "/contact", order: 8 },
+  { id: "m-about", menuLocation: "header", label: "About us", url: "/about", order: 2 },
+  { id: "m-services", menuLocation: "header", label: "Services", url: "/services", order: 3 },
+  { id: "m-products", menuLocation: "header", label: "Products", url: "/products", order: 4, badge: "Catalog" },
+  { id: "m-news", menuLocation: "header", label: "News & Announcement", url: "/news", order: 5 },
+  { id: "m-contact", menuLocation: "header", label: "Contact us", url: "/contact", order: 6 },
 
   // Footer Navigation
-  { id: "f-products", menuLocation: "footer", label: "All Products", url: "/products", order: 1 },
-  { id: "f-magnet", menuLocation: "footer", label: "Magnet & Winding Wire", url: "/products?category=cat-magnet-wire", order: 2 },
-  { id: "f-cables", menuLocation: "footer", label: "Power & Armored Cables", url: "/products?category=cat-power-cables", order: 3 },
-  { id: "f-transformers", menuLocation: "footer", label: "Distribution Transformers", url: "/products?category=cat-transformers", order: 4 },
-  { id: "f-motors", menuLocation: "footer", label: "IE3 / IE4 Induction Motors", url: "/products?category=cat-electric-motors", order: 5 },
-  { id: "f-switchgear", menuLocation: "footer", label: "Switchgear & Air Breakers", url: "/products?category=cat-switchgear", order: 6 },
-  { id: "f-rfq", menuLocation: "footer", label: "Request for Quote (RFQ)", url: "/rfq", order: 7 },
-  { id: "f-faq", menuLocation: "footer", label: "FAQ & Support", url: "/faq", order: 8 },
-  { id: "f-privacy", menuLocation: "footer", label: "Privacy Policy", url: "/pages/privacy-policy", order: 9 },
-  { id: "f-terms", menuLocation: "footer", label: "Terms of Sale", url: "/pages/terms", order: 10 },
+  { id: "f-products", menuLocation: "footer", label: "Products & Services", url: "/products", order: 1 },
+  { id: "f-about", menuLocation: "footer", label: "Our Story & Leadership", url: "/about", order: 2 },
+  { id: "f-news", menuLocation: "footer", label: "News & Announcements", url: "/news", order: 3 },
+  { id: "f-rfq", menuLocation: "footer", label: "Request for Quote (RFQ)", url: "/rfq", order: 4 },
+  { id: "f-faq", menuLocation: "footer", label: "FAQ & Support", url: "/faq", order: 5 },
+  { id: "f-privacy", menuLocation: "footer", label: "Privacy Policy", url: "/pages/privacy-policy", order: 6 },
+  { id: "f-terms", menuLocation: "footer", label: "Terms of Service", url: "/pages/terms", order: 7 },
 ];
 
 export const initialUsers: User[] = [
-  { id: "usr-super-admin", name: "Alexander Wright", email: "admin@voltpulse.com", role: "super_admin", avatar: "/images/avatars/admin.jpg" },
-  { id: "usr-prod-admin", name: "Sarah Jenkins", email: "products@voltpulse.com", role: "product_admin", avatar: "/images/avatars/sarah.jpg" },
-  { id: "usr-content-admin", name: "David Chen", email: "content@voltpulse.com", role: "content_admin", avatar: "/images/avatars/david.jpg" },
-  { id: "usr-sales-rep", name: "Michael Vance", email: "sales@voltpulse.com", role: "sales_viewer", avatar: "/images/avatars/michael.jpg" },
+  { 
+    id: "usr-super-admin", 
+    name: "Alexander Wright", 
+    email: "admin@fanasacco.com", 
+    role: "super_admin", 
+    avatar: "/images/avatars/admin.jpg",
+    salt: "9f4145216a8edaa755871b65d447de23",
+    passwordHash: "e7d6ad946975f38acbbfd8eb6bc39a5999d2340ce6aaa3bce91a5182c968e90c4e7324f507defd4b6d35029cc9a3158ce3c7d4a15a3544c249060d6f670beb98", // admin123
+    status: "active",
+    createdAt: "2026-01-01T00:00:00Z"
+  },
+  { 
+    id: "usr-prod-admin", 
+    name: "Sarah Jenkins", 
+    email: "manager@fanasacco.com", 
+    role: "product_admin", 
+    avatar: "/images/avatars/sarah.jpg",
+    salt: "1b490ac1d097289f04d66dccc784ee0c",
+    passwordHash: "2b5da26e3b3370305a38421359f3030b791a5f7d556e60d34c95c4da3cdb3fde6b902756cf37c53a5d5c09b254b88dae945b944bf442347e53a0da779cf211bb", // manager123
+    status: "active",
+    createdAt: "2026-01-05T00:00:00Z"
+  },
+  { 
+    id: "usr-content-admin", 
+    name: "David Chen", 
+    email: "editor@fanasacco.com", 
+    role: "content_admin", 
+    avatar: "/images/avatars/david.jpg",
+    salt: "e75183828ce485c01590dac4c7ee8d76",
+    passwordHash: "00ec235a96e04bcdc32ee2bab4c275099630fb5de3dc09fde06ae18d287190b593ac21e1f062104586d1d64557e16f75350a106efbebbe6cc8dfd8fbb095cad5", // editor123
+    status: "active",
+    createdAt: "2026-01-10T00:00:00Z"
+  },
+  { 
+    id: "usr-sales-rep", 
+    name: "Michael Vance", 
+    email: "sales@fanasacco.com", 
+    role: "sales_viewer", 
+    avatar: "/images/avatars/michael.jpg",
+    salt: "2b35f2f52e2f2c41234a039b4a250f4a",
+    passwordHash: "00cf5e75c397f3f942d43dcd5adb814dd46a8f19ccfa2d1039020aa4562096ae16d53f8610f007b9e8ec4a6d5a94638b1b9ab4fc9c09a8d6db34a85d75470960", // sales123
+    status: "active",
+    createdAt: "2026-01-15T00:00:00Z"
+  },
+];
+
+export const initialLocations: CompanyLocation[] = [
+  {
+    id: "loc-hq",
+    name: "Fana Sacco Corporate Headquarters & Main Branch",
+    isHeadquarters: true,
+    address: "Bole Sub-City, Africa Avenue, Mega Building, 5th Floor",
+    city: "Addis Ababa",
+    country: "Ethiopia",
+    latitude: 9.0084,
+    longitude: 38.7844,
+    phone: "+251 11 662 5555",
+    email: "hq@fanasacco.com",
+    workingHours: "Monday - Friday: 8:00 AM - 5:00 PM | Saturday: 8:00 AM - 12:30 PM",
+  },
+  {
+    id: "loc-megenagna",
+    name: "Megenagna Financial Center & SME Branch",
+    isHeadquarters: false,
+    address: "Yeka Sub-City, Megenagna Square, Zefmesh Grand Mall, 2nd Floor",
+    city: "Addis Ababa",
+    country: "Ethiopia",
+    latitude: 9.0205,
+    longitude: 38.8021,
+    phone: "+251 11 663 8899",
+    email: "megenagna@fanasacco.com",
+    workingHours: "Monday - Friday: 8:00 AM - 5:00 PM | Saturday: 8:00 AM - 1:00 PM",
+  },
+  {
+    id: "loc-piazza",
+    name: "Piazza Heritage Commercial Branch",
+    isHeadquarters: false,
+    address: "Arada Sub-City, Cunningham Street, Commercial District",
+    city: "Addis Ababa",
+    country: "Ethiopia",
+    latitude: 9.0353,
+    longitude: 38.7523,
+    phone: "+251 11 155 7744",
+    email: "piazza@fanasacco.com",
+    workingHours: "Monday - Friday: 8:00 AM - 5:00 PM | Saturday: 8:00 AM - 12:30 PM",
+  },
+];
+
+export const initialTeamMembers: TeamMember[] = [
+  {
+    id: "team-ceo-gyteom",
+    name: "Gyteom Tesfay",
+    role: "CEO",
+    isTopLeader: true,
+    image: "/images/team/ceo.jpg",
+    quote: "We prioritize financial wellness, providing tools and resources to support consistent saving habits and financial literacy. With user-friendly account management and attentive customer support, our savings accounts are crafted to empower you with confidence in your financial journey. In addition, we offer tailored services to meet unique financial needs, from managing daily expenses to achieving major milestones, ensuring our members' financial well-being remains a top priority.",
+    bio: "Pioneering financial inclusion and sustainable member wealth generation across Ethiopia for over two decades.",
+    order: 1,
+    email: "ceo@fanasacco.com",
+    phone: "+251 11 662 5550",
+    website: "https://fanasacco.com",
+    linkedin: "https://linkedin.com",
+  },
+  {
+    id: "team-ermias",
+    name: "Ermias Tsigabu",
+    role: "CEO & CO-FOUNDER",
+    isTopLeader: false,
+    image: "/images/team/ermias.jpg",
+    bio: "Leading strategic financial initiatives and digital cooperative transformation across all regional branches.",
+    order: 2,
+    email: "ermias@fanasacco.com",
+    phone: "+251 91 100 0001",
+    website: "https://fanasacco.com",
+    linkedin: "https://linkedin.com",
+  },
+  {
+    id: "team-birhane",
+    name: "Birhane Araya",
+    role: "CTO & CO-FOUNDER",
+    isTopLeader: false,
+    image: "/images/team/birhane.jpg",
+    bio: "Architecting secure, compliant core cooperative banking platforms and seamless mobile member experiences.",
+    order: 3,
+    email: "birhane@fanasacco.com",
+    phone: "+251 91 100 0002",
+    website: "https://fanasacco.com",
+    linkedin: "https://linkedin.com",
+  },
+  {
+    id: "team-efrem",
+    name: "Efrem Guesh",
+    role: "VP OF MARKETING",
+    isTopLeader: false,
+    image: "/images/team/efrem.jpg",
+    bio: "Driving community outreach, financial literacy programs, and sustainable member growth nationwide.",
+    order: 4,
+    email: "efrem@fanasacco.com",
+    phone: "+251 91 100 0003",
+    website: "https://fanasacco.com",
+    linkedin: "https://linkedin.com",
+  },
 ];
 
 export const initialInquiries: Inquiry[] = [

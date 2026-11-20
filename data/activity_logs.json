@@ -1,5 +1,14 @@
 [
   {
+    "id": "log-1795176879351-q2j3",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-20T12:14:39.351Z"
+  },
+  {
     "id": "log-1795171830210-2p7g",
     "action": "UPDATE_SETTINGS",
     "entity": "Settings",

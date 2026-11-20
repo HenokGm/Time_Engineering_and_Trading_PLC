@@ -111,12 +111,26 @@
     }
   },
   {
+    "id": "sec-new-arrivals",
+    "type": "new_arrivals",
+    "title": "New Arrivals & Product Innovations",
+    "subtitle": "Explore our latest motor winding wires, distribution transformers, and cooperative services",
+    "enabled": true,
+    "order": 5,
+    "layoutVariant": "grid4",
+    "config": {
+      "limit": 4,
+      "showBadge": true,
+      "showQuickQuote": true
+    }
+  },
+  {
     "id": "sec-why-choose-us",
     "type": "why_choose_us",
     "title": "Why Industrial Engineers Choose VoltPulse",
     "subtitle": "Uncompromising metallurgy, strict dielectric testing, and complete batch traceability",
     "enabled": true,
-    "order": 5,
+    "order": 6,
     "layoutVariant": "grid3",
     "config": {
       "items": [
@@ -159,7 +173,7 @@
     "title": "Interactive Electrical Showcase",
     "subtitle": "Filter through main electrical categories with instant technical preview",
     "enabled": true,
-    "order": 6,
+    "order": 7,
     "layoutVariant": "tabs",
     "config": {}
   },
@@ -168,7 +182,7 @@
     "type": "promo_strip",
     "title": "Promotional Banner / Flash Allocation",
     "enabled": true,
-    "order": 7,
+    "order": 8,
     "layoutVariant": "countdown",
     "config": {
       "badge": "Q4 Industrial Allocation",
@@ -186,7 +200,7 @@
     "title": "Trusted by Leading Motor Manufacturers & Utilities",
     "subtitle": "See what chief electrical engineers and procurement managers say about VoltPulse reliability",
     "enabled": true,
-    "order": 8,
+    "order": 9,
     "layoutVariant": "grid3",
     "config": {
       "testimonials": [
@@ -215,12 +229,25 @@
     }
   },
   {
+    "id": "sec-news-announcements",
+    "type": "news_announcements",
+    "title": "News & Announcements",
+    "subtitle": "Stay updated with corporate milestones, general assembly notices, and financial reports",
+    "enabled": true,
+    "order": 10,
+    "layoutVariant": "grid3",
+    "config": {
+      "limit": 3,
+      "showPinnedBadge": true
+    }
+  },
+  {
     "id": "sec-latest-blog",
     "type": "latest_blog",
     "title": "Technical Resources & Electrical Standards",
     "subtitle": "Engineering whitepapers, wire gauge comparison formulas, and insulation standards guides",
     "enabled": true,
-    "order": 9,
+    "order": 11,
     "layoutVariant": "grid3",
     "config": {
       "limit": 3
@@ -232,7 +259,7 @@
     "title": "Have Custom Electrical Specifications or Urgent RFQ?",
     "subtitle": "Send your bill of materials (BOM) or cable schedule to our senior electrical engineers for a firm quote within 2 hours.",
     "enabled": true,
-    "order": 10,
+    "order": 12,
     "layoutVariant": "banner",
     "config": {
       "primaryButtonText": "Submit Project RFQ",
@@ -248,7 +275,7 @@
     "title": "Stay Ahead of Copper Market Trends & Standards",
     "subtitle": "Subscribe to our monthly LME copper price digest and electrical engineering technical bulletin.",
     "enabled": true,
-    "order": 11,
+    "order": 13,
     "layoutVariant": "centered",
     "config": {
       "placeholder": "Enter your corporate work email...",

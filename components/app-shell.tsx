@@ -15,9 +15,9 @@ interface AppShellProps {
 
 export function AppShell({ children, settings, headerMenu }: AppShellProps) {
   const pathname = usePathname();
-  const isAdmin = pathname?.startsWith('/admin');
+  const isAuthOrAdmin = pathname?.startsWith('/admin') || pathname === '/login';
 
-  if (isAdmin) {
+  if (isAuthOrAdmin) {
     return <>{children}</>;
   }
 
@@ -37,3 +37,4 @@ export function AppShell({ children, settings, headerMenu }: AppShellProps) {
     </>
   );
 }
+

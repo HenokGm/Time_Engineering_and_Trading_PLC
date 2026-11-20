@@ -7,54 +7,40 @@
     "order": 1
   },
   {
-    "id": "m-products",
+    "id": "m-about",
     "menuLocation": "header",
-    "label": "Products",
-    "url": "/products",
-    "order": 2,
-    "badge": "Catalog"
-  },
-  {
-    "id": "m-categories",
-    "menuLocation": "header",
-    "label": "Categories",
-    "url": "/categories",
-    "order": 3
+    "label": "About us",
+    "url": "/about",
+    "order": 2
   },
   {
     "id": "m-services",
     "menuLocation": "header",
     "label": "Services",
     "url": "/services",
-    "order": 4
+    "order": 3
   },
   {
-    "id": "m-projects",
+    "id": "m-products",
     "menuLocation": "header",
-    "label": "Projects",
-    "url": "/projects",
+    "label": "Products",
+    "url": "/products",
+    "order": 4,
+    "badge": "Catalog"
+  },
+  {
+    "id": "m-news",
+    "menuLocation": "header",
+    "label": "News & Announcement",
+    "url": "/news",
     "order": 5
-  },
-  {
-    "id": "m-blog",
-    "menuLocation": "header",
-    "label": "Technical Resources",
-    "url": "/blog",
-    "order": 6
-  },
-  {
-    "id": "m-about",
-    "menuLocation": "header",
-    "label": "About Us",
-    "url": "/about",
-    "order": 7
   },
   {
     "id": "m-contact",
     "menuLocation": "header",
-    "label": "Contact Us",
+    "label": "Contact us",
     "url": "/contact",
-    "order": 8
+    "order": 6
   },
   {
     "id": "f-products",
@@ -64,66 +50,52 @@
     "order": 1
   },
   {
-    "id": "f-magnet",
+    "id": "f-about",
     "menuLocation": "footer",
-    "label": "Magnet & Winding Wire",
-    "url": "/products?category=cat-magnet-wire",
+    "label": "Our Story & Leadership",
+    "url": "/about",
     "order": 2
   },
   {
-    "id": "f-cables",
+    "id": "f-services",
     "menuLocation": "footer",
-    "label": "Power & Armored Cables",
-    "url": "/products?category=cat-power-cables",
+    "label": "Financial Services",
+    "url": "/services",
     "order": 3
   },
   {
-    "id": "f-transformers",
+    "id": "f-news",
     "menuLocation": "footer",
-    "label": "Distribution Transformers",
-    "url": "/products?category=cat-transformers",
+    "label": "News & Announcements",
+    "url": "/news",
     "order": 4
-  },
-  {
-    "id": "f-motors",
-    "menuLocation": "footer",
-    "label": "IE3 / IE4 Induction Motors",
-    "url": "/products?category=cat-electric-motors",
-    "order": 5
-  },
-  {
-    "id": "f-switchgear",
-    "menuLocation": "footer",
-    "label": "Switchgear & Air Breakers",
-    "url": "/products?category=cat-switchgear",
-    "order": 6
   },
   {
     "id": "f-rfq",
     "menuLocation": "footer",
     "label": "Request for Quote (RFQ)",
     "url": "/rfq",
-    "order": 7
+    "order": 5
   },
   {
     "id": "f-faq",
     "menuLocation": "footer",
     "label": "FAQ & Support",
     "url": "/faq",
-    "order": 8
+    "order": 6
   },
   {
     "id": "f-privacy",
     "menuLocation": "footer",
     "label": "Privacy Policy",
     "url": "/pages/privacy-policy",
-    "order": 9
+    "order": 7
   },
   {
     "id": "f-terms",
     "menuLocation": "footer",
-    "label": "Terms of Sale",
+    "label": "Terms of Service",
     "url": "/pages/terms",
-    "order": 10
+    "order": 8
   }
 ]
