@@ -1,5 +1,203 @@
 [
   {
+    "id": "log-1795354019497-yoli",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:26:59.497Z"
+  },
+  {
+    "id": "log-1795353929704-tbrj",
+    "action": "UPDATE_MENU",
+    "entity": "Menu",
+    "entityId": "header",
+    "details": "Updated header navigation menu items",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:25:29.704Z"
+  },
+  {
+    "id": "log-1795353892123-e2i2",
+    "action": "UPDATE_MENU",
+    "entity": "Menu",
+    "entityId": "header",
+    "details": "Updated header navigation menu items",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:24:52.123Z"
+  },
+  {
+    "id": "log-1795353801310-ytac",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:23:21.310Z"
+  },
+  {
+    "id": "log-1795353785408-pqni",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:23:05.408Z"
+  },
+  {
+    "id": "log-1795353748717-kxuh",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:22:28.717Z"
+  },
+  {
+    "id": "log-1795353723422-esol",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:22:03.422Z"
+  },
+  {
+    "id": "log-1795353700737-3n7c",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:21:40.737Z"
+  },
+  {
+    "id": "log-1795353675254-nqft",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:21:15.254Z"
+  },
+  {
+    "id": "log-1795353663423-fyk5",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:21:03.423Z"
+  },
+  {
+    "id": "log-1795353653389-rwau",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:20:53.389Z"
+  },
+  {
+    "id": "log-1795353632310-gwn7",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:20:32.310Z"
+  },
+  {
+    "id": "log-1795353617739-x67r",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:20:17.739Z"
+  },
+  {
+    "id": "log-1795353598407-f3kr",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:19:58.407Z"
+  },
+  {
+    "id": "log-1795353581938-l4d0",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:19:41.939Z"
+  },
+  {
+    "id": "log-1795353566863-yesd",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:19:26.863Z"
+  },
+  {
+    "id": "log-1795353538465-7j1m",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:18:58.465Z"
+  },
+  {
+    "id": "log-1795353428908-n7jv",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:17:08.908Z"
+  },
+  {
+    "id": "log-1795353373517-kbpu",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:16:13.517Z"
+  },
+  {
+    "id": "log-1795353368510-375b",
+    "action": "UPDATE_SETTINGS",
+    "entity": "Settings",
+    "entityId": "global",
+    "details": "Updated branding and system configuration",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:16:08.510Z"
+  },
+  {
+    "id": "log-1795353275664-kka2",
+    "action": "UPDATE_MENU",
+    "entity": "Menu",
+    "entityId": "header",
+    "details": "Updated header navigation menu items",
+    "user": "Admin User",
+    "timestamp": "2026-11-22T13:14:35.664Z"
+  },
+  {
+    "id": "log-1795185538185-lk3x",
+    "action": "UPDATE_USER",
+    "entity": "User",
+    "entityId": "usr-super-admin",
+    "details": "Updated user Alexander Wright (super_admin)",
+    "user": "Alexander Wright",
+    "timestamp": "2026-11-20T14:38:58.185Z"
+  },
+  {
     "id": "log-1795183268857-zm0s",
     "action": "UPDATE_USER",
     "entity": "User",

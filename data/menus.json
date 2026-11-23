@@ -1,48 +1,5 @@
 [
   {
-    "id": "m-home",
-    "menuLocation": "header",
-    "label": "Home",
-    "url": "/",
-    "order": 1
-  },
-  {
-    "id": "m-about",
-    "menuLocation": "header",
-    "label": "About us",
-    "url": "/about",
-    "order": 2
-  },
-  {
-    "id": "m-services",
-    "menuLocation": "header",
-    "label": "Services",
-    "url": "/services",
-    "order": 3
-  },
-  {
-    "id": "m-products",
-    "menuLocation": "header",
-    "label": "Products",
-    "url": "/products",
-    "order": 4,
-    "badge": "Catalog"
-  },
-  {
-    "id": "m-news",
-    "menuLocation": "header",
-    "label": "News & Announcement",
-    "url": "/news",
-    "order": 5
-  },
-  {
-    "id": "m-contact",
-    "menuLocation": "header",
-    "label": "Contact us",
-    "url": "/contact",
-    "order": 6
-  },
-  {
     "id": "f-products",
     "menuLocation": "footer",
     "label": "All Products",
@@ -97,5 +54,48 @@
     "label": "Terms of Service",
     "url": "/pages/terms",
     "order": 8
+  },
+  {
+    "id": "m-1795353916342",
+    "menuLocation": "header",
+    "label": "Home",
+    "url": "/",
+    "order": 1
+  },
+  {
+    "id": "m-about",
+    "menuLocation": "header",
+    "label": "About us",
+    "url": "/about",
+    "order": 2
+  },
+  {
+    "id": "m-services",
+    "menuLocation": "header",
+    "label": "Services",
+    "url": "/services",
+    "order": 3
+  },
+  {
+    "id": "m-products",
+    "menuLocation": "header",
+    "label": "Products",
+    "url": "/products",
+    "order": 4,
+    "badge": "Catalog"
+  },
+  {
+    "id": "m-news",
+    "menuLocation": "header",
+    "label": "News & Announcement",
+    "url": "/news",
+    "order": 5
+  },
+  {
+    "id": "m-contact",
+    "menuLocation": "header",
+    "label": "Contact us",
+    "url": "/contact",
+    "order": 6
   }
 ]

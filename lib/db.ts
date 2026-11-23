@@ -55,15 +55,19 @@ function readJSON<T>(filename: string, fallback: T): T {
 }
 
 function writeJSON<T>(filename: string, data: T): void {
-  ensureDataDirectory();
-  const filePath = path.join(DATA_DIR, filename);
   try {
+    ensureDataDirectory();
+    const filePath = path.join(DATA_DIR, filename);
     const tempPath = `${filePath}.tmp`;
     fs.writeFileSync(tempPath, JSON.stringify(data, null, 2), 'utf-8');
     fs.renameSync(tempPath, filePath);
   } catch (err) {
-    console.error(`Error writing ${filename}:`, err);
-    fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf-8');
+    try {
+      const filePath = path.join(DATA_DIR, filename);
+      fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf-8');
+    } catch (innerErr) {
+      console.warn(`Filesystem read-only (e.g. Vercel Serverless environment). In-memory change kept for ${filename}:`, innerErr);
+    }
   }
 }
 

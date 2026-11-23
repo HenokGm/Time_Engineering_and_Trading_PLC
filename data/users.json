@@ -8,7 +8,8 @@
     "salt": "9f4145216a8edaa755871b65d447de23",
     "passwordHash": "e7d6ad946975f38acbbfd8eb6bc39a5999d2340ce6aaa3bce91a5182c968e90c4e7324f507defd4b6d35029cc9a3158ce3c7d4a15a3544c249060d6f670beb98",
     "status": "active",
-    "createdAt": "2026-01-01T00:00:00Z"
+    "createdAt": "2026-01-01T00:00:00Z",
+    "lastLogin": "2026-11-20T14:38:58.134Z"
   },
   {
     "id": "usr-prod-admin",
