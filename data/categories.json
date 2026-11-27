@@ -4,15 +4,15 @@
     "name": "Magnet & Winding Wire",
     "slug": "magnet-winding-wire",
     "description": "High-thermal class enameled copper and aluminum magnet wires for electric motors, transformers, relays, and coils.",
-    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+    "image": "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=800&q=80",
     "icon": "Zap",
     "parentId": null,
     "order": 1,
     "featured": true,
     "displayMode": "grid",
     "seo": {
-      "metaTitle": "Enameled Magnet & Motor Winding Copper Wire | VoltPulse",
-      "metaDescription": "Class 180C, 200C, and 220C enameled copper magnet wire spools and drums. IEC 60317 & NEMA MW 35 compliant.",
+      "metaTitle": "Enameled Magnet & Motor Winding Copper Wire | Time Engineering PLC",
+      "metaDescription": "Class 180C and 200C enameled copper magnet wire spools and drums in Ethiopia. IEC 60317 & NEMA MW 35 compliant.",
       "keywords": [
         "magnet wire",
         "enameled copper wire",
@@ -34,7 +34,7 @@
     "featured": true,
     "displayMode": "table",
     "seo": {
-      "metaTitle": "Submersible Pump Motor Winding Wire | VoltPulse",
+      "metaTitle": "Submersible Pump Motor Winding Wire | Time Engineering PLC (Time Engineering PLC (VoltPulse Series) Series)",
       "metaDescription": "Polypropylene and polyamide dual insulated winding wires for submersible pumps and motors."
     }
   },
@@ -82,7 +82,7 @@
     "featured": true,
     "displayMode": "grid",
     "seo": {
-      "metaTitle": "Three-Phase Induction Motors IE3 / IE4 | VoltPulse",
+      "metaTitle": "Three-Phase Induction Motors IE3 / IE4 | Time Engineering PLC (Time Engineering PLC (VoltPulse Series) Series)",
       "metaDescription": "Cast iron heavy duty electric induction motors from 0.75kW up to 315kW."
     }
   },

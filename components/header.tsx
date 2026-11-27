@@ -137,17 +137,6 @@ export function Header({ settings, menuItems = [] }: HeaderProps) {
 
             {/* Currency */}
             <span className="font-mono text-slate-400">{settings.currency} ({settings.currencySymbol})</span>
-
-            <span className="text-slate-600">|</span>
-
-            {/* Admin Shortcut */}
-            <Link 
-              href="/admin" 
-              className="px-2.5 py-0.5 rounded bg-sky-500/20 hover:bg-sky-500/30 text-sky-400 font-semibold flex items-center gap-1 transition-colors"
-            >
-              <Settings className="w-3 h-3" />
-              <span>Admin Panel</span>
-            </Link>
           </div>
         </div>
       </div>
@@ -199,14 +188,15 @@ export function Header({ settings, menuItems = [] }: HeaderProps) {
           })}
         </nav>
 
-        {/* Actions (Download App, Search, Compare, RFQ Cart, Mobile Menu) */}
+        {/* Actions (Request a Quote, Search, Compare, RFQ Cart, Mobile Menu) */}
         <div className="flex items-center gap-2 sm:gap-3">
-          {/* Download Our App Button (Featured in Attached Image) */}
+          {/* Quick RFQ Quote CTA */}
           <Link
-            href="/pages/mobile-app"
-            className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white font-bold text-xs shadow-sm transition-all"
+            href="/rfq"
+            className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#FA8D00] hover:bg-[#DD6800] text-white font-bold text-xs shadow-sm transition-all"
           >
-            <span>Download Our App</span>
+            <span>Request a Quote</span>
+            <ArrowRight className="w-3.5 h-3.5" />
           </Link>
 
           {/* Search Trigger */}
@@ -236,11 +226,11 @@ export function Header({ settings, menuItems = [] }: HeaderProps) {
           {/* RFQ Inquiry Cart Button */}
           <button
             onClick={() => setRfqOpen(true)}
-            className="px-3.5 py-2 rounded-xl bg-[#001F58] hover:bg-[#00153D] text-[#ECAA32] border border-[#ECAA32]/40 font-bold text-xs sm:text-sm flex items-center gap-2 shadow-sm transition-all"
+            className="px-3.5 py-2 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-[#FA8D00] border border-[#FA8D00]/40 font-bold text-xs sm:text-sm flex items-center gap-2 shadow-sm transition-all"
           >
-            <FileCheck className="w-4 h-4" />
+            <FileCheck className="w-4 h-4 text-[#FA8D00]" />
             <span className="hidden sm:inline">RFQ Schedule</span>
-            <span className="w-5 h-5 rounded-full bg-white text-[#001F58] text-xs flex items-center justify-center font-extrabold shadow-sm">
+            <span className="w-5 h-5 rounded-full bg-[#FA8D00] text-white text-xs flex items-center justify-center font-extrabold shadow-sm">
               {mounted ? totalItems : 0}
             </span>
           </button>

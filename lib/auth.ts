@@ -1,7 +1,7 @@
 import crypto from 'crypto';
 import { User, UserRole } from './types';
 
-const AUTH_SECRET = process.env.AUTH_SECRET || 'fana-sacco-super-secure-production-jwt-secret-key-2026';
+const AUTH_SECRET = process.env.AUTH_SECRET || 'time-engineering-plc-super-secure-production-jwt-secret-key-2026';
 
 export function hashPassword(password: string, existingSalt?: string): { hash: string; salt: string } {
   const salt = existingSalt || crypto.randomBytes(16).toString('hex');

@@ -1,4 +1,5 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import { 
   getSettings, 
   getHomePageSections, 
@@ -9,6 +10,11 @@ import {
 import { HomePageRenderer } from '@/components/homepage-sections';
 
 export const dynamic = 'force-dynamic';
+
+export const metadata: Metadata = {
+  title: 'Time Engineering PLC | Industrial Electrical Systems & Machinery Trading',
+  description: 'Ethiopia premier supplier of Class H/200 magnet wire, XLPE power cables, cast resin & oil transformers, electric motors, and switchgear. IEC & NEMA certified with guaranteed 2-hour RFQ turnaround.',
+};
 
 export default function HomePage() {
   const settings = getSettings();

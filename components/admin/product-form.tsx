@@ -79,8 +79,8 @@ export function ProductForm({ initialProduct, categories }: ProductFormProps) {
   const [isNewArrival, setIsNewArrival] = useState<boolean>(initialProduct?.isNewArrival ?? false);
 
   // SEO
-  const [metaTitle, setMetaTitle] = useState(initialProduct?.seo.metaTitle || '');
-  const [metaDesc, setMetaDesc] = useState(initialProduct?.seo.metaDescription || '');
+  const [metaTitle, setMetaTitle] = useState(initialProduct?.seo?.metaTitle || '');
+  const [metaDesc, setMetaDesc] = useState(initialProduct?.seo?.metaDescription || '');
 
   const [saving, setSaving] = useState(false);
 

@@ -1,5 +1,5 @@
 /**
- * PostgreSQL Database Initialization Script for Fana Sacco Platform
+ * PostgreSQL Database Initialization Script for Time Engineering PLC Platform
  * Reads DATABASE_URL from environment and executes schema.sql
  */
 
@@ -12,7 +12,7 @@ async function main() {
 
   if (!dbUrl) {
     console.log('ℹ️  No DATABASE_URL configured in environment. The platform seamlessly runs on the local atomic JSON persistence engine.');
-    console.log('ℹ️  To use PostgreSQL, set DATABASE_URL=postgresql://user:password@localhost:5432/fanasacco in your .env file.');
+    console.log('ℹ️  To use PostgreSQL, set DATABASE_URL=postgresql://user:password@localhost:5432/timeengineering in your .env file.');
     process.exit(0);
   }
 

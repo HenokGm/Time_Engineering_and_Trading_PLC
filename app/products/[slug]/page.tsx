@@ -15,8 +15,8 @@ export async function generateMetadata({
   if (!product) return { title: 'Product Not Found' };
 
   return {
-    title: product.seo.metaTitle || product.name,
-    description: product.seo.metaDescription || product.shortDescription,
+    title: product.seo?.metaTitle || product.name,
+    description: product.seo?.metaDescription || product.shortDescription,
     openGraph: {
       title: product.name,
       description: product.shortDescription,

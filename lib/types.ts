@@ -97,7 +97,7 @@ export interface ProductPricing {
   basePrice: number;
   pricePerUnit: string;
   tierPricing: TierPrice[];
-  moq: number;
+  moq?: number;
 }
 
 export interface ProductDocument {
@@ -131,17 +131,24 @@ export interface Product {
   variants: ProductVariant[];
   pricing: ProductPricing;
   stock: number;
-  leadTime: string;
-  isRfqOnly: boolean;
-  relatedProductIds: string[];
-  documents: ProductDocument[];
-  seo: SEOData;
-  status: 'published' | 'draft' | 'archived';
+  leadTime?: string;
+  isRfqOnly?: boolean;
+  relatedProductIds?: string[];
+  documents?: ProductDocument[];
+  seo?: SEOData;
+  status?: 'published' | 'draft' | 'archived';
   badge?: 'New' | 'Best Seller' | 'Custom' | 'Hot' | 'Specialized' | '';
-  showPrice: boolean;
+  showPrice?: boolean;
   cardStyle?: 'classic' | 'detailed' | 'compact' | 'table';
   featured?: boolean;
   isNewArrival?: boolean;
+  minOrderQty?: number;
+  weightKg?: number;
+  dimensionsCm?: { length: number; width: number; height: number };
+  published?: boolean;
+  specSheetUrl?: string;
+  metaTitle?: string;
+  metaDescription?: string;
 }
 
 export interface Category {

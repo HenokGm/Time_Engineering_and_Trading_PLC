@@ -28,6 +28,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# scratch scripts
+scratch/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

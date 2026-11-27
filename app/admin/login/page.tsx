@@ -91,7 +91,7 @@ export default function AdminLoginPage() {
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="admin@fanasacco.com"
+                  placeholder="admin@timeengineeringplc.com"
                   className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FA8D00] focus:border-transparent transition"
                 />
               </div>
@@ -148,35 +148,35 @@ export default function AdminLoginPage() {
             <div className="grid grid-cols-2 gap-2 text-xs">
               <button
                 type="button"
-                onClick={() => autoFillDemo('admin@fanasacco.com', 'admin123')}
+                onClick={() => autoFillDemo('admin@timeengineeringplc.com', 'admin123')}
                 className="p-2.5 rounded-xl bg-orange-50 hover:bg-orange-100 border border-orange-200 text-left transition"
               >
                 <div className="font-bold text-[#FA8D00]">👑 Super Admin</div>
-                <div className="text-[10px] text-slate-600 truncate">admin@fanasacco.com</div>
+                <div className="text-[10px] text-slate-600 truncate">admin@timeengineeringplc.com</div>
               </button>
               <button
                 type="button"
-                onClick={() => autoFillDemo('manager@fanasacco.com', 'manager123')}
+                onClick={() => autoFillDemo('manager@timeengineeringplc.com', 'manager123')}
                 className="p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 text-left transition"
               >
                 <div className="font-bold text-slate-800">📦 Product Admin</div>
-                <div className="text-[10px] text-slate-600 truncate">manager@fanasacco.com</div>
+                <div className="text-[10px] text-slate-600 truncate">manager@timeengineeringplc.com</div>
               </button>
               <button
                 type="button"
-                onClick={() => autoFillDemo('editor@fanasacco.com', 'editor123')}
+                onClick={() => autoFillDemo('editor@timeengineeringplc.com', 'editor123')}
                 className="p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 text-left transition"
               >
                 <div className="font-bold text-slate-800">✍️ Content Admin</div>
-                <div className="text-[10px] text-slate-600 truncate">editor@fanasacco.com</div>
+                <div className="text-[10px] text-slate-600 truncate">editor@timeengineeringplc.com</div>
               </button>
               <button
                 type="button"
-                onClick={() => autoFillDemo('sales@fanasacco.com', 'sales123')}
+                onClick={() => autoFillDemo('sales@timeengineeringplc.com', 'sales123')}
                 className="p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 text-left transition"
               >
                 <div className="font-bold text-slate-800">📊 Sales Viewer</div>
-                <div className="text-[10px] text-slate-600 truncate">sales@fanasacco.com</div>
+                <div className="text-[10px] text-slate-600 truncate">sales@timeengineeringplc.com</div>
               </button>
             </div>
           </div>

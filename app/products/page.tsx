@@ -1,8 +1,14 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import { getProducts, getCategories, getSettings } from '@/lib/db';
 import { ProductListingClient } from './product-listing-client';
 
 export const dynamic = 'force-dynamic';
+
+export const metadata: Metadata = {
+  title: 'Product Catalog | Time Engineering PLC (VoltPulse Series)',
+  description: 'Explore certified industrial electrical hardware in Ethiopia: Class H/200 magnet wire, submersible pump wire, XLPE armored power cables, transformers, motors, and switchgear.',
+};
 
 export default function ProductsPage({
   searchParams,

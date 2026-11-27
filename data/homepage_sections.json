@@ -114,7 +114,7 @@
     "id": "sec-new-arrivals",
     "type": "new_arrivals",
     "title": "New Arrivals & Product Innovations",
-    "subtitle": "Explore our latest motor winding wires, distribution transformers, and cooperative services",
+    "subtitle": "Explore our latest motor winding wires, energy-efficient distribution transformers, and heavy machinery additions",
     "enabled": true,
     "order": 5,
     "layoutVariant": "grid4",
@@ -127,7 +127,7 @@
   {
     "id": "sec-why-choose-us",
     "type": "why_choose_us",
-    "title": "Why Industrial Engineers Choose VoltPulse",
+    "title": "Why Industrial Engineers Choose Time Engineering PLC",
     "subtitle": "Uncompromising metallurgy, strict dielectric testing, and complete batch traceability",
     "enabled": true,
     "order": 6,
@@ -197,32 +197,32 @@
   {
     "id": "sec-testimonials",
     "type": "testimonials",
-    "title": "Trusted by Leading Motor Manufacturers & Utilities",
-    "subtitle": "See what chief electrical engineers and procurement managers say about VoltPulse reliability",
+    "title": "Trusted by Leading Motor Manufacturers & Industrial Utilities",
+    "subtitle": "See what chief electrical engineers and industrial procurement managers say about Time Engineering reliability",
     "enabled": true,
     "order": 9,
     "layoutVariant": "grid3",
     "config": {
       "testimonials": [
         {
-          "name": "Marcus Vance",
-          "role": "Chief Engineer, Atlas Pump & Submersible Works",
-          "company": "Atlas Pumps International",
-          "content": "VoltPulse water-proof submersible motor wire has cut our warranty failure rate to virtually zero. The polypropylene insulation holds up flawlessly under deep-well hydrostatic pressures.",
+          "name": "Eng. Dawit Haile",
+          "role": "Chief Electrical Engineer",
+          "company": "Mugher Cement Enterprise",
+          "content": "Time Engineering's Class H 180°C dual-coat magnet wire and heavy-duty 4-core XLPE armored cables have significantly reduced our kiln motor downtime. Guaranteed 99.99% copper purity and same-day delivery in Addis Ababa make them our primary partner.",
           "rating": 5
         },
         {
-          "name": "Elena Rostova",
-          "role": "Procurement Director, EnergoGrid Substations",
-          "company": "EnergoGrid Regional Utility",
-          "content": "Their 1000 kVA cast resin transformers passed all rigorous third-party dielectric type tests on first submission. Delivered 2 weeks ahead of our commissioning milestone.",
+          "name": "Eng. Selamawit Bekele",
+          "role": "Lead Substation Project Engineer",
+          "company": "Regional Power Distribution Grid",
+          "content": "We commissioned their 1000 kVA cast resin dry-type transformers and 3200A air circuit breakers with zero defect reports. Their technical team provided full IEC test documentation and MTC sheets within hours.",
           "rating": 5
         },
         {
-          "name": "David Chen",
-          "role": "Managing Director, Apex High-Speed Motor Rewinds",
-          "company": "Apex Rewinds & Machine Co.",
-          "content": "The low friction enamel on the Class H wire allows our automated CNC winders to run at full 6,000 RPM without any enamel flaking or pinhole defects. Superb consistency.",
+          "name": "Eng. Yared Tadesse",
+          "role": "Managing Director",
+          "company": "Addis High-Voltage Motor Rewind & Transformer Services",
+          "content": "For deep borehole pumps in the Rift Valley, the VoltPulse water-proof polypropylene submersible wire is unbeatable. It withstands heavy hydrostatic pressure where ordinary wires fail within months.",
           "rating": 5
         }
       ]
@@ -232,7 +232,7 @@
     "id": "sec-news-announcements",
     "type": "news_announcements",
     "title": "News & Announcements",
-    "subtitle": "Stay updated with corporate milestones, general assembly notices, and financial reports",
+    "subtitle": "Stay updated with corporate milestones, industrial facility expansions, and technical press releases",
     "enabled": true,
     "order": 10,
     "layoutVariant": "grid3",
@@ -265,8 +265,8 @@
       "primaryButtonText": "Submit Project RFQ",
       "primaryButtonLink": "/rfq",
       "secondaryButtonText": "Talk to an Engineer on WhatsApp",
-      "secondaryButtonLink": "https://wa.me/18005558658",
-      "phoneText": "+1 (800) 555-8658"
+      "secondaryButtonLink": "https://wa.me/251911424570",
+      "phoneText": "+251 114 424570"
     }
   },
   {

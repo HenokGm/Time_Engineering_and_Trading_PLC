@@ -197,15 +197,26 @@ function TrustBarSection({ section }: { section: HomePageSection }) {
   const stats = section.config?.stats || [];
   const iconMap: Record<string, any> = { Award, Boxes, Globe, Clock, ShieldCheck, Zap };
 
+  const clients = [
+    { name: "Ethiopian Electric Power (EEP)", short: "EEP", type: "National Grid & Generation" },
+    { name: "Ethiopian Electric Utility (EEU)", short: "EEU", type: "Distribution Substations" },
+    { name: "Mugher Cement Enterprise", short: "MUGHER", type: "Heavy Industrial Machinery" },
+    { name: "Metals & Engineering Corp", short: "METEC", type: "Manufacturing & Heavy Industry" },
+    { name: "Ethiopian Sugar Industry Group", short: "SUGAR GROUP", type: "Agro-Industrial Pumping" },
+    { name: "Ethio Telecom Power Division", short: "ETHIO TELECOM", type: "Critical Power & Infrastructure" },
+    { name: "Dashen Breweries Engineering", short: "DASHEN", type: "Automated Bottling & Drives" },
+  ];
+
   return (
-    <section className="bg-slate-900 text-white py-8 border-b border-slate-800">
-      <div className="max-w-7xl mx-auto px-4">
+    <section className="bg-slate-900 text-white py-10 border-b border-slate-800">
+      <div className="max-w-7xl mx-auto px-4 space-y-10">
+        {/* Production & Response Stats */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
           {stats.map((item: any, idx: number) => {
             const IconComponent = iconMap[item.icon] || Award;
             return (
               <div key={idx} className="flex items-center gap-4">
-                <div className="p-3 rounded-xl bg-sky-500/10 text-sky-400 border border-sky-500/20 flex-shrink-0">
+                <div className="p-3 rounded-xl bg-[#FA8D00]/10 text-[#FA8D00] border border-[#FA8D00]/20 flex-shrink-0">
                   <IconComponent className="w-6 h-6" />
                 </div>
                 <div>
@@ -218,6 +229,44 @@ function TrustBarSection({ section }: { section: HomePageSection }) {
               </div>
             );
           })}
+        </div>
+
+        {/* Industrial Client Trust Strip */}
+        <div className="pt-8 border-t border-slate-800/80">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-5">
+            <div>
+              <span className="text-[11px] font-black uppercase tracking-wider text-[#FA8D00] block">
+                Trusted Industrial Partners in Ethiopia
+              </span>
+              <p className="text-xs text-slate-400">
+                Supplying certified magnet wire, power cables, and transformers to Ethiopia&apos;s critical infrastructure
+              </p>
+            </div>
+            <div className="flex items-center gap-2 text-[11px] font-mono text-slate-400">
+              <span className="px-2 py-0.5 rounded bg-slate-800 border border-slate-700">IEC Certified</span>
+              <span className="px-2 py-0.5 rounded bg-slate-800 border border-slate-700">NEMA MW 35</span>
+              <span className="px-2 py-0.5 rounded bg-slate-800 border border-slate-700">ISO 9001:2015</span>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-3">
+            {clients.map((client, idx) => (
+              <div 
+                key={idx}
+                className="p-3 rounded-xl bg-slate-950/60 border border-slate-800 hover:border-[#FA8D00]/50 hover:bg-slate-800/50 transition-all text-center group"
+              >
+                <div className="font-extrabold text-white text-xs tracking-tight group-hover:text-[#FA8D00] transition-colors">
+                  {client.short}
+                </div>
+                <div className="text-[10px] text-slate-400 truncate mt-0.5" title={client.name}>
+                  {client.name}
+                </div>
+                <div className="text-[9px] text-slate-500 mt-1 uppercase tracking-wider">
+                  {client.type}
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

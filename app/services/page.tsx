@@ -1,9 +1,15 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import { getCMSPageBySlug } from '@/lib/db';
 import Link from 'next/link';
 import { Wrench, ArrowRight, ShieldCheck, Cpu, Cable, CheckCircle } from 'lucide-react';
 
 export const dynamic = 'force-dynamic';
+
+export const metadata: Metadata = {
+  title: 'Specialized Electrical Services | Time Engineering PLC',
+  description: 'Custom stator coil winding, transformer oil testing, high-voltage diagnostic insulation testing, and turnkey cable cutting schedules by Time Engineering PLC.',
+};
 
 export default function ServicesPage() {
   const page = getCMSPageBySlug('services');

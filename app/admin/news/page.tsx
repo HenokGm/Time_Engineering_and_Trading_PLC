@@ -131,7 +131,7 @@ export default function AdminNewsPage() {
             News & Announcements Management
           </h1>
           <p className="text-xs text-slate-500 mt-1">
-            Publish general assembly notices, dividend disclosures, and press releases for member notifications.
+            Publish facility expansion announcements, technical milestones, and industrial product releases.
           </p>
         </div>
       </div>
@@ -170,7 +170,7 @@ export default function AdminNewsPage() {
                 required
                 value={title}
                 onChange={e => handleTitleChange(e.target.value)}
-                placeholder="e.g. Annual General Assembly & Dividend Notice"
+                placeholder="e.g. Factory Expansion: New Magnet Wire Drawing Line"
                 className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-xs"
               />
             </div>
@@ -181,7 +181,7 @@ export default function AdminNewsPage() {
                 type="text"
                 value={slug}
                 onChange={e => setSlug(e.target.value)}
-                placeholder="annual-general-assembly-notice"
+                placeholder="factory-expansion-wire-drawing-line"
                 className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-xs font-mono"
               />
             </div>
